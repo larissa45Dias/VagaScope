@@ -1,0 +1,19 @@
+[project]
+name = "vagascope"
+version = "0.1.0"
+description = "VagaScope: raio-X do mercado de dados no Brasil"
+requires-python = ">=3.10"
+dependencies = ["requests", "pandas", "streamlit"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
