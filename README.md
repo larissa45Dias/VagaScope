@@ -70,4 +70,4 @@ Coleta apenas vagas públicas, identifica o robô no User-Agent, faz pausas entr
 
 ## 👩‍💻 Autora
 
-**SEU NOME** · [LinkedIn](https://linkedin.com/in/SEU-PERFIL)
+**LARISSA DIAS** · [LinkedIn](https://www.linkedin.com/in/larissa-dias-43317a266?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
