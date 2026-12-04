@@ -1,0 +1,2392 @@
+id,area,senioridade,modalidade,habilidade
+12991601,Outros,Estágio,Presencial,Excel
+12991601,Outros,Estágio,Presencial,Power BI
+12917913,Outros,Liderança,Híbrido,Machine Learning
+12917913,Outros,Liderança,Híbrido,IA Generativa / LLM
+12988577,Engenharia de Dados,Especialista,Híbrido,AWS
+12988577,Engenharia de Dados,Especialista,Híbrido,Azure
+12988577,Engenharia de Dados,Especialista,Híbrido,GCP
+12989592,Análise de Dados / BI,Pleno,Híbrido,AWS
+12975206,Outros,Liderança,Presencial,SQL
+12975206,Outros,Liderança,Presencial,ETL/ELT
+12975206,Outros,Liderança,Presencial,Machine Learning
+12975206,Outros,Liderança,Presencial,IA Generativa / LLM
+12989048,Análise de Dados / BI,Não informado,Presencial,Python
+12989048,Análise de Dados / BI,Não informado,Presencial,SQL
+12989048,Análise de Dados / BI,Não informado,Presencial,R
+12989048,Análise de Dados / BI,Não informado,Presencial,Excel
+12989048,Análise de Dados / BI,Não informado,Presencial,Power BI
+12989048,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12989048,Análise de Dados / BI,Não informado,Presencial,Machine Learning
+12972118,Outros,Pleno,Remoto,Python
+12972118,Outros,Pleno,Remoto,SQL
+12972118,Outros,Pleno,Remoto,AWS
+12972118,Outros,Pleno,Remoto,Azure
+12972118,Outros,Pleno,Remoto,Git
+12972118,Outros,Pleno,Remoto,Estatística
+12972118,Outros,Pleno,Remoto,IA Generativa / LLM
+12972118,Outros,Pleno,Remoto,Inglês
+12974693,Outros,Especialista,Híbrido,Python
+12974693,Outros,Especialista,Híbrido,SQL
+12974693,Outros,Especialista,Híbrido,Inglês
+12865010,Análise de Dados / BI,Pleno,Remoto,Python
+12865010,Análise de Dados / BI,Pleno,Remoto,SQL
+12865010,Análise de Dados / BI,Pleno,Remoto,R
+12865010,Análise de Dados / BI,Pleno,Remoto,Spark
+12865010,Análise de Dados / BI,Pleno,Remoto,AWS
+12865010,Análise de Dados / BI,Pleno,Remoto,ETL/ELT
+12865010,Análise de Dados / BI,Pleno,Remoto,Estatística
+12987355,Análise de Dados / BI,Sênior,Híbrido,Python
+12987355,Análise de Dados / BI,Sênior,Híbrido,SQL
+12987355,Análise de Dados / BI,Sênior,Híbrido,R
+12987355,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12987355,Análise de Dados / BI,Sênior,Híbrido,Tableau
+12987355,Análise de Dados / BI,Sênior,Híbrido,Looker
+12987355,Análise de Dados / BI,Sênior,Híbrido,Snowflake
+12987355,Análise de Dados / BI,Sênior,Híbrido,AWS
+12987355,Análise de Dados / BI,Sênior,Híbrido,Azure
+12987355,Análise de Dados / BI,Sênior,Híbrido,GCP
+12987355,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+12987355,Análise de Dados / BI,Sênior,Híbrido,Inglês
+12987263,Análise de Dados / BI,Não informado,Híbrido,Excel
+12987263,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12987263,Análise de Dados / BI,Não informado,Híbrido,IA Generativa / LLM
+12987211,Outros,Estágio,Presencial,Python
+12987211,Outros,Estágio,Presencial,SQL
+12987211,Outros,Estágio,Presencial,Excel
+12987211,Outros,Estágio,Presencial,Power BI
+12986089,Outros,Liderança,Híbrido,Python
+12986089,Outros,Liderança,Híbrido,SQL
+12986089,Outros,Liderança,Híbrido,Power BI
+12986089,Outros,Liderança,Híbrido,Spark
+12986089,Outros,Liderança,Híbrido,Estatística
+12179084,Análise de Dados / BI,Sênior,Híbrido,SQL
+12179084,Análise de Dados / BI,Sênior,Híbrido,Excel
+12179084,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12982329,Análise de Dados / BI,Sênior,Remoto,Python
+12982329,Análise de Dados / BI,Sênior,Remoto,SQL
+12982329,Análise de Dados / BI,Sênior,Remoto,Power BI
+12982329,Análise de Dados / BI,Sênior,Remoto,Databricks
+12982329,Análise de Dados / BI,Sênior,Remoto,Azure
+12983657,Engenharia de Dados,Não informado,Remoto,SQL
+12983657,Engenharia de Dados,Não informado,Remoto,Power BI
+12983657,Engenharia de Dados,Não informado,Remoto,Databricks
+12983516,Análise de Dados / BI,Sênior,Híbrido,Excel
+12983516,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12983516,Análise de Dados / BI,Sênior,Híbrido,Pandas
+12983516,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12983516,Análise de Dados / BI,Sênior,Híbrido,Scikit-learn
+12804428,Análise de Dados / BI,Sênior,Híbrido,Python
+12804428,Análise de Dados / BI,Sênior,Híbrido,SQL
+12804428,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12804428,Análise de Dados / BI,Sênior,Híbrido,AWS
+12804428,Análise de Dados / BI,Sênior,Híbrido,Azure
+12804428,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12982824,Análise de Dados / BI,Sênior,Presencial,Python
+12982824,Análise de Dados / BI,Sênior,Presencial,SQL
+12982824,Análise de Dados / BI,Sênior,Presencial,Power BI
+12982824,Análise de Dados / BI,Sênior,Presencial,Pandas
+12982824,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12982824,Análise de Dados / BI,Sênior,Presencial,Estatística
+12982824,Análise de Dados / BI,Sênior,Presencial,Machine Learning
+12982238,Análise de Dados / BI,Não informado,Híbrido,Python
+12982238,Análise de Dados / BI,Não informado,Híbrido,SQL
+12982238,Análise de Dados / BI,Não informado,Híbrido,R
+12982238,Análise de Dados / BI,Não informado,Híbrido,Tableau
+12982238,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12793969,Ciência de Dados / ML,Não informado,Remoto,Python
+12793969,Ciência de Dados / ML,Não informado,Remoto,SQL
+12793969,Ciência de Dados / ML,Não informado,Remoto,Databricks
+12793969,Ciência de Dados / ML,Não informado,Remoto,AWS
+12793969,Ciência de Dados / ML,Não informado,Remoto,Machine Learning
+12793969,Ciência de Dados / ML,Não informado,Remoto,IA Generativa / LLM
+12948251,Análise de Dados / BI,Júnior,Presencial,SQL
+12980393,Análise de Dados / BI,Júnior,Presencial,Excel
+12981127,Ciência de Dados / ML,Especialista,Presencial,Spark
+12981127,Ciência de Dados / ML,Especialista,Presencial,AWS
+12981127,Ciência de Dados / ML,Especialista,Presencial,Azure
+12981127,Ciência de Dados / ML,Especialista,Presencial,GCP
+12981127,Ciência de Dados / ML,Especialista,Presencial,Kafka
+12981127,Ciência de Dados / ML,Especialista,Presencial,Machine Learning
+12981127,Ciência de Dados / ML,Especialista,Presencial,IA Generativa / LLM
+12981102,Outros,Sênior,Presencial,SQL
+12981102,Outros,Sênior,Presencial,Spark
+12981102,Outros,Sênior,Presencial,AWS
+12981102,Outros,Sênior,Presencial,Azure
+12981102,Outros,Sênior,Presencial,GCP
+12981102,Outros,Sênior,Presencial,Git
+12981102,Outros,Sênior,Presencial,Kafka
+12981102,Outros,Sênior,Presencial,Machine Learning
+12981102,Outros,Sênior,Presencial,IA Generativa / LLM
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Python
+12941982,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Power BI
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Pandas
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Spark
+12941982,Ciência de Dados / ML,Sênior,Híbrido,dbt
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Git
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12941982,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+12941982,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12979646,Engenharia de Dados,Sênior,Remoto,Python
+12979646,Engenharia de Dados,Sênior,Remoto,SQL
+12979646,Engenharia de Dados,Sênior,Remoto,Spark
+12979646,Engenharia de Dados,Sênior,Remoto,Databricks
+12979646,Engenharia de Dados,Sênior,Remoto,AWS
+12979646,Engenharia de Dados,Sênior,Remoto,GCP
+12979646,Engenharia de Dados,Sênior,Remoto,Git
+12979646,Engenharia de Dados,Sênior,Remoto,ETL/ELT
+12979646,Engenharia de Dados,Sênior,Remoto,IA Generativa / LLM
+12980474,Análise de Dados / BI,Sênior,Remoto,Python
+12980474,Análise de Dados / BI,Sênior,Remoto,SQL
+12980474,Análise de Dados / BI,Sênior,Remoto,Looker
+12980474,Análise de Dados / BI,Sênior,Remoto,GCP
+12980474,Análise de Dados / BI,Sênior,Remoto,Inglês
+12955058,Análise de Dados / BI,Sênior,Remoto,Python
+12955058,Análise de Dados / BI,Sênior,Remoto,SQL
+12955058,Análise de Dados / BI,Sênior,Remoto,Pandas
+12955058,Análise de Dados / BI,Sênior,Remoto,Spark
+12955058,Análise de Dados / BI,Sênior,Remoto,Databricks
+12955058,Análise de Dados / BI,Sênior,Remoto,Estatística
+12955058,Análise de Dados / BI,Sênior,Remoto,IA Generativa / LLM
+12960460,Outros,Não informado,Presencial,Excel
+12960460,Outros,Não informado,Presencial,Power BI
+12960460,Outros,Não informado,Presencial,Estatística
+12973585,Outros,Estágio,Presencial,Python
+12973585,Outros,Estágio,Presencial,Excel
+12973585,Outros,Estágio,Presencial,Power BI
+12973585,Outros,Estágio,Presencial,Inglês
+12912456,Outros,Sênior,Remoto,Python
+12912456,Outros,Sênior,Remoto,SQL
+12912456,Outros,Sênior,Remoto,Airflow
+12912456,Outros,Sênior,Remoto,dbt
+12912456,Outros,Sênior,Remoto,GCP
+12613485,Análise de Dados / BI,Não informado,Presencial,Python
+12613485,Análise de Dados / BI,Não informado,Presencial,SQL
+12613485,Análise de Dados / BI,Não informado,Presencial,Power BI
+12613485,Análise de Dados / BI,Não informado,Presencial,Pandas
+12613485,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12971881,Engenharia de Dados,Não informado,Híbrido,Spark
+12971881,Engenharia de Dados,Não informado,Híbrido,Databricks
+12971881,Engenharia de Dados,Não informado,Híbrido,AWS
+12971881,Engenharia de Dados,Não informado,Híbrido,Azure
+12971881,Engenharia de Dados,Não informado,Híbrido,GCP
+12971881,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12969315,Outros,Não informado,Presencial,Python
+12969315,Outros,Não informado,Presencial,Excel
+12969315,Outros,Não informado,Presencial,Power BI
+12969315,Outros,Não informado,Presencial,ETL/ELT
+12969315,Outros,Não informado,Presencial,Estatística
+12968915,Outros,Estágio,Presencial,Power BI
+12968915,Outros,Estágio,Presencial,IA Generativa / LLM
+12968915,Outros,Estágio,Presencial,Inglês
+12873112,Outros,Liderança,Híbrido,SQL
+12873112,Outros,Liderança,Híbrido,Power BI
+12873112,Outros,Liderança,Híbrido,Databricks
+12873112,Outros,Liderança,Híbrido,Azure
+12873112,Outros,Liderança,Híbrido,IA Generativa / LLM
+12873112,Outros,Liderança,Híbrido,Inglês
+12963073,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+12966803,Outros,Pleno,Híbrido,SQL
+12966803,Outros,Pleno,Híbrido,ETL/ELT
+12966956,Análise de Dados / BI,Não informado,Presencial,Estatística
+12964135,Outros,Sênior,Remoto,SQL
+12963253,Engenharia de Dados,Especialista,Remoto,Airflow
+12963253,Engenharia de Dados,Especialista,Remoto,dbt
+12963253,Engenharia de Dados,Especialista,Remoto,GCP
+12963253,Engenharia de Dados,Especialista,Remoto,IA Generativa / LLM
+12955821,Análise de Dados / BI,Sênior,Híbrido,Python
+12955821,Análise de Dados / BI,Sênior,Híbrido,SQL
+12955821,Análise de Dados / BI,Sênior,Híbrido,R
+12955821,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12955821,Análise de Dados / BI,Sênior,Híbrido,Tableau
+12955821,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12955821,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12962992,Outros,Pleno,Remoto,Python
+12962992,Outros,Pleno,Remoto,SQL
+12962992,Outros,Pleno,Remoto,AWS
+12962992,Outros,Pleno,Remoto,Inglês
+12959777,Outros,Liderança,Presencial,Estatística
+12959777,Outros,Liderança,Presencial,IA Generativa / LLM
+12958861,Análise de Dados / BI,Pleno,Híbrido,SQL
+12958861,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12958861,Análise de Dados / BI,Pleno,Híbrido,IA Generativa / LLM
+12954636,Análise de Dados / BI,Sênior,Híbrido,Python
+12954636,Análise de Dados / BI,Sênior,Híbrido,SQL
+12954636,Análise de Dados / BI,Sênior,Híbrido,Looker
+12954636,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12956632,Outros,Estágio,Presencial,Power BI
+12956632,Outros,Estágio,Presencial,Tableau
+12956632,Outros,Estágio,Presencial,Looker
+12956632,Outros,Estágio,Presencial,Estatística
+12937557,Análise de Dados / BI,Não informado,Híbrido,Excel
+12937557,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12937557,Análise de Dados / BI,Não informado,Híbrido,Looker
+12937557,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12946123,Análise de Dados / BI,Sênior,Remoto,Python
+12946123,Análise de Dados / BI,Sênior,Remoto,SQL
+12946123,Análise de Dados / BI,Sênior,Remoto,Databricks
+12946123,Análise de Dados / BI,Sênior,Remoto,Inglês
+12949147,Análise de Dados / BI,Não informado,Presencial,Python
+12949147,Análise de Dados / BI,Não informado,Presencial,SQL
+12949147,Análise de Dados / BI,Não informado,Presencial,R
+12949147,Análise de Dados / BI,Não informado,Presencial,Excel
+12949147,Análise de Dados / BI,Não informado,Presencial,Power BI
+12949147,Análise de Dados / BI,Não informado,Presencial,Tableau
+12949147,Análise de Dados / BI,Não informado,Presencial,Estatística
+12953481,Análise de Dados / BI,Não informado,Presencial,SQL
+12917566,Outros,Pleno,Híbrido,Python
+12917566,Outros,Pleno,Híbrido,SQL
+12917566,Outros,Pleno,Híbrido,GCP
+12949843,Análise de Dados / BI,Sênior,Híbrido,Python
+12949843,Análise de Dados / BI,Sênior,Híbrido,SQL
+12949843,Análise de Dados / BI,Sênior,Híbrido,Excel
+12949843,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12949843,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+12949843,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12850414,Análise de Dados / BI,Sênior,Presencial,SQL
+12850414,Análise de Dados / BI,Sênior,Presencial,Excel
+12850414,Análise de Dados / BI,Sênior,Presencial,Power BI
+12850414,Análise de Dados / BI,Sênior,Presencial,Estatística
+12951699,Análise de Dados / BI,Júnior,Híbrido,SQL
+12951699,Análise de Dados / BI,Júnior,Híbrido,Excel
+12951699,Análise de Dados / BI,Júnior,Híbrido,Power BI
+12951699,Análise de Dados / BI,Júnior,Híbrido,dbt
+12951699,Análise de Dados / BI,Júnior,Híbrido,Snowflake
+12951699,Análise de Dados / BI,Júnior,Híbrido,ETL/ELT
+12951699,Análise de Dados / BI,Júnior,Híbrido,Estatística
+12949320,Engenharia de Dados,Pleno,Remoto,Python
+12949320,Engenharia de Dados,Pleno,Remoto,SQL
+12949320,Engenharia de Dados,Pleno,Remoto,Power BI
+12949320,Engenharia de Dados,Pleno,Remoto,Spark
+12949320,Engenharia de Dados,Pleno,Remoto,Databricks
+12949320,Engenharia de Dados,Pleno,Remoto,Git
+12950508,Análise de Dados / BI,Pleno,Híbrido,SQL
+12950508,Análise de Dados / BI,Pleno,Híbrido,Excel
+12950508,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12950110,Outros,Sênior,Presencial,SQL
+12950110,Outros,Sênior,Presencial,Spark
+12950110,Outros,Sênior,Presencial,AWS
+12950110,Outros,Sênior,Presencial,Azure
+12950110,Outros,Sênior,Presencial,GCP
+12950110,Outros,Sênior,Presencial,Git
+12950110,Outros,Sênior,Presencial,Kafka
+12950110,Outros,Sênior,Presencial,Machine Learning
+12950110,Outros,Sênior,Presencial,IA Generativa / LLM
+12949975,Engenharia de Dados,Sênior,Híbrido,SQL
+12949975,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+12948167,Outros,Estágio,Presencial,Power BI
+12948167,Outros,Estágio,Presencial,Inglês
+12941708,Análise de Dados / BI,Não informado,Remoto,Python
+12941708,Análise de Dados / BI,Não informado,Remoto,SQL
+12941708,Análise de Dados / BI,Não informado,Remoto,Excel
+12941708,Análise de Dados / BI,Não informado,Remoto,Power BI
+12941708,Análise de Dados / BI,Não informado,Remoto,GCP
+12941708,Análise de Dados / BI,Não informado,Remoto,Estatística
+12941708,Análise de Dados / BI,Não informado,Remoto,IA Generativa / LLM
+12948326,Outros,Especialista,Híbrido,Python
+12948326,Outros,Especialista,Híbrido,SQL
+12948326,Outros,Especialista,Híbrido,Excel
+12948326,Outros,Especialista,Híbrido,Power BI
+12948326,Outros,Especialista,Híbrido,Pandas
+12948326,Outros,Especialista,Híbrido,Airflow
+12948326,Outros,Especialista,Híbrido,dbt
+12948326,Outros,Especialista,Híbrido,Snowflake
+12948326,Outros,Especialista,Híbrido,Azure
+12948326,Outros,Especialista,Híbrido,Git
+12948326,Outros,Especialista,Híbrido,Estatística
+12948326,Outros,Especialista,Híbrido,Scikit-learn
+12948326,Outros,Especialista,Híbrido,Deep Learning
+12947657,Ciência de Dados / ML,Especialista,Híbrido,Estatística
+12947657,Ciência de Dados / ML,Especialista,Híbrido,IA Generativa / LLM
+12947657,Ciência de Dados / ML,Especialista,Híbrido,Inglês
+12946727,Outros,Pleno,Híbrido,Python
+12946727,Outros,Pleno,Híbrido,SQL
+12946727,Outros,Pleno,Híbrido,AWS
+12946727,Outros,Pleno,Híbrido,Inglês
+12945237,Análise de Dados / BI,Pleno,Híbrido,SQL
+12945237,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12945237,Análise de Dados / BI,Pleno,Híbrido,Spark
+12945237,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12945237,Análise de Dados / BI,Pleno,Híbrido,AWS
+12945237,Análise de Dados / BI,Pleno,Híbrido,Git
+12935002,Engenharia de Dados,Não informado,Híbrido,SQL
+12935002,Engenharia de Dados,Não informado,Híbrido,Excel
+12935002,Engenharia de Dados,Não informado,Híbrido,Databricks
+12935002,Engenharia de Dados,Não informado,Híbrido,Azure
+12935002,Engenharia de Dados,Não informado,Híbrido,Git
+12935002,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12935002,Engenharia de Dados,Não informado,Híbrido,Estatística
+12935002,Engenharia de Dados,Não informado,Híbrido,Machine Learning
+12944252,Engenharia de Dados,Sênior,Híbrido,Python
+12944252,Engenharia de Dados,Sênior,Híbrido,SQL
+12944252,Engenharia de Dados,Sênior,Híbrido,Spark
+12944252,Engenharia de Dados,Sênior,Híbrido,Airflow
+12944252,Engenharia de Dados,Sênior,Híbrido,dbt
+12944252,Engenharia de Dados,Sênior,Híbrido,Databricks
+12944252,Engenharia de Dados,Sênior,Híbrido,AWS
+12944252,Engenharia de Dados,Sênior,Híbrido,Azure
+12944252,Engenharia de Dados,Sênior,Híbrido,GCP
+12944252,Engenharia de Dados,Sênior,Híbrido,Git
+12944252,Engenharia de Dados,Sênior,Híbrido,Estatística
+12601655,Outros,Júnior,Híbrido,SQL
+12601655,Outros,Júnior,Híbrido,Docker
+12601655,Outros,Júnior,Híbrido,Git
+12601655,Outros,Júnior,Híbrido,IA Generativa / LLM
+12938282,Análise de Dados / BI,Sênior,Híbrido,SQL
+12938282,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12938282,Análise de Dados / BI,Sênior,Híbrido,Snowflake
+12938282,Análise de Dados / BI,Sênior,Híbrido,AWS
+12938282,Análise de Dados / BI,Sênior,Híbrido,Git
+12942427,Engenharia de Dados,Sênior,Presencial,Python
+12942427,Engenharia de Dados,Sênior,Presencial,SQL
+12942427,Engenharia de Dados,Sênior,Presencial,Power BI
+12942427,Engenharia de Dados,Sênior,Presencial,Spark
+12942427,Engenharia de Dados,Sênior,Presencial,Databricks
+12942427,Engenharia de Dados,Sênior,Presencial,Azure
+12942427,Engenharia de Dados,Sênior,Presencial,Git
+12942427,Engenharia de Dados,Sênior,Presencial,Inglês
+12942080,Outros,Não informado,Remoto,Inglês
+12941461,Análise de Dados / BI,Sênior,Presencial,Python
+12941461,Análise de Dados / BI,Sênior,Presencial,SQL
+12941461,Análise de Dados / BI,Sênior,Presencial,R
+12941461,Análise de Dados / BI,Sênior,Presencial,Power BI
+12941461,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12941461,Análise de Dados / BI,Sênior,Presencial,Estatística
+12941461,Análise de Dados / BI,Sênior,Presencial,Inglês
+12941210,Análise de Dados / BI,Júnior,Presencial,Python
+12941210,Análise de Dados / BI,Júnior,Presencial,Excel
+12941210,Análise de Dados / BI,Júnior,Presencial,Power BI
+12941210,Análise de Dados / BI,Júnior,Presencial,Estatística
+12633984,Análise de Dados / BI,Sênior,Presencial,SQL
+12633984,Análise de Dados / BI,Sênior,Presencial,Power BI
+12633984,Análise de Dados / BI,Sênior,Presencial,Tableau
+12633984,Análise de Dados / BI,Sênior,Presencial,Looker
+12633984,Análise de Dados / BI,Sênior,Presencial,dbt
+12633984,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12633984,Análise de Dados / BI,Sênior,Presencial,Estatística
+12633984,Análise de Dados / BI,Sênior,Presencial,Inglês
+12940309,Análise de Dados / BI,Sênior,Híbrido,Python
+12940309,Análise de Dados / BI,Sênior,Híbrido,R
+12940309,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12940309,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12940309,Análise de Dados / BI,Sênior,Híbrido,Azure
+12940309,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+12940309,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12933788,Análise de Dados / BI,Sênior,Híbrido,Excel
+12933788,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12933788,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12936570,Outros,Especialista,Híbrido,Python
+12936570,Outros,Especialista,Híbrido,Excel
+12936570,Outros,Especialista,Híbrido,Power BI
+12936570,Outros,Especialista,Híbrido,Databricks
+12936570,Outros,Especialista,Híbrido,Estatística
+12935887,Engenharia de Dados,Não informado,Híbrido,Python
+12935887,Engenharia de Dados,Não informado,Híbrido,SQL
+12935887,Engenharia de Dados,Não informado,Híbrido,Power BI
+12935887,Engenharia de Dados,Não informado,Híbrido,AWS
+12935887,Engenharia de Dados,Não informado,Híbrido,Inglês
+12903659,Análise de Dados / BI,Pleno,Presencial,Azure
+12903659,Análise de Dados / BI,Pleno,Presencial,Inglês
+12897158,Análise de Dados / BI,Pleno,Presencial,Azure
+12897158,Análise de Dados / BI,Pleno,Presencial,Inglês
+12933253,Análise de Dados / BI,Sênior,Híbrido,Python
+12933253,Análise de Dados / BI,Sênior,Híbrido,SQL
+12933253,Análise de Dados / BI,Sênior,Híbrido,R
+12933253,Análise de Dados / BI,Sênior,Híbrido,Excel
+12933253,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12933253,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12933253,Análise de Dados / BI,Sênior,Híbrido,Inglês
+12855540,Outros,Especialista,Híbrido,Python
+12855540,Outros,Especialista,Híbrido,SQL
+12855540,Outros,Especialista,Híbrido,Power BI
+12855540,Outros,Especialista,Híbrido,Tableau
+12855540,Outros,Especialista,Híbrido,Spark
+12855540,Outros,Especialista,Híbrido,AWS
+12855540,Outros,Especialista,Híbrido,Azure
+12855540,Outros,Especialista,Híbrido,GCP
+12855540,Outros,Especialista,Híbrido,Estatística
+12855540,Outros,Especialista,Híbrido,Machine Learning
+12855540,Outros,Especialista,Híbrido,Deep Learning
+12930910,Ciência de Dados / ML,Não informado,Remoto,Python
+12930910,Ciência de Dados / ML,Não informado,Remoto,Pandas
+12930910,Ciência de Dados / ML,Não informado,Remoto,Spark
+12930910,Ciência de Dados / ML,Não informado,Remoto,Databricks
+12930910,Ciência de Dados / ML,Não informado,Remoto,AWS
+12930910,Ciência de Dados / ML,Não informado,Remoto,Azure
+12930910,Ciência de Dados / ML,Não informado,Remoto,GCP
+12930910,Ciência de Dados / ML,Não informado,Remoto,Git
+12930910,Ciência de Dados / ML,Não informado,Remoto,Estatística
+12930910,Ciência de Dados / ML,Não informado,Remoto,Machine Learning
+12930910,Ciência de Dados / ML,Não informado,Remoto,Scikit-learn
+12930910,Ciência de Dados / ML,Não informado,Remoto,Deep Learning
+12929479,Análise de Dados / BI,Não informado,Híbrido,Python
+12929479,Análise de Dados / BI,Não informado,Híbrido,SQL
+12929479,Análise de Dados / BI,Não informado,Híbrido,Pandas
+12929479,Análise de Dados / BI,Não informado,Híbrido,Databricks
+12929479,Análise de Dados / BI,Não informado,Híbrido,Azure
+12929479,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12924907,Ciência de Dados / ML,Especialista,Remoto,Python
+12924907,Ciência de Dados / ML,Especialista,Remoto,SQL
+12924907,Ciência de Dados / ML,Especialista,Remoto,Estatística
+12924907,Ciência de Dados / ML,Especialista,Remoto,Machine Learning
+12924026,Ciência de Dados / ML,Sênior,Remoto,Databricks
+12924026,Ciência de Dados / ML,Sênior,Remoto,AWS
+12924026,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+12924026,Ciência de Dados / ML,Sênior,Remoto,Scikit-learn
+12924026,Ciência de Dados / ML,Sênior,Remoto,Deep Learning
+12859750,Ciência de Dados / ML,Estágio,Presencial,Python
+12859750,Ciência de Dados / ML,Estágio,Presencial,SQL
+12859750,Ciência de Dados / ML,Estágio,Presencial,Power BI
+12859750,Ciência de Dados / ML,Estágio,Presencial,Pandas
+12859750,Ciência de Dados / ML,Estágio,Presencial,Git
+12859750,Ciência de Dados / ML,Estágio,Presencial,Estatística
+12859750,Ciência de Dados / ML,Estágio,Presencial,Machine Learning
+12859750,Ciência de Dados / ML,Estágio,Presencial,Scikit-learn
+12859750,Ciência de Dados / ML,Estágio,Presencial,IA Generativa / LLM
+12859750,Ciência de Dados / ML,Estágio,Presencial,Inglês
+12855294,Outros,Estágio,Híbrido,Excel
+12880032,Ciência de Dados / ML,Sênior,Híbrido,Python
+12880032,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12880032,Ciência de Dados / ML,Sênior,Híbrido,AWS
+12880032,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12924227,Análise de Dados / BI,Sênior,Presencial,Python
+12924227,Análise de Dados / BI,Sênior,Presencial,SQL
+12924227,Análise de Dados / BI,Sênior,Presencial,Power BI
+12924227,Análise de Dados / BI,Sênior,Presencial,Airflow
+12924227,Análise de Dados / BI,Sênior,Presencial,AWS
+12924227,Análise de Dados / BI,Sênior,Presencial,GCP
+12924227,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12924227,Análise de Dados / BI,Sênior,Presencial,Estatística
+12924227,Análise de Dados / BI,Sênior,Presencial,Inglês
+12923220,Análise de Dados / BI,Não informado,Presencial,Python
+12923220,Análise de Dados / BI,Não informado,Presencial,SQL
+12923220,Análise de Dados / BI,Não informado,Presencial,Power BI
+12923220,Análise de Dados / BI,Não informado,Presencial,Airflow
+12923220,Análise de Dados / BI,Não informado,Presencial,Databricks
+12923220,Análise de Dados / BI,Não informado,Presencial,GCP
+12923220,Análise de Dados / BI,Não informado,Presencial,Git
+12923220,Análise de Dados / BI,Não informado,Presencial,IA Generativa / LLM
+12923112,Ciência de Dados / ML,Sênior,Remoto,Python
+12923112,Ciência de Dados / ML,Sênior,Remoto,SQL
+12923112,Ciência de Dados / ML,Sênior,Remoto,Power BI
+12923112,Ciência de Dados / ML,Sênior,Remoto,Pandas
+12923112,Ciência de Dados / ML,Sênior,Remoto,Docker
+12923112,Ciência de Dados / ML,Sênior,Remoto,Git
+12923112,Ciência de Dados / ML,Sênior,Remoto,Estatística
+12923112,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+12923112,Ciência de Dados / ML,Sênior,Remoto,Scikit-learn
+12923112,Ciência de Dados / ML,Sênior,Remoto,Deep Learning
+12923112,Ciência de Dados / ML,Sênior,Remoto,Inglês
+12921749,Outros,Estágio,Presencial,Python
+12921749,Outros,Estágio,Presencial,SQL
+12921749,Outros,Estágio,Presencial,Excel
+12921749,Outros,Estágio,Presencial,Power BI
+12920842,Ciência de Dados / ML,Não informado,Híbrido,Estatística
+12920842,Ciência de Dados / ML,Não informado,Híbrido,Machine Learning
+12879840,Outros,Liderança,Presencial,Spark
+12879840,Outros,Liderança,Presencial,Databricks
+12879840,Outros,Liderança,Presencial,AWS
+12879840,Outros,Liderança,Presencial,Azure
+12879840,Outros,Liderança,Presencial,Git
+12879840,Outros,Liderança,Presencial,ETL/ELT
+12879840,Outros,Liderança,Presencial,Estatística
+12907312,Análise de Dados / BI,Não informado,Híbrido,Python
+12907312,Análise de Dados / BI,Não informado,Híbrido,SQL
+12907312,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12907312,Análise de Dados / BI,Não informado,Híbrido,Databricks
+12907312,Análise de Dados / BI,Não informado,Híbrido,Azure
+12907312,Análise de Dados / BI,Não informado,Híbrido,Git
+12907312,Análise de Dados / BI,Não informado,Híbrido,ETL/ELT
+12907312,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12907312,Análise de Dados / BI,Não informado,Híbrido,Machine Learning
+12815457,Análise de Dados / BI,Júnior,Presencial,Excel
+12815457,Análise de Dados / BI,Júnior,Presencial,Power BI
+12815457,Análise de Dados / BI,Júnior,Presencial,Inglês
+12915898,Outros,Liderança,Híbrido,Python
+12915898,Outros,Liderança,Híbrido,SQL
+12915898,Outros,Liderança,Híbrido,AWS
+12915898,Outros,Liderança,Híbrido,Machine Learning
+12915898,Outros,Liderança,Híbrido,IA Generativa / LLM
+12919571,Engenharia de Dados,Não informado,Híbrido,Python
+12919571,Engenharia de Dados,Não informado,Híbrido,Spark
+12919571,Engenharia de Dados,Não informado,Híbrido,Airflow
+12919571,Engenharia de Dados,Não informado,Híbrido,Databricks
+12919571,Engenharia de Dados,Não informado,Híbrido,Snowflake
+12919571,Engenharia de Dados,Não informado,Híbrido,AWS
+12913614,Engenharia de Dados,Pleno,Híbrido,Python
+12913614,Engenharia de Dados,Pleno,Híbrido,SQL
+12913614,Engenharia de Dados,Pleno,Híbrido,Spark
+12913614,Engenharia de Dados,Pleno,Híbrido,Airflow
+12913614,Engenharia de Dados,Pleno,Híbrido,dbt
+12913614,Engenharia de Dados,Pleno,Híbrido,AWS
+12913614,Engenharia de Dados,Pleno,Híbrido,Azure
+12913614,Engenharia de Dados,Pleno,Híbrido,GCP
+12913614,Engenharia de Dados,Pleno,Híbrido,ETL/ELT
+12913614,Engenharia de Dados,Pleno,Híbrido,Estatística
+12916643,Outros,Estágio,Híbrido,Excel
+12916643,Outros,Estágio,Híbrido,Power BI
+12858666,Análise de Dados / BI,Pleno,Presencial,Estatística
+12874667,Outros,Não informado,Híbrido,SQL
+12874667,Outros,Não informado,Híbrido,AWS
+12912897,Análise de Dados / BI,Pleno,Híbrido,Python
+12912897,Análise de Dados / BI,Pleno,Híbrido,SQL
+12912897,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12912897,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12912897,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12912897,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12879958,Outros,Não informado,Presencial,SQL
+12902384,Análise de Dados / BI,Não informado,Presencial,Excel
+12902384,Análise de Dados / BI,Não informado,Presencial,Power BI
+12902384,Análise de Dados / BI,Não informado,Presencial,Estatística
+12907537,Engenharia de Dados,Pleno,Híbrido,Python
+12907537,Engenharia de Dados,Pleno,Híbrido,SQL
+12907537,Engenharia de Dados,Pleno,Híbrido,Spark
+12907537,Engenharia de Dados,Pleno,Híbrido,Airflow
+12907537,Engenharia de Dados,Pleno,Híbrido,dbt
+12907537,Engenharia de Dados,Pleno,Híbrido,AWS
+12907537,Engenharia de Dados,Pleno,Híbrido,Git
+12907362,Outros,Não informado,Presencial,Python
+12907362,Outros,Não informado,Presencial,SQL
+12907362,Outros,Não informado,Presencial,R
+12907362,Outros,Não informado,Presencial,Excel
+12907362,Outros,Não informado,Presencial,Power BI
+12907362,Outros,Não informado,Presencial,Estatística
+12907362,Outros,Não informado,Presencial,Machine Learning
+12896786,Outros,Especialista,Presencial,Python
+12896786,Outros,Especialista,Presencial,SQL
+12896786,Outros,Especialista,Presencial,R
+12896786,Outros,Especialista,Presencial,Power BI
+12896786,Outros,Especialista,Presencial,Tableau
+12896786,Outros,Especialista,Presencial,Spark
+12896786,Outros,Especialista,Presencial,Estatística
+12896786,Outros,Especialista,Presencial,Machine Learning
+12905834,Engenharia de Dados,Não informado,Híbrido,SQL
+12905834,Engenharia de Dados,Não informado,Híbrido,Spark
+12905834,Engenharia de Dados,Não informado,Híbrido,Airflow
+12905834,Engenharia de Dados,Não informado,Híbrido,AWS
+12905834,Engenharia de Dados,Não informado,Híbrido,Azure
+12905834,Engenharia de Dados,Não informado,Híbrido,GCP
+12906893,Outros,Estágio,Híbrido,SQL
+12906893,Outros,Estágio,Híbrido,Excel
+12906893,Outros,Estágio,Híbrido,Inglês
+12904800,Análise de Dados / BI,Não informado,Híbrido,SQL
+12904800,Análise de Dados / BI,Não informado,Híbrido,Excel
+12904800,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12904800,Análise de Dados / BI,Não informado,Híbrido,Snowflake
+12904800,Análise de Dados / BI,Não informado,Híbrido,Inglês
+12896974,Engenharia de Dados,Sênior,Híbrido,SQL
+12896974,Engenharia de Dados,Sênior,Híbrido,Power BI
+12897035,Engenharia de Dados,Sênior,Híbrido,SQL
+12897035,Engenharia de Dados,Sênior,Híbrido,Power BI
+12790936,Análise de Dados / BI,Não informado,Presencial,Python
+12790936,Análise de Dados / BI,Não informado,Presencial,SQL
+12900217,Análise de Dados / BI,Sênior,Híbrido,Python
+12900217,Análise de Dados / BI,Sênior,Híbrido,SQL
+12900217,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12900217,Análise de Dados / BI,Sênior,Híbrido,Tableau
+12900217,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12888441,Engenharia de Dados,Especialista,Remoto,Python
+12888441,Engenharia de Dados,Especialista,Remoto,SQL
+12888441,Engenharia de Dados,Especialista,Remoto,Power BI
+12888441,Engenharia de Dados,Especialista,Remoto,Looker
+12888441,Engenharia de Dados,Especialista,Remoto,Pandas
+12888441,Engenharia de Dados,Especialista,Remoto,Spark
+12888441,Engenharia de Dados,Especialista,Remoto,Airflow
+12888441,Engenharia de Dados,Especialista,Remoto,Databricks
+12888441,Engenharia de Dados,Especialista,Remoto,AWS
+12888441,Engenharia de Dados,Especialista,Remoto,Azure
+12888441,Engenharia de Dados,Especialista,Remoto,GCP
+12888441,Engenharia de Dados,Especialista,Remoto,Git
+12888441,Engenharia de Dados,Especialista,Remoto,ETL/ELT
+12899511,Ciência de Dados / ML,Não informado,Presencial,Python
+12899511,Ciência de Dados / ML,Não informado,Presencial,SQL
+12899511,Ciência de Dados / ML,Não informado,Presencial,Power BI
+12899511,Ciência de Dados / ML,Não informado,Presencial,Git
+12899511,Ciência de Dados / ML,Não informado,Presencial,Estatística
+12899511,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+12899511,Ciência de Dados / ML,Não informado,Presencial,Inglês
+12866308,Análise de Dados / BI,Júnior,Híbrido,SQL
+12866308,Análise de Dados / BI,Júnior,Híbrido,Power BI
+12866308,Análise de Dados / BI,Júnior,Híbrido,Databricks
+12866308,Análise de Dados / BI,Júnior,Híbrido,Git
+12866308,Análise de Dados / BI,Júnior,Híbrido,Estatística
+12837289,Outros,Sênior,Remoto,Python
+12837289,Outros,Sênior,Remoto,SQL
+12837289,Outros,Sênior,Remoto,Power BI
+12837289,Outros,Sênior,Remoto,Tableau
+12837289,Outros,Sênior,Remoto,Looker
+12837289,Outros,Sênior,Remoto,Pandas
+12837289,Outros,Sênior,Remoto,Airflow
+12837289,Outros,Sênior,Remoto,Estatística
+12837289,Outros,Sênior,Remoto,Machine Learning
+12837289,Outros,Sênior,Remoto,Scikit-learn
+12837289,Outros,Sênior,Remoto,IA Generativa / LLM
+12837289,Outros,Sênior,Remoto,Inglês
+12663909,Análise de Dados / BI,Júnior,Híbrido,Python
+12663909,Análise de Dados / BI,Júnior,Híbrido,SQL
+12663909,Análise de Dados / BI,Júnior,Híbrido,Power BI
+12663909,Análise de Dados / BI,Júnior,Híbrido,Databricks
+12663909,Análise de Dados / BI,Júnior,Híbrido,Snowflake
+12891529,Análise de Dados / BI,Pleno,Híbrido,Excel
+12891529,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12891529,Análise de Dados / BI,Pleno,Híbrido,Inglês
+12891273,Ciência de Dados / ML,Não informado,Presencial,Python
+12891273,Ciência de Dados / ML,Não informado,Presencial,SQL
+12891273,Ciência de Dados / ML,Não informado,Presencial,Power BI
+12891273,Ciência de Dados / ML,Não informado,Presencial,Spark
+12891273,Ciência de Dados / ML,Não informado,Presencial,Databricks
+12891273,Ciência de Dados / ML,Não informado,Presencial,Estatística
+12891273,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+12892373,Análise de Dados / BI,Sênior,Remoto,Python
+12892373,Análise de Dados / BI,Sênior,Remoto,SQL
+12892373,Análise de Dados / BI,Sênior,Remoto,Power BI
+12892373,Análise de Dados / BI,Sênior,Remoto,Pandas
+12892373,Análise de Dados / BI,Sênior,Remoto,Estatística
+12892373,Análise de Dados / BI,Sênior,Remoto,Machine Learning
+12888971,Análise de Dados / BI,Não informado,Presencial,Python
+12888971,Análise de Dados / BI,Não informado,Presencial,SQL
+12888971,Análise de Dados / BI,Não informado,Presencial,Power BI
+12888971,Análise de Dados / BI,Não informado,Presencial,Databricks
+12888971,Análise de Dados / BI,Não informado,Presencial,Estatística
+12888971,Análise de Dados / BI,Não informado,Presencial,IA Generativa / LLM
+12891329,Outros,Estágio,Híbrido,Power BI
+12891161,Outros,Não informado,Presencial,Estatística
+12891161,Outros,Não informado,Presencial,Inglês
+12686457,Outros,Não informado,Presencial,SQL
+12686457,Outros,Não informado,Presencial,Inglês
+12888273,Análise de Dados / BI,Não informado,Presencial,Python
+12888273,Análise de Dados / BI,Não informado,Presencial,SQL
+12888273,Análise de Dados / BI,Não informado,Presencial,Power BI
+12888273,Análise de Dados / BI,Não informado,Presencial,Estatística
+12878852,Análise de Dados / BI,Não informado,Presencial,Python
+12878852,Análise de Dados / BI,Não informado,Presencial,SQL
+12878852,Análise de Dados / BI,Não informado,Presencial,R
+12878852,Análise de Dados / BI,Não informado,Presencial,Excel
+12878852,Análise de Dados / BI,Não informado,Presencial,Power BI
+12878852,Análise de Dados / BI,Não informado,Presencial,Estatística
+12882393,Análise de Dados / BI,Pleno,Presencial,SQL
+12882393,Análise de Dados / BI,Pleno,Presencial,Excel
+12882393,Análise de Dados / BI,Pleno,Presencial,Power BI
+12882393,Análise de Dados / BI,Pleno,Presencial,ETL/ELT
+12840718,Engenharia de Dados,Sênior,Híbrido,Python
+12840718,Engenharia de Dados,Sênior,Híbrido,SQL
+12840718,Engenharia de Dados,Sênior,Híbrido,Spark
+12840718,Engenharia de Dados,Sênior,Híbrido,Airflow
+12840718,Engenharia de Dados,Sênior,Híbrido,dbt
+12840718,Engenharia de Dados,Sênior,Híbrido,Databricks
+12840718,Engenharia de Dados,Sênior,Híbrido,Azure
+12840718,Engenharia de Dados,Sênior,Híbrido,GCP
+12840718,Engenharia de Dados,Sênior,Híbrido,Git
+12840718,Engenharia de Dados,Sênior,Híbrido,Kafka
+12840718,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+12864719,Análise de Dados / BI,Sênior,Híbrido,Python
+12864719,Análise de Dados / BI,Sênior,Híbrido,SQL
+12864719,Análise de Dados / BI,Sênior,Híbrido,R
+12864719,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12864719,Análise de Dados / BI,Sênior,Híbrido,Tableau
+12864719,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12879707,Análise de Dados / BI,Pleno,Remoto,SQL
+12879707,Análise de Dados / BI,Pleno,Remoto,Excel
+12879707,Análise de Dados / BI,Pleno,Remoto,Power BI
+12860752,Análise de Dados / BI,Não informado,Presencial,Excel
+12860752,Análise de Dados / BI,Não informado,Presencial,Power BI
+12860752,Análise de Dados / BI,Não informado,Presencial,Tableau
+12879619,Engenharia de Dados,Não informado,Remoto,SQL
+12878692,Outros,Não informado,Presencial,R
+12874769,Análise de Dados / BI,Pleno,Híbrido,SQL
+12874769,Análise de Dados / BI,Pleno,Híbrido,Excel
+12874769,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12874769,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12874827,Outros,Não informado,Presencial,Excel
+12874827,Outros,Não informado,Presencial,Power BI
+12806500,Ciência de Dados / ML,Não informado,Presencial,Python
+12806500,Ciência de Dados / ML,Não informado,Presencial,SQL
+12806500,Ciência de Dados / ML,Não informado,Presencial,Power BI
+12806500,Ciência de Dados / ML,Não informado,Presencial,Airflow
+12806500,Ciência de Dados / ML,Não informado,Presencial,GCP
+12806500,Ciência de Dados / ML,Não informado,Presencial,Git
+12806500,Ciência de Dados / ML,Não informado,Presencial,Estatística
+12806500,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+12806500,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+12867693,Outros,Especialista,Híbrido,Python
+12867693,Outros,Especialista,Híbrido,SQL
+12867693,Outros,Especialista,Híbrido,R
+12867693,Outros,Especialista,Híbrido,Git
+12867693,Outros,Especialista,Híbrido,Estatística
+12867693,Outros,Especialista,Híbrido,Machine Learning
+12867693,Outros,Especialista,Híbrido,Scikit-learn
+12867693,Outros,Especialista,Híbrido,Deep Learning
+12871847,Outros,Não informado,Remoto,Databricks
+12871847,Outros,Não informado,Remoto,AWS
+12871847,Outros,Não informado,Remoto,Azure
+12871847,Outros,Não informado,Remoto,Inglês
+12840923,Análise de Dados / BI,Pleno,Híbrido,Python
+12840923,Análise de Dados / BI,Pleno,Híbrido,SQL
+12840923,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12840923,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12840923,Análise de Dados / BI,Pleno,Híbrido,AWS
+12840923,Análise de Dados / BI,Pleno,Híbrido,Git
+12840923,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12840923,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12794387,Outros,Não informado,Remoto,SQL
+12839855,Análise de Dados / BI,Sênior,Presencial,Estatística
+12816745,Análise de Dados / BI,Não informado,Presencial,SQL
+12816745,Análise de Dados / BI,Não informado,Presencial,Excel
+12816745,Análise de Dados / BI,Não informado,Presencial,Power BI
+12816745,Análise de Dados / BI,Não informado,Presencial,Estatística
+12870601,Análise de Dados / BI,Não informado,Presencial,Excel
+12870601,Análise de Dados / BI,Não informado,Presencial,Power BI
+12870601,Análise de Dados / BI,Não informado,Presencial,Tableau
+12870601,Análise de Dados / BI,Não informado,Presencial,Estatística
+12868715,Análise de Dados / BI,Não informado,Presencial,SQL
+12868715,Análise de Dados / BI,Não informado,Presencial,Inglês
+12857155,Análise de Dados / BI,Não informado,Presencial,Estatística
+12777360,Ciência de Dados / ML,Não informado,Híbrido,Python
+12777360,Ciência de Dados / ML,Não informado,Híbrido,SQL
+12777360,Ciência de Dados / ML,Não informado,Híbrido,Power BI
+12777360,Ciência de Dados / ML,Não informado,Híbrido,Databricks
+12777360,Ciência de Dados / ML,Não informado,Híbrido,Estatística
+12777360,Ciência de Dados / ML,Não informado,Híbrido,IA Generativa / LLM
+12825292,Engenharia de Dados,Não informado,Híbrido,AWS
+12825292,Engenharia de Dados,Não informado,Híbrido,Azure
+12825292,Engenharia de Dados,Não informado,Híbrido,GCP
+12825292,Engenharia de Dados,Não informado,Híbrido,Estatística
+12863431,Ciência de Dados / ML,Especialista,Híbrido,Python
+12863431,Ciência de Dados / ML,Especialista,Híbrido,SQL
+12863431,Ciência de Dados / ML,Especialista,Híbrido,R
+12863431,Ciência de Dados / ML,Especialista,Híbrido,Excel
+12863431,Ciência de Dados / ML,Especialista,Híbrido,Power BI
+12863431,Ciência de Dados / ML,Especialista,Híbrido,Tableau
+12863431,Ciência de Dados / ML,Especialista,Híbrido,Looker
+12863431,Ciência de Dados / ML,Especialista,Híbrido,Estatística
+12862719,Outros,Especialista,Híbrido,Databricks
+12862719,Outros,Especialista,Híbrido,Estatística
+12862719,Outros,Especialista,Híbrido,Machine Learning
+12599447,Outros,Especialista,Presencial,Python
+12599447,Outros,Especialista,Presencial,SQL
+12599447,Outros,Especialista,Presencial,Power BI
+12599447,Outros,Especialista,Presencial,Spark
+12599447,Outros,Especialista,Presencial,Databricks
+12599447,Outros,Especialista,Presencial,ETL/ELT
+12599447,Outros,Especialista,Presencial,Estatística
+12599447,Outros,Especialista,Presencial,Machine Learning
+12599447,Outros,Especialista,Presencial,Inglês
+12834716,Ciência de Dados / ML,Sênior,Remoto,Python
+12834716,Ciência de Dados / ML,Sênior,Remoto,Azure
+12834716,Ciência de Dados / ML,Sênior,Remoto,Git
+12834716,Ciência de Dados / ML,Sênior,Remoto,IA Generativa / LLM
+12833997,Outros,Especialista,Híbrido,AWS
+12833997,Outros,Especialista,Híbrido,Azure
+12833997,Outros,Especialista,Híbrido,Inglês
+12852154,Engenharia de Dados,Sênior,Híbrido,Python
+12852154,Engenharia de Dados,Sênior,Híbrido,SQL
+12852154,Engenharia de Dados,Sênior,Híbrido,Airflow
+12852154,Engenharia de Dados,Sênior,Híbrido,AWS
+12852154,Engenharia de Dados,Sênior,Híbrido,Azure
+12852154,Engenharia de Dados,Sênior,Híbrido,GCP
+12852154,Engenharia de Dados,Sênior,Híbrido,Git
+12852154,Engenharia de Dados,Sênior,Híbrido,Machine Learning
+12852154,Engenharia de Dados,Sênior,Híbrido,IA Generativa / LLM
+12851839,Outros,Não informado,Presencial,SQL
+12851839,Outros,Não informado,Presencial,Estatística
+12851718,Análise de Dados / BI,Sênior,Híbrido,Python
+12851718,Análise de Dados / BI,Sênior,Híbrido,SQL
+12851718,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12851718,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12851718,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12707465,Análise de Dados / BI,Sênior,Híbrido,Python
+12707465,Análise de Dados / BI,Sênior,Híbrido,SQL
+12707465,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12707465,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12707465,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12851494,Ciência de Dados / ML,Sênior,Híbrido,Python
+12851494,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12851494,Ciência de Dados / ML,Sênior,Híbrido,Power BI
+12851494,Ciência de Dados / ML,Sênior,Híbrido,Databricks
+12851494,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12851494,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12850874,Outros,Não informado,Remoto,SQL
+12764352,Análise de Dados / BI,Não informado,Remoto,Python
+12764352,Análise de Dados / BI,Não informado,Remoto,SQL
+12764352,Análise de Dados / BI,Não informado,Remoto,Excel
+12764352,Análise de Dados / BI,Não informado,Remoto,Power BI
+12764352,Análise de Dados / BI,Não informado,Remoto,Databricks
+12764352,Análise de Dados / BI,Não informado,Remoto,Estatística
+12764352,Análise de Dados / BI,Não informado,Remoto,IA Generativa / LLM
+12844437,Ciência de Dados / ML,Liderança,Híbrido,AWS
+12844437,Ciência de Dados / ML,Liderança,Híbrido,Azure
+12844437,Ciência de Dados / ML,Liderança,Híbrido,GCP
+12844437,Ciência de Dados / ML,Liderança,Híbrido,Machine Learning
+12844437,Ciência de Dados / ML,Liderança,Híbrido,IA Generativa / LLM
+12844366,Análise de Dados / BI,Pleno,Híbrido,Python
+12844366,Análise de Dados / BI,Pleno,Híbrido,SQL
+12844366,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12844366,Análise de Dados / BI,Pleno,Híbrido,Tableau
+12844366,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12844366,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12844366,Análise de Dados / BI,Pleno,Híbrido,Machine Learning
+12844174,Análise de Dados / BI,Júnior,Híbrido,SQL
+12844174,Análise de Dados / BI,Júnior,Híbrido,Excel
+12844174,Análise de Dados / BI,Júnior,Híbrido,Power BI
+12844174,Análise de Dados / BI,Júnior,Híbrido,Tableau
+12844174,Análise de Dados / BI,Júnior,Híbrido,ETL/ELT
+12844174,Análise de Dados / BI,Júnior,Híbrido,Estatística
+12844174,Análise de Dados / BI,Júnior,Híbrido,Machine Learning
+12842800,Ciência de Dados / ML,Pleno,Híbrido,Python
+12842800,Ciência de Dados / ML,Pleno,Híbrido,SQL
+12842800,Ciência de Dados / ML,Pleno,Híbrido,Pandas
+12842800,Ciência de Dados / ML,Pleno,Híbrido,GCP
+12842800,Ciência de Dados / ML,Pleno,Híbrido,Git
+12842800,Ciência de Dados / ML,Pleno,Híbrido,Estatística
+12842800,Ciência de Dados / ML,Pleno,Híbrido,Machine Learning
+12842800,Ciência de Dados / ML,Pleno,Híbrido,Scikit-learn
+12842800,Ciência de Dados / ML,Pleno,Híbrido,IA Generativa / LLM
+12841327,Ciência de Dados / ML,Não informado,Presencial,Python
+12841327,Ciência de Dados / ML,Não informado,Presencial,SQL
+12841327,Ciência de Dados / ML,Não informado,Presencial,Spark
+12841327,Ciência de Dados / ML,Não informado,Presencial,Databricks
+12841327,Ciência de Dados / ML,Não informado,Presencial,Git
+12841327,Ciência de Dados / ML,Não informado,Presencial,Estatística
+12841327,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+12841327,Ciência de Dados / ML,Não informado,Presencial,Inglês
+12840930,Análise de Dados / BI,Não informado,Presencial,Python
+12840930,Análise de Dados / BI,Não informado,Presencial,SQL
+12840930,Análise de Dados / BI,Não informado,Presencial,Excel
+12840930,Análise de Dados / BI,Não informado,Presencial,Power BI
+12840930,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12840930,Análise de Dados / BI,Não informado,Presencial,Estatística
+12840930,Análise de Dados / BI,Não informado,Presencial,Inglês
+12834054,Engenharia de Dados,Não informado,Híbrido,Python
+12834054,Engenharia de Dados,Não informado,Híbrido,SQL
+12834054,Engenharia de Dados,Não informado,Híbrido,Power BI
+12834054,Engenharia de Dados,Não informado,Híbrido,Tableau
+12834054,Engenharia de Dados,Não informado,Híbrido,Looker
+12834054,Engenharia de Dados,Não informado,Híbrido,Pandas
+12834054,Engenharia de Dados,Não informado,Híbrido,Spark
+12834054,Engenharia de Dados,Não informado,Híbrido,Airflow
+12834054,Engenharia de Dados,Não informado,Híbrido,AWS
+12834054,Engenharia de Dados,Não informado,Híbrido,Git
+12834054,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12796397,Análise de Dados / BI,Júnior,Presencial,Excel
+12796397,Análise de Dados / BI,Júnior,Presencial,Power BI
+12796397,Análise de Dados / BI,Júnior,Presencial,Estatística
+12796397,Análise de Dados / BI,Júnior,Presencial,Inglês
+12836060,Análise de Dados / BI,Pleno,Híbrido,Python
+12836060,Análise de Dados / BI,Pleno,Híbrido,SQL
+12836060,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12836060,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12836060,Análise de Dados / BI,Pleno,Híbrido,Azure
+12836060,Análise de Dados / BI,Pleno,Híbrido,Git
+12836060,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12836060,Análise de Dados / BI,Pleno,Híbrido,Machine Learning
+12836060,Análise de Dados / BI,Pleno,Híbrido,IA Generativa / LLM
+12831745,Outros,Especialista,Presencial,Python
+12831745,Outros,Especialista,Presencial,SQL
+12831745,Outros,Especialista,Presencial,Estatística
+12831745,Outros,Especialista,Presencial,Machine Learning
+12831745,Outros,Especialista,Presencial,IA Generativa / LLM
+12786538,Engenharia de Dados,Não informado,Híbrido,Python
+12786538,Engenharia de Dados,Não informado,Híbrido,SQL
+12786538,Engenharia de Dados,Não informado,Híbrido,Spark
+12786538,Engenharia de Dados,Não informado,Híbrido,Databricks
+12786538,Engenharia de Dados,Não informado,Híbrido,Azure
+12786538,Engenharia de Dados,Não informado,Híbrido,Git
+12786538,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12832319,Análise de Dados / BI,Sênior,Presencial,SQL
+12832319,Análise de Dados / BI,Sênior,Presencial,Excel
+12832319,Análise de Dados / BI,Sênior,Presencial,Power BI
+12827745,Análise de Dados / BI,Sênior,Remoto,Python
+12827745,Análise de Dados / BI,Sênior,Remoto,SQL
+12827745,Análise de Dados / BI,Sênior,Remoto,R
+12827745,Análise de Dados / BI,Sênior,Remoto,Power BI
+12827745,Análise de Dados / BI,Sênior,Remoto,Tableau
+12827745,Análise de Dados / BI,Sênior,Remoto,ETL/ELT
+12827745,Análise de Dados / BI,Sênior,Remoto,Estatística
+12827745,Análise de Dados / BI,Sênior,Remoto,Machine Learning
+12830169,Engenharia de Dados,Não informado,Híbrido,Python
+12830169,Engenharia de Dados,Não informado,Híbrido,R
+12830169,Engenharia de Dados,Não informado,Híbrido,Spark
+12830169,Engenharia de Dados,Não informado,Híbrido,Airflow
+12830169,Engenharia de Dados,Não informado,Híbrido,Snowflake
+12830169,Engenharia de Dados,Não informado,Híbrido,Azure
+12830169,Engenharia de Dados,Não informado,Híbrido,GCP
+12830169,Engenharia de Dados,Não informado,Híbrido,Kafka
+12830169,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12829642,Outros,Estágio,Presencial,SQL
+12799760,Engenharia de Dados,Sênior,Híbrido,Python
+12799760,Engenharia de Dados,Sênior,Híbrido,SQL
+12799760,Engenharia de Dados,Sênior,Híbrido,Databricks
+12799760,Engenharia de Dados,Sênior,Híbrido,Git
+12812276,Outros,Sênior,Remoto,Python
+12812276,Outros,Sênior,Remoto,SQL
+12812276,Outros,Sênior,Remoto,Power BI
+12812276,Outros,Sênior,Remoto,Tableau
+12812276,Outros,Sênior,Remoto,Looker
+12812276,Outros,Sênior,Remoto,Pandas
+12812276,Outros,Sênior,Remoto,Airflow
+12812276,Outros,Sênior,Remoto,Estatística
+12812276,Outros,Sênior,Remoto,Machine Learning
+12812276,Outros,Sênior,Remoto,Scikit-learn
+12812276,Outros,Sênior,Remoto,IA Generativa / LLM
+12812276,Outros,Sênior,Remoto,Inglês
+12809370,Engenharia de Dados,Não informado,Híbrido,Python
+12809370,Engenharia de Dados,Não informado,Híbrido,SQL
+12809370,Engenharia de Dados,Não informado,Híbrido,Power BI
+12809370,Engenharia de Dados,Não informado,Híbrido,Looker
+12809370,Engenharia de Dados,Não informado,Híbrido,Spark
+12809370,Engenharia de Dados,Não informado,Híbrido,Airflow
+12809370,Engenharia de Dados,Não informado,Híbrido,AWS
+12809370,Engenharia de Dados,Não informado,Híbrido,GCP
+12809370,Engenharia de Dados,Não informado,Híbrido,Git
+12809370,Engenharia de Dados,Não informado,Híbrido,Kafka
+12809370,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12825104,Análise de Dados / BI,Sênior,Remoto,Python
+12825104,Análise de Dados / BI,Sênior,Remoto,SQL
+12825104,Análise de Dados / BI,Sênior,Remoto,AWS
+12825104,Análise de Dados / BI,Sênior,Remoto,Docker
+12825104,Análise de Dados / BI,Sênior,Remoto,Git
+12825104,Análise de Dados / BI,Sênior,Remoto,IA Generativa / LLM
+12799690,Outros,Pleno,Híbrido,SQL
+12799690,Outros,Pleno,Híbrido,Azure
+12799690,Outros,Pleno,Híbrido,Docker
+12820402,Engenharia de Dados,Sênior,Remoto,Python
+12820402,Engenharia de Dados,Sênior,Remoto,SQL
+12820402,Engenharia de Dados,Sênior,Remoto,Looker
+12820402,Engenharia de Dados,Sênior,Remoto,dbt
+12820402,Engenharia de Dados,Sênior,Remoto,GCP
+12820402,Engenharia de Dados,Sênior,Remoto,IA Generativa / LLM
+12818439,Ciência de Dados / ML,Sênior,Presencial,Power BI
+12818260,Engenharia de Dados,Sênior,Remoto,Python
+12818260,Engenharia de Dados,Sênior,Remoto,SQL
+12818260,Engenharia de Dados,Sênior,Remoto,Airflow
+12818260,Engenharia de Dados,Sênior,Remoto,dbt
+12818260,Engenharia de Dados,Sênior,Remoto,GCP
+12818260,Engenharia de Dados,Sênior,Remoto,Git
+12811387,Análise de Dados / BI,Sênior,Remoto,SQL
+12778219,Outros,Sênior,Híbrido,AWS
+12778219,Outros,Sênior,Híbrido,Estatística
+12797902,Análise de Dados / BI,Pleno,Remoto,Python
+12797902,Análise de Dados / BI,Pleno,Remoto,SQL
+12797902,Análise de Dados / BI,Pleno,Remoto,Excel
+12797902,Análise de Dados / BI,Pleno,Remoto,Power BI
+12797902,Análise de Dados / BI,Pleno,Remoto,Databricks
+12797902,Análise de Dados / BI,Pleno,Remoto,Estatística
+12797902,Análise de Dados / BI,Pleno,Remoto,Inglês
+12791611,Ciência de Dados / ML,Não informado,Remoto,Python
+12791611,Ciência de Dados / ML,Não informado,Remoto,Git
+12791611,Ciência de Dados / ML,Não informado,Remoto,Estatística
+12791611,Ciência de Dados / ML,Não informado,Remoto,Machine Learning
+12791611,Ciência de Dados / ML,Não informado,Remoto,Deep Learning
+12696685,Análise de Dados / BI,Pleno,Híbrido,Python
+12696685,Análise de Dados / BI,Pleno,Híbrido,SQL
+12696685,Análise de Dados / BI,Pleno,Híbrido,Excel
+12696685,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12696685,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12696685,Análise de Dados / BI,Pleno,Híbrido,Inglês
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Python
+12797794,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Pandas
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Databricks
+12797794,Ciência de Dados / ML,Sênior,Híbrido,AWS
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Azure
+12797794,Ciência de Dados / ML,Sênior,Híbrido,GCP
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Git
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+12797794,Ciência de Dados / ML,Sênior,Híbrido,Deep Learning
+12797794,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12812077,Análise de Dados / BI,Pleno,Presencial,Azure
+12811829,Análise de Dados / BI,Não informado,Híbrido,SQL
+12811829,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12811829,Análise de Dados / BI,Não informado,Híbrido,Looker
+12811456,Análise de Dados / BI,Não informado,Híbrido,Python
+12811456,Análise de Dados / BI,Não informado,Híbrido,SQL
+12811456,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12811456,Análise de Dados / BI,Não informado,Híbrido,Git
+12811456,Análise de Dados / BI,Não informado,Híbrido,ETL/ELT
+12810217,Outros,Liderança,Presencial,Python
+12810217,Outros,Liderança,Presencial,SQL
+12810217,Outros,Liderança,Presencial,AWS
+12810217,Outros,Liderança,Presencial,Azure
+12810217,Outros,Liderança,Presencial,GCP
+12810217,Outros,Liderança,Presencial,Estatística
+12810217,Outros,Liderança,Presencial,Machine Learning
+12810217,Outros,Liderança,Presencial,IA Generativa / LLM
+12810156,Análise de Dados / BI,Pleno,Presencial,Python
+12810156,Análise de Dados / BI,Pleno,Presencial,SQL
+12810156,Análise de Dados / BI,Pleno,Presencial,Pandas
+12810156,Análise de Dados / BI,Pleno,Presencial,AWS
+12810156,Análise de Dados / BI,Pleno,Presencial,Azure
+12810156,Análise de Dados / BI,Pleno,Presencial,GCP
+12810156,Análise de Dados / BI,Pleno,Presencial,Git
+12810156,Análise de Dados / BI,Pleno,Presencial,Estatística
+12810156,Análise de Dados / BI,Pleno,Presencial,Machine Learning
+12810156,Análise de Dados / BI,Pleno,Presencial,Scikit-learn
+12810156,Análise de Dados / BI,Pleno,Presencial,IA Generativa / LLM
+12810156,Análise de Dados / BI,Pleno,Presencial,Inglês
+12810931,Outros,Estágio,Híbrido,Excel
+12810931,Outros,Estágio,Híbrido,Power BI
+12810931,Outros,Estágio,Híbrido,Estatística
+12810158,Outros,Especialista,Presencial,Python
+12810158,Outros,Especialista,Presencial,SQL
+12810158,Outros,Especialista,Presencial,Pandas
+12810158,Outros,Especialista,Presencial,Estatística
+12810158,Outros,Especialista,Presencial,Machine Learning
+12810158,Outros,Especialista,Presencial,Scikit-learn
+12810158,Outros,Especialista,Presencial,IA Generativa / LLM
+12810158,Outros,Especialista,Presencial,Inglês
+12806317,Análise de Dados / BI,Sênior,Híbrido,Python
+12806317,Análise de Dados / BI,Sênior,Híbrido,SQL
+12806317,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12806317,Análise de Dados / BI,Sênior,Híbrido,Spark
+12806317,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12806317,Análise de Dados / BI,Sênior,Híbrido,Git
+12806317,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12806317,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12806644,Outros,Estágio,Presencial,SQL
+12776734,Engenharia de Dados,Sênior,Remoto,Python
+12776734,Engenharia de Dados,Sênior,Remoto,Databricks
+12776734,Engenharia de Dados,Sênior,Remoto,Docker
+12776734,Engenharia de Dados,Sênior,Remoto,Deep Learning
+12804799,Outros,Especialista,Híbrido,Python
+12804799,Outros,Especialista,Híbrido,SQL
+12804799,Outros,Especialista,Híbrido,Databricks
+12804799,Outros,Especialista,Híbrido,AWS
+12804799,Outros,Especialista,Híbrido,Azure
+12804799,Outros,Especialista,Híbrido,IA Generativa / LLM
+12804686,Outros,Pleno,Híbrido,Python
+12804686,Outros,Pleno,Híbrido,SQL
+12804686,Outros,Pleno,Híbrido,Azure
+12804686,Outros,Pleno,Híbrido,Docker
+12804686,Outros,Pleno,Híbrido,Git
+12729370,Outros,Especialista,Presencial,Python
+12729370,Outros,Especialista,Presencial,SQL
+12729370,Outros,Especialista,Presencial,Power BI
+12729370,Outros,Especialista,Presencial,Tableau
+12729370,Outros,Especialista,Presencial,Looker
+12729370,Outros,Especialista,Presencial,dbt
+12729370,Outros,Especialista,Presencial,Databricks
+12729370,Outros,Especialista,Presencial,Snowflake
+12729370,Outros,Especialista,Presencial,AWS
+12729370,Outros,Especialista,Presencial,Azure
+12729370,Outros,Especialista,Presencial,GCP
+12729370,Outros,Especialista,Presencial,IA Generativa / LLM
+12729370,Outros,Especialista,Presencial,Inglês
+12803734,Outros,Estágio,Híbrido,SQL
+12803734,Outros,Estágio,Híbrido,Power BI
+12803734,Outros,Estágio,Híbrido,Tableau
+12803734,Outros,Estágio,Híbrido,Inglês
+11990043,Análise de Dados / BI,Sênior,Híbrido,Python
+11990043,Análise de Dados / BI,Sênior,Híbrido,SQL
+11990043,Análise de Dados / BI,Sênior,Híbrido,Excel
+12792854,Ciência de Dados / ML,Sênior,Remoto,Python
+12792854,Ciência de Dados / ML,Sênior,Remoto,Git
+12792854,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+12792854,Ciência de Dados / ML,Sênior,Remoto,Deep Learning
+12801796,Análise de Dados / BI,Não informado,Híbrido,Python
+12801796,Análise de Dados / BI,Não informado,Híbrido,SQL
+12801796,Análise de Dados / BI,Não informado,Híbrido,Excel
+12801796,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12730969,Outros,Sênior,Remoto,Python
+12730969,Outros,Sênior,Remoto,SQL
+12730969,Outros,Sênior,Remoto,Databricks
+12730969,Outros,Sênior,Remoto,Machine Learning
+12799872,Outros,Não informado,Presencial,R
+12797524,Engenharia de Dados,Júnior,Presencial,SQL
+12797524,Engenharia de Dados,Júnior,Presencial,Spark
+12797524,Engenharia de Dados,Júnior,Presencial,AWS
+12797524,Engenharia de Dados,Júnior,Presencial,Azure
+12797524,Engenharia de Dados,Júnior,Presencial,GCP
+12797524,Engenharia de Dados,Júnior,Presencial,Git
+12797524,Engenharia de Dados,Júnior,Presencial,Kafka
+12797524,Engenharia de Dados,Júnior,Presencial,Machine Learning
+12797524,Engenharia de Dados,Júnior,Presencial,IA Generativa / LLM
+12782568,Ciência de Dados / ML,Sênior,Híbrido,Python
+12782568,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12782568,Ciência de Dados / ML,Sênior,Híbrido,Databricks
+12782568,Ciência de Dados / ML,Sênior,Híbrido,AWS
+12782568,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12782568,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12782568,Ciência de Dados / ML,Sênior,Híbrido,Deep Learning
+12782568,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12797568,Engenharia de Dados,Sênior,Presencial,SQL
+12797568,Engenharia de Dados,Sênior,Presencial,Spark
+12797568,Engenharia de Dados,Sênior,Presencial,AWS
+12797568,Engenharia de Dados,Sênior,Presencial,Azure
+12797568,Engenharia de Dados,Sênior,Presencial,GCP
+12797568,Engenharia de Dados,Sênior,Presencial,Git
+12797568,Engenharia de Dados,Sênior,Presencial,Kafka
+12797568,Engenharia de Dados,Sênior,Presencial,Machine Learning
+12797568,Engenharia de Dados,Sênior,Presencial,IA Generativa / LLM
+12797345,Engenharia de Dados,Pleno,Presencial,SQL
+12797345,Engenharia de Dados,Pleno,Presencial,Spark
+12797345,Engenharia de Dados,Pleno,Presencial,AWS
+12797345,Engenharia de Dados,Pleno,Presencial,Azure
+12797345,Engenharia de Dados,Pleno,Presencial,GCP
+12797345,Engenharia de Dados,Pleno,Presencial,Git
+12797345,Engenharia de Dados,Pleno,Presencial,Kafka
+12797345,Engenharia de Dados,Pleno,Presencial,Machine Learning
+12797345,Engenharia de Dados,Pleno,Presencial,IA Generativa / LLM
+12794763,Análise de Dados / BI,Pleno,Presencial,Python
+12794763,Análise de Dados / BI,Pleno,Presencial,SQL
+12794763,Análise de Dados / BI,Pleno,Presencial,Power BI
+12794763,Análise de Dados / BI,Pleno,Presencial,Pandas
+12794763,Análise de Dados / BI,Pleno,Presencial,Git
+12794763,Análise de Dados / BI,Pleno,Presencial,ETL/ELT
+12789319,Análise de Dados / BI,Pleno,Híbrido,Python
+12789319,Análise de Dados / BI,Pleno,Híbrido,SQL
+12789319,Análise de Dados / BI,Pleno,Híbrido,Spark
+12789319,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12789319,Análise de Dados / BI,Pleno,Híbrido,Azure
+12789319,Análise de Dados / BI,Pleno,Híbrido,Git
+12789319,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12797210,Outros,Especialista,Híbrido,Excel
+12797210,Outros,Especialista,Híbrido,Power BI
+12797210,Outros,Especialista,Híbrido,Inglês
+12795890,Análise de Dados / BI,Não informado,Híbrido,Excel
+12795890,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12795890,Análise de Dados / BI,Não informado,Híbrido,IA Generativa / LLM
+12782122,Análise de Dados / BI,Sênior,Híbrido,Python
+12782122,Análise de Dados / BI,Sênior,Híbrido,SQL
+12782122,Análise de Dados / BI,Sênior,Híbrido,Excel
+12782122,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12782122,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+12782122,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12782122,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12786677,Outros,Liderança,Presencial,SQL
+12786677,Outros,Liderança,Presencial,Power BI
+12786677,Outros,Liderança,Presencial,Databricks
+12786677,Outros,Liderança,Presencial,Machine Learning
+12791671,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12790601,Análise de Dados / BI,Sênior,Híbrido,Python
+12790601,Análise de Dados / BI,Sênior,Híbrido,SQL
+12790601,Análise de Dados / BI,Sênior,Híbrido,R
+12790601,Análise de Dados / BI,Sênior,Híbrido,Excel
+12790601,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12790601,Análise de Dados / BI,Sênior,Híbrido,Tableau
+12790601,Análise de Dados / BI,Sênior,Híbrido,Looker
+12790601,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12781287,Engenharia de Dados,Sênior,Remoto,SQL
+12781287,Engenharia de Dados,Sênior,Remoto,Power BI
+12781287,Engenharia de Dados,Sênior,Remoto,Spark
+12781287,Engenharia de Dados,Sênior,Remoto,Databricks
+12781287,Engenharia de Dados,Sênior,Remoto,Azure
+12781287,Engenharia de Dados,Sênior,Remoto,ETL/ELT
+12781287,Engenharia de Dados,Sênior,Remoto,IA Generativa / LLM
+12724124,Engenharia de Dados,Sênior,Híbrido,SQL
+12724124,Engenharia de Dados,Sênior,Híbrido,Power BI
+12724124,Engenharia de Dados,Sênior,Híbrido,Tableau
+12724124,Engenharia de Dados,Sênior,Híbrido,Spark
+12724124,Engenharia de Dados,Sênior,Híbrido,Airflow
+12724124,Engenharia de Dados,Sênior,Híbrido,GCP
+12788972,Análise de Dados / BI,Não informado,Presencial,SQL
+12788972,Análise de Dados / BI,Não informado,Presencial,Excel
+12788972,Análise de Dados / BI,Não informado,Presencial,Power BI
+12788972,Análise de Dados / BI,Não informado,Presencial,Estatística
+12740950,Outros,Liderança,Presencial,Python
+12740950,Outros,Liderança,Presencial,Estatística
+12740950,Outros,Liderança,Presencial,Machine Learning
+12787697,Outros,Estágio,Presencial,Excel
+12785012,Análise de Dados / BI,Não informado,Presencial,SQL
+12785012,Análise de Dados / BI,Não informado,Presencial,Power BI
+12783860,Análise de Dados / BI,Não informado,Presencial,Python
+12783860,Análise de Dados / BI,Não informado,Presencial,SQL
+12783860,Análise de Dados / BI,Não informado,Presencial,Excel
+12783860,Análise de Dados / BI,Não informado,Presencial,Power BI
+12783635,Engenharia de Dados,Júnior,Presencial,Python
+12783635,Engenharia de Dados,Júnior,Presencial,SQL
+12783635,Engenharia de Dados,Júnior,Presencial,Estatística
+12782299,Análise de Dados / BI,Pleno,Híbrido,Python
+12782299,Análise de Dados / BI,Pleno,Híbrido,SQL
+12782299,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12782299,Análise de Dados / BI,Pleno,Híbrido,Pandas
+12782299,Análise de Dados / BI,Pleno,Híbrido,Spark
+12782299,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12782299,Análise de Dados / BI,Pleno,Híbrido,Azure
+12782299,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12782299,Análise de Dados / BI,Pleno,Híbrido,Machine Learning
+12751195,Outros,Sênior,Remoto,Azure
+12778542,Outros,Especialista,Híbrido,Python
+12778542,Outros,Especialista,Híbrido,SQL
+12778542,Outros,Especialista,Híbrido,Power BI
+12778542,Outros,Especialista,Híbrido,Pandas
+12778542,Outros,Especialista,Híbrido,Airflow
+12778542,Outros,Especialista,Híbrido,dbt
+12778542,Outros,Especialista,Híbrido,AWS
+12778542,Outros,Especialista,Híbrido,Azure
+12778542,Outros,Especialista,Híbrido,GCP
+12778542,Outros,Especialista,Híbrido,Git
+12778542,Outros,Especialista,Híbrido,ETL/ELT
+12778542,Outros,Especialista,Híbrido,Estatística
+12778542,Outros,Especialista,Híbrido,Scikit-learn
+12778542,Outros,Especialista,Híbrido,IA Generativa / LLM
+12773206,Outros,Liderança,Presencial,Python
+12773206,Outros,Liderança,Presencial,SQL
+12773206,Outros,Liderança,Presencial,Airflow
+12773206,Outros,Liderança,Presencial,GCP
+12773206,Outros,Liderança,Presencial,Git
+12759915,Análise de Dados / BI,Sênior,Híbrido,Python
+12759915,Análise de Dados / BI,Sênior,Híbrido,Excel
+12759915,Análise de Dados / BI,Sênior,Híbrido,Pandas
+12753443,Análise de Dados / BI,Sênior,Híbrido,Python
+12753443,Análise de Dados / BI,Sênior,Híbrido,SQL
+12753443,Análise de Dados / BI,Sênior,Híbrido,Spark
+12753443,Análise de Dados / BI,Sênior,Híbrido,AWS
+12753443,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12753443,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12618884,Outros,Estágio,Presencial,Excel
+12618884,Outros,Estágio,Presencial,Estatística
+12768873,Outros,Liderança,Remoto,Python
+12768873,Outros,Liderança,Remoto,SQL
+12768873,Outros,Liderança,Remoto,Airflow
+12768873,Outros,Liderança,Remoto,GCP
+12768873,Outros,Liderança,Remoto,Docker
+12768873,Outros,Liderança,Remoto,IA Generativa / LLM
+12687989,Outros,Liderança,Remoto,Machine Learning
+12687989,Outros,Liderança,Remoto,IA Generativa / LLM
+12751447,Outros,Não informado,Híbrido,SQL
+12751447,Outros,Não informado,Híbrido,Snowflake
+12751447,Outros,Não informado,Híbrido,GCP
+12731712,Ciência de Dados / ML,Sênior,Híbrido,Python
+12731712,Ciência de Dados / ML,Sênior,Híbrido,R
+12731712,Ciência de Dados / ML,Sênior,Híbrido,Pandas
+12731712,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12731712,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+12731712,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12762454,Engenharia de Dados,Sênior,Híbrido,SQL
+12762454,Engenharia de Dados,Sênior,Híbrido,AWS
+12762454,Engenharia de Dados,Sênior,Híbrido,IA Generativa / LLM
+12625877,Outros,Sênior,Presencial,Python
+12625877,Outros,Sênior,Presencial,SQL
+12625877,Outros,Sênior,Presencial,Spark
+12625877,Outros,Sênior,Presencial,Airflow
+12625877,Outros,Sênior,Presencial,dbt
+12625877,Outros,Sênior,Presencial,Databricks
+12625877,Outros,Sênior,Presencial,Snowflake
+12625877,Outros,Sênior,Presencial,Azure
+12625877,Outros,Sênior,Presencial,GCP
+12625877,Outros,Sênior,Presencial,Git
+12625877,Outros,Sênior,Presencial,Machine Learning
+12625877,Outros,Sênior,Presencial,Inglês
+12723684,Análise de Dados / BI,Sênior,Híbrido,AWS
+12723684,Análise de Dados / BI,Sênior,Híbrido,GCP
+12723682,Engenharia de Dados,Sênior,Híbrido,SQL
+12723682,Engenharia de Dados,Sênior,Híbrido,Power BI
+12723682,Engenharia de Dados,Sênior,Híbrido,Tableau
+12723682,Engenharia de Dados,Sênior,Híbrido,Spark
+12723682,Engenharia de Dados,Sênior,Híbrido,Airflow
+12723682,Engenharia de Dados,Sênior,Híbrido,GCP
+12733446,Análise de Dados / BI,Sênior,Presencial,Excel
+12733446,Análise de Dados / BI,Sênior,Presencial,Power BI
+12739355,Outros,Sênior,Remoto,AWS
+12739355,Outros,Sênior,Remoto,Azure
+12750927,Análise de Dados / BI,Não informado,Remoto,Python
+12750927,Análise de Dados / BI,Não informado,Remoto,SQL
+12750927,Análise de Dados / BI,Não informado,Remoto,R
+12750927,Análise de Dados / BI,Não informado,Remoto,Power BI
+12750927,Análise de Dados / BI,Não informado,Remoto,Tableau
+12750927,Análise de Dados / BI,Não informado,Remoto,AWS
+12750927,Análise de Dados / BI,Não informado,Remoto,Azure
+12750927,Análise de Dados / BI,Não informado,Remoto,GCP
+12750927,Análise de Dados / BI,Não informado,Remoto,Machine Learning
+12759875,Outros,Estágio,Presencial,Python
+12759875,Outros,Estágio,Presencial,SQL
+12759875,Outros,Estágio,Presencial,Excel
+12759875,Outros,Estágio,Presencial,Power BI
+12759875,Outros,Estágio,Presencial,Estatística
+12759875,Outros,Estágio,Presencial,IA Generativa / LLM
+12759359,Análise de Dados / BI,Sênior,Híbrido,SQL
+12759359,Análise de Dados / BI,Sênior,Híbrido,Excel
+12759359,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12759359,Análise de Dados / BI,Sênior,Híbrido,Tableau
+12759359,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12759359,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12758740,Outros,Estágio,Híbrido,Python
+12758740,Outros,Estágio,Híbrido,SQL
+12758740,Outros,Estágio,Híbrido,Estatística
+12758740,Outros,Estágio,Híbrido,Inglês
+12758871,Outros,Sênior,Remoto,Python
+12758871,Outros,Sênior,Remoto,Power BI
+12758871,Outros,Sênior,Remoto,ETL/ELT
+12758871,Outros,Sênior,Remoto,Estatística
+12758871,Outros,Sênior,Remoto,Machine Learning
+12758871,Outros,Sênior,Remoto,IA Generativa / LLM
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Python
+12756433,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12756433,Ciência de Dados / ML,Sênior,Híbrido,R
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Power BI
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Tableau
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Pandas
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Spark
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Databricks
+12756433,Ciência de Dados / ML,Sênior,Híbrido,AWS
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Azure
+12756433,Ciência de Dados / ML,Sênior,Híbrido,GCP
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Git
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+12756433,Ciência de Dados / ML,Sênior,Híbrido,Deep Learning
+12756433,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12737979,Análise de Dados / BI,Pleno,Presencial,Python
+12737979,Análise de Dados / BI,Pleno,Presencial,SQL
+12737979,Análise de Dados / BI,Pleno,Presencial,Excel
+12737979,Análise de Dados / BI,Pleno,Presencial,Power BI
+12737979,Análise de Dados / BI,Pleno,Presencial,Git
+12737979,Análise de Dados / BI,Pleno,Presencial,Estatística
+12715912,Análise de Dados / BI,Não informado,Presencial,Python
+12715912,Análise de Dados / BI,Não informado,Presencial,SQL
+12715912,Análise de Dados / BI,Não informado,Presencial,Power BI
+12715912,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12725574,Análise de Dados / BI,Sênior,Híbrido,SQL
+12725574,Análise de Dados / BI,Sênior,Híbrido,Excel
+12725574,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12725574,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12746993,Ciência de Dados / ML,Não informado,Híbrido,Python
+12746993,Ciência de Dados / ML,Não informado,Híbrido,SQL
+12746993,Ciência de Dados / ML,Não informado,Híbrido,Spark
+12746993,Ciência de Dados / ML,Não informado,Híbrido,Databricks
+12746993,Ciência de Dados / ML,Não informado,Híbrido,Docker
+12746993,Ciência de Dados / ML,Não informado,Híbrido,Estatística
+12746993,Ciência de Dados / ML,Não informado,Híbrido,Machine Learning
+12745281,Análise de Dados / BI,Pleno,Presencial,Excel
+12745281,Análise de Dados / BI,Pleno,Presencial,Power BI
+12743985,Outros,Especialista,Remoto,SQL
+12743985,Outros,Especialista,Remoto,Excel
+12743985,Outros,Especialista,Remoto,Power BI
+12743985,Outros,Especialista,Remoto,Inglês
+12684889,Outros,Estágio,Presencial,Python
+12684889,Outros,Estágio,Presencial,SQL
+12684889,Outros,Estágio,Presencial,Excel
+12684889,Outros,Estágio,Presencial,Tableau
+12684889,Outros,Estágio,Presencial,Estatística
+12590811,Análise de Dados / BI,Pleno,Híbrido,SQL
+12590811,Análise de Dados / BI,Pleno,Híbrido,Excel
+12590811,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12740626,Outros,Especialista,Presencial,Excel
+12740626,Outros,Especialista,Presencial,Power BI
+12739433,Análise de Dados / BI,Não informado,Híbrido,Python
+12739433,Análise de Dados / BI,Não informado,Híbrido,SQL
+12739433,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12739433,Análise de Dados / BI,Não informado,Híbrido,Spark
+12739433,Análise de Dados / BI,Não informado,Híbrido,Azure
+12739433,Análise de Dados / BI,Não informado,Híbrido,Git
+12739433,Análise de Dados / BI,Não informado,Híbrido,ETL/ELT
+12739235,Análise de Dados / BI,Sênior,Presencial,SQL
+12739235,Análise de Dados / BI,Sênior,Presencial,Snowflake
+12739235,Análise de Dados / BI,Sênior,Presencial,GCP
+12737668,Análise de Dados / BI,Não informado,Híbrido,Python
+12737668,Análise de Dados / BI,Não informado,Híbrido,SQL
+12737668,Análise de Dados / BI,Não informado,Híbrido,Excel
+12737668,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12737668,Análise de Dados / BI,Não informado,Híbrido,Tableau
+12737668,Análise de Dados / BI,Não informado,Híbrido,Pandas
+12737668,Análise de Dados / BI,Não informado,Híbrido,AWS
+12737668,Análise de Dados / BI,Não informado,Híbrido,Azure
+12737668,Análise de Dados / BI,Não informado,Híbrido,GCP
+12737668,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12737668,Análise de Dados / BI,Não informado,Híbrido,Scikit-learn
+12737668,Análise de Dados / BI,Não informado,Híbrido,IA Generativa / LLM
+12736806,Outros,Estágio,Híbrido,Excel
+12736806,Outros,Estágio,Híbrido,Power BI
+12736806,Outros,Estágio,Híbrido,Inglês
+12736112,Ciência de Dados / ML,Não informado,Presencial,SQL
+12736112,Ciência de Dados / ML,Não informado,Presencial,Power BI
+12736112,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+12736112,Ciência de Dados / ML,Não informado,Presencial,Inglês
+12736048,Análise de Dados / BI,Não informado,Presencial,Excel
+12736048,Análise de Dados / BI,Não informado,Presencial,Power BI
+12692955,Outros,Especialista,Híbrido,Python
+12692955,Outros,Especialista,Híbrido,SQL
+12692955,Outros,Especialista,Híbrido,Power BI
+12692955,Outros,Especialista,Híbrido,Pandas
+12692955,Outros,Especialista,Híbrido,Estatística
+12692955,Outros,Especialista,Híbrido,Inglês
+12693700,Análise de Dados / BI,Sênior,Híbrido,Python
+12693700,Análise de Dados / BI,Sênior,Híbrido,SQL
+12693700,Análise de Dados / BI,Sênior,Híbrido,Excel
+12693700,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12732834,Engenharia de Dados,Não informado,Híbrido,SQL
+12732834,Engenharia de Dados,Não informado,Híbrido,Airflow
+12732834,Engenharia de Dados,Não informado,Híbrido,dbt
+12732834,Engenharia de Dados,Não informado,Híbrido,AWS
+12732834,Engenharia de Dados,Não informado,Híbrido,Azure
+12732834,Engenharia de Dados,Não informado,Híbrido,GCP
+12732834,Engenharia de Dados,Não informado,Híbrido,Docker
+12732834,Engenharia de Dados,Não informado,Híbrido,Git
+12732834,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12732834,Engenharia de Dados,Não informado,Híbrido,IA Generativa / LLM
+12725061,Engenharia de Dados,Sênior,Presencial,Python
+12725061,Engenharia de Dados,Sênior,Presencial,SQL
+12725061,Engenharia de Dados,Sênior,Presencial,Spark
+12725061,Engenharia de Dados,Sênior,Presencial,Databricks
+12725061,Engenharia de Dados,Sênior,Presencial,Git
+12725061,Engenharia de Dados,Sênior,Presencial,ETL/ELT
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Python
+12419283,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Pandas
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Airflow
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Databricks
+12419283,Ciência de Dados / ML,Sênior,Híbrido,AWS
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Azure
+12419283,Ciência de Dados / ML,Sênior,Híbrido,GCP
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12419283,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+12724402,Análise de Dados / BI,Não informado,Híbrido,Python
+12724402,Análise de Dados / BI,Não informado,Híbrido,SQL
+12724402,Análise de Dados / BI,Não informado,Híbrido,Databricks
+12724402,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12724402,Análise de Dados / BI,Não informado,Híbrido,Inglês
+12701719,Outros,Estágio,Presencial,Python
+12701719,Outros,Estágio,Presencial,SQL
+12701719,Outros,Estágio,Presencial,Excel
+12701719,Outros,Estágio,Presencial,Power BI
+12701719,Outros,Estágio,Presencial,Estatística
+12701719,Outros,Estágio,Presencial,Inglês
+12697435,Análise de Dados / BI,Sênior,Presencial,Python
+12697435,Análise de Dados / BI,Sênior,Presencial,SQL
+12697435,Análise de Dados / BI,Sênior,Presencial,Power BI
+12697435,Análise de Dados / BI,Sênior,Presencial,dbt
+12697435,Análise de Dados / BI,Sênior,Presencial,GCP
+12723096,Outros,Especialista,Híbrido,Python
+12723096,Outros,Especialista,Híbrido,SQL
+12723096,Outros,Especialista,Híbrido,Excel
+12723096,Outros,Especialista,Híbrido,Databricks
+12722313,Análise de Dados / BI,Sênior,Híbrido,SQL
+12722313,Análise de Dados / BI,Sênior,Híbrido,Excel
+12722313,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12722313,Análise de Dados / BI,Sênior,Híbrido,Azure
+12722313,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+12722108,Outros,Liderança,Híbrido,Python
+12722108,Outros,Liderança,Híbrido,SQL
+12722108,Outros,Liderança,Híbrido,Power BI
+12720329,Outros,Especialista,Híbrido,Python
+12720329,Outros,Especialista,Híbrido,SQL
+12720329,Outros,Especialista,Híbrido,Spark
+12720329,Outros,Especialista,Híbrido,Airflow
+12720329,Outros,Especialista,Híbrido,AWS
+12720329,Outros,Especialista,Híbrido,GCP
+12720329,Outros,Especialista,Híbrido,Estatística
+12720329,Outros,Especialista,Híbrido,Machine Learning
+12720329,Outros,Especialista,Híbrido,IA Generativa / LLM
+12694397,Outros,Não informado,Presencial,Power BI
+12694397,Outros,Não informado,Presencial,ETL/ELT
+12694135,Outros,Não informado,Presencial,SQL
+12694135,Outros,Não informado,Presencial,Azure
+12693665,Análise de Dados / BI,Não informado,Presencial,Python
+12693665,Análise de Dados / BI,Não informado,Presencial,SQL
+12693665,Análise de Dados / BI,Não informado,Presencial,Excel
+12693665,Análise de Dados / BI,Não informado,Presencial,Estatística
+12693665,Análise de Dados / BI,Não informado,Presencial,Machine Learning
+12716255,Engenharia de Dados,Não informado,Híbrido,SQL
+12716255,Engenharia de Dados,Não informado,Híbrido,Power BI
+12716255,Engenharia de Dados,Não informado,Híbrido,Spark
+12716255,Engenharia de Dados,Não informado,Híbrido,Databricks
+12716255,Engenharia de Dados,Não informado,Híbrido,Azure
+12716255,Engenharia de Dados,Não informado,Híbrido,Git
+12716255,Engenharia de Dados,Não informado,Híbrido,Kafka
+12716255,Engenharia de Dados,Não informado,Híbrido,Estatística
+12716255,Engenharia de Dados,Não informado,Híbrido,Machine Learning
+12714879,Análise de Dados / BI,Pleno,Presencial,Power BI
+12714879,Análise de Dados / BI,Pleno,Presencial,Databricks
+12715885,Outros,Pleno,Híbrido,SQL
+12715885,Outros,Pleno,Híbrido,AWS
+12715885,Outros,Pleno,Híbrido,Azure
+12715885,Outros,Pleno,Híbrido,ETL/ELT
+12715767,Engenharia de Dados,Não informado,Híbrido,Python
+12715767,Engenharia de Dados,Não informado,Híbrido,SQL
+12715767,Engenharia de Dados,Não informado,Híbrido,Spark
+12715767,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12707548,Engenharia de Dados,Não informado,Remoto,Python
+12707548,Engenharia de Dados,Não informado,Remoto,SQL
+12707548,Engenharia de Dados,Não informado,Remoto,dbt
+12707548,Engenharia de Dados,Não informado,Remoto,Snowflake
+12707548,Engenharia de Dados,Não informado,Remoto,AWS
+12707548,Engenharia de Dados,Não informado,Remoto,ETL/ELT
+12707907,Análise de Dados / BI,Sênior,Presencial,Python
+12701040,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12701040,Análise de Dados / BI,Sênior,Híbrido,Inglês
+12700806,Outros,Não informado,Presencial,SQL
+12700806,Outros,Não informado,Presencial,Excel
+12700806,Outros,Não informado,Presencial,Power BI
+12695975,Outros,Não informado,Remoto,Inglês
+12603398,Outros,Estágio,Híbrido,SQL
+12603398,Outros,Estágio,Híbrido,Excel
+12603398,Outros,Estágio,Híbrido,Power BI
+12671352,Análise de Dados / BI,Não informado,Híbrido,Python
+12671352,Análise de Dados / BI,Não informado,Híbrido,SQL
+12671352,Análise de Dados / BI,Não informado,Híbrido,Looker
+12671352,Análise de Dados / BI,Não informado,Híbrido,ETL/ELT
+12671352,Análise de Dados / BI,Não informado,Híbrido,Inglês
+12543753,Ciência de Dados / ML,Pleno,Híbrido,Python
+12543753,Ciência de Dados / ML,Pleno,Híbrido,SQL
+12543753,Ciência de Dados / ML,Pleno,Híbrido,R
+12543753,Ciência de Dados / ML,Pleno,Híbrido,Spark
+12543753,Ciência de Dados / ML,Pleno,Híbrido,AWS
+12543753,Ciência de Dados / ML,Pleno,Híbrido,Azure
+12543753,Ciência de Dados / ML,Pleno,Híbrido,GCP
+12543753,Ciência de Dados / ML,Pleno,Híbrido,Git
+12543753,Ciência de Dados / ML,Pleno,Híbrido,Estatística
+12543753,Ciência de Dados / ML,Pleno,Híbrido,IA Generativa / LLM
+12682156,Análise de Dados / BI,Júnior,Híbrido,Python
+12682156,Análise de Dados / BI,Júnior,Híbrido,SQL
+12682156,Análise de Dados / BI,Júnior,Híbrido,R
+12682156,Análise de Dados / BI,Júnior,Híbrido,Excel
+12682156,Análise de Dados / BI,Júnior,Híbrido,Power BI
+12682156,Análise de Dados / BI,Júnior,Híbrido,Tableau
+12653638,Análise de Dados / BI,Sênior,Presencial,Python
+12653638,Análise de Dados / BI,Sênior,Presencial,SQL
+12653638,Análise de Dados / BI,Sênior,Presencial,Power BI
+12653638,Análise de Dados / BI,Sênior,Presencial,Airflow
+12653638,Análise de Dados / BI,Sênior,Presencial,AWS
+12653638,Análise de Dados / BI,Sênior,Presencial,Estatística
+12679808,Análise de Dados / BI,Pleno,Presencial,Python
+12679808,Análise de Dados / BI,Pleno,Presencial,SQL
+12679808,Análise de Dados / BI,Pleno,Presencial,R
+12679808,Análise de Dados / BI,Pleno,Presencial,Power BI
+12679808,Análise de Dados / BI,Pleno,Presencial,dbt
+12679808,Análise de Dados / BI,Pleno,Presencial,GCP
+12679808,Análise de Dados / BI,Pleno,Presencial,Git
+12679808,Análise de Dados / BI,Pleno,Presencial,Estatística
+12611191,Análise de Dados / BI,Júnior,Presencial,Python
+12611191,Análise de Dados / BI,Júnior,Presencial,AWS
+12611191,Análise de Dados / BI,Júnior,Presencial,GCP
+12611191,Análise de Dados / BI,Júnior,Presencial,Git
+12630306,Ciência de Dados / ML,Pleno,Híbrido,Estatística
+12670894,Engenharia de Dados,Pleno,Híbrido,Python
+12670894,Engenharia de Dados,Pleno,Híbrido,SQL
+12670894,Engenharia de Dados,Pleno,Híbrido,Spark
+12670894,Engenharia de Dados,Pleno,Híbrido,Airflow
+12670894,Engenharia de Dados,Pleno,Híbrido,dbt
+12670894,Engenharia de Dados,Pleno,Híbrido,AWS
+12670894,Engenharia de Dados,Pleno,Híbrido,Git
+12666637,Outros,Não informado,Presencial,SQL
+12666637,Outros,Não informado,Presencial,Excel
+12666637,Outros,Não informado,Presencial,Power BI
+12634150,Análise de Dados / BI,Sênior,Híbrido,AWS
+12634150,Análise de Dados / BI,Sênior,Híbrido,Azure
+12634150,Análise de Dados / BI,Sênior,Híbrido,GCP
+12616752,Engenharia de Dados,Sênior,Híbrido,Python
+12616752,Engenharia de Dados,Sênior,Híbrido,SQL
+12616752,Engenharia de Dados,Sênior,Híbrido,Spark
+12616752,Engenharia de Dados,Sênior,Híbrido,Databricks
+12616752,Engenharia de Dados,Sênior,Híbrido,AWS
+12616752,Engenharia de Dados,Sênior,Híbrido,Git
+12616752,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+12616752,Engenharia de Dados,Sênior,Híbrido,Inglês
+12605875,Análise de Dados / BI,Sênior,Híbrido,Python
+12605875,Análise de Dados / BI,Sênior,Híbrido,SQL
+12605875,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12605875,Análise de Dados / BI,Sênior,Híbrido,Spark
+12605875,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12605875,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12605875,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12605886,Análise de Dados / BI,Sênior,Presencial,Python
+12605886,Análise de Dados / BI,Sênior,Presencial,SQL
+12605886,Análise de Dados / BI,Sênior,Presencial,Power BI
+12605886,Análise de Dados / BI,Sênior,Presencial,Estatística
+12550888,Engenharia de Dados,Não informado,Presencial,Python
+12550888,Engenharia de Dados,Não informado,Presencial,SQL
+12550888,Engenharia de Dados,Não informado,Presencial,Power BI
+12550888,Engenharia de Dados,Não informado,Presencial,Spark
+12550888,Engenharia de Dados,Não informado,Presencial,Airflow
+12550888,Engenharia de Dados,Não informado,Presencial,Databricks
+12550888,Engenharia de Dados,Não informado,Presencial,AWS
+12550888,Engenharia de Dados,Não informado,Presencial,Azure
+12550888,Engenharia de Dados,Não informado,Presencial,GCP
+12550888,Engenharia de Dados,Não informado,Presencial,Git
+12550888,Engenharia de Dados,Não informado,Presencial,Kafka
+12550888,Engenharia de Dados,Não informado,Presencial,ETL/ELT
+12587354,Análise de Dados / BI,Pleno,Presencial,Python
+12587354,Análise de Dados / BI,Pleno,Presencial,SQL
+12587354,Análise de Dados / BI,Pleno,Presencial,Power BI
+12587354,Análise de Dados / BI,Pleno,Presencial,Estatística
+12574418,Ciência de Dados / ML,Sênior,Remoto,Python
+12574418,Ciência de Dados / ML,Sênior,Remoto,SQL
+12574418,Ciência de Dados / ML,Sênior,Remoto,Pandas
+12574418,Ciência de Dados / ML,Sênior,Remoto,Estatística
+12574418,Ciência de Dados / ML,Sênior,Remoto,Scikit-learn
+12574418,Ciência de Dados / ML,Sênior,Remoto,Deep Learning
+12574418,Ciência de Dados / ML,Sênior,Remoto,IA Generativa / LLM
+12426021,Outros,Sênior,Remoto,Python
+12426021,Outros,Sênior,Remoto,SQL
+12426021,Outros,Sênior,Remoto,Spark
+12426021,Outros,Sênior,Remoto,Databricks
+12426021,Outros,Sênior,Remoto,Kafka
+12426021,Outros,Sênior,Remoto,ETL/ELT
+12574666,Engenharia de Dados,Não informado,Remoto,Python
+12574666,Engenharia de Dados,Não informado,Remoto,SQL
+12574666,Engenharia de Dados,Não informado,Remoto,Spark
+12574666,Engenharia de Dados,Não informado,Remoto,Airflow
+12574666,Engenharia de Dados,Não informado,Remoto,Databricks
+12574666,Engenharia de Dados,Não informado,Remoto,Snowflake
+12574666,Engenharia de Dados,Não informado,Remoto,AWS
+12574666,Engenharia de Dados,Não informado,Remoto,Azure
+12574666,Engenharia de Dados,Não informado,Remoto,Git
+12574666,Engenharia de Dados,Não informado,Remoto,ETL/ELT
+12574396,Análise de Dados / BI,Não informado,Remoto,Python
+12574396,Análise de Dados / BI,Não informado,Remoto,SQL
+12574396,Análise de Dados / BI,Não informado,Remoto,Excel
+12574396,Análise de Dados / BI,Não informado,Remoto,Power BI
+12574396,Análise de Dados / BI,Não informado,Remoto,Tableau
+12574396,Análise de Dados / BI,Não informado,Remoto,Databricks
+12574396,Análise de Dados / BI,Não informado,Remoto,Snowflake
+12574396,Análise de Dados / BI,Não informado,Remoto,AWS
+12574396,Análise de Dados / BI,Não informado,Remoto,Azure
+12574396,Análise de Dados / BI,Não informado,Remoto,ETL/ELT
+12540405,Outros,Estágio,Remoto,Python
+12540405,Outros,Estágio,Remoto,Excel
+12540405,Outros,Estágio,Remoto,Looker
+12540405,Outros,Estágio,Remoto,Inglês
+12480529,Outros,Pleno,Híbrido,Inglês
+12533464,Análise de Dados / BI,Não informado,Presencial,Python
+12533464,Análise de Dados / BI,Não informado,Presencial,SQL
+12533464,Análise de Dados / BI,Não informado,Presencial,R
+12533464,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12530706,Engenharia de Dados,Não informado,Híbrido,Python
+12530706,Engenharia de Dados,Não informado,Híbrido,Spark
+12530706,Engenharia de Dados,Não informado,Híbrido,Airflow
+12530706,Engenharia de Dados,Não informado,Híbrido,Databricks
+12530706,Engenharia de Dados,Não informado,Híbrido,Snowflake
+12530706,Engenharia de Dados,Não informado,Híbrido,AWS
+12527028,Análise de Dados / BI,Pleno,Híbrido,Python
+12527028,Análise de Dados / BI,Pleno,Híbrido,SQL
+12527028,Análise de Dados / BI,Pleno,Híbrido,R
+12527028,Análise de Dados / BI,Pleno,Híbrido,Excel
+12527028,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12527028,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12415774,Análise de Dados / BI,Sênior,Híbrido,Python
+12415774,Análise de Dados / BI,Sênior,Híbrido,SQL
+12415774,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12415774,Análise de Dados / BI,Sênior,Híbrido,Azure
+12415774,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12415774,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12485663,Análise de Dados / BI,Pleno,Remoto,Python
+12485663,Análise de Dados / BI,Pleno,Remoto,SQL
+12485663,Análise de Dados / BI,Pleno,Remoto,Spark
+12485663,Análise de Dados / BI,Pleno,Remoto,Airflow
+12485663,Análise de Dados / BI,Pleno,Remoto,AWS
+12485663,Análise de Dados / BI,Pleno,Remoto,Docker
+12485663,Análise de Dados / BI,Pleno,Remoto,ETL/ELT
+12485663,Análise de Dados / BI,Pleno,Remoto,Inglês
+12443024,Análise de Dados / BI,Sênior,Presencial,Python
+12443024,Análise de Dados / BI,Sênior,Presencial,Power BI
+12443024,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12421388,Outros,Especialista,Presencial,Python
+12421388,Outros,Especialista,Presencial,SQL
+12428176,Engenharia de Dados,Sênior,Híbrido,SQL
+12428176,Engenharia de Dados,Sênior,Híbrido,Spark
+12428176,Engenharia de Dados,Sênior,Híbrido,Databricks
+12428176,Engenharia de Dados,Sênior,Híbrido,Git
+12419368,Outros,Não informado,Híbrido,Estatística
+12419368,Outros,Não informado,Híbrido,Machine Learning
+12419368,Outros,Não informado,Híbrido,Inglês
+12407133,Outros,Liderança,Presencial,Python
+12407133,Outros,Liderança,Presencial,SQL
+12407133,Outros,Liderança,Presencial,Power BI
+12407133,Outros,Liderança,Presencial,Tableau
+12407133,Outros,Liderança,Presencial,Databricks
+12407133,Outros,Liderança,Presencial,Snowflake
+12407133,Outros,Liderança,Presencial,AWS
+12407133,Outros,Liderança,Presencial,Azure
+12407133,Outros,Liderança,Presencial,GCP
+12407133,Outros,Liderança,Presencial,ETL/ELT
+12407133,Outros,Liderança,Presencial,Estatística
+12407133,Outros,Liderança,Presencial,Machine Learning
+12407133,Outros,Liderança,Presencial,Deep Learning
+12407133,Outros,Liderança,Presencial,Inglês
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Python
+12335838,Ciência de Dados / ML,Sênior,Híbrido,SQL
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Power BI
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Spark
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Airflow
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Databricks
+12335838,Ciência de Dados / ML,Sênior,Híbrido,AWS
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Azure
+12335838,Ciência de Dados / ML,Sênior,Híbrido,GCP
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Git
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+12335838,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+12335838,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+12320535,Análise de Dados / BI,Sênior,Híbrido,Python
+12320535,Análise de Dados / BI,Sênior,Híbrido,SQL
+12320535,Análise de Dados / BI,Sênior,Híbrido,Databricks
+12320535,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+12320535,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12298476,Análise de Dados / BI,Não informado,Presencial,Python
+12298476,Análise de Dados / BI,Não informado,Presencial,SQL
+12298476,Análise de Dados / BI,Não informado,Presencial,R
+12298476,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12268400,Outros,Pleno,Híbrido,SQL
+12268400,Outros,Pleno,Híbrido,AWS
+12268400,Outros,Pleno,Híbrido,Azure
+12268400,Outros,Pleno,Híbrido,GCP
+12268400,Outros,Pleno,Híbrido,Docker
+12268400,Outros,Pleno,Híbrido,Git
+11524740,Ciência de Dados / ML,Pleno,Híbrido,Python
+11524740,Ciência de Dados / ML,Pleno,Híbrido,SQL
+11524740,Ciência de Dados / ML,Pleno,Híbrido,R
+11524740,Ciência de Dados / ML,Pleno,Híbrido,Git
+11524740,Ciência de Dados / ML,Pleno,Híbrido,Estatística
+11524740,Ciência de Dados / ML,Pleno,Híbrido,Machine Learning
+11524740,Ciência de Dados / ML,Pleno,Híbrido,Scikit-learn
+11524740,Ciência de Dados / ML,Pleno,Híbrido,Deep Learning
+12180390,Ciência de Dados / ML,Não informado,Remoto,Python
+12180390,Ciência de Dados / ML,Não informado,Remoto,SQL
+12180390,Ciência de Dados / ML,Não informado,Remoto,Databricks
+12180390,Ciência de Dados / ML,Não informado,Remoto,AWS
+12180390,Ciência de Dados / ML,Não informado,Remoto,Machine Learning
+12180390,Ciência de Dados / ML,Não informado,Remoto,IA Generativa / LLM
+12072242,Análise de Dados / BI,Não informado,Híbrido,Python
+12072242,Análise de Dados / BI,Não informado,Híbrido,SQL
+12072242,Análise de Dados / BI,Não informado,Híbrido,Excel
+12072242,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12021914,Análise de Dados / BI,Pleno,Híbrido,Python
+12021914,Análise de Dados / BI,Pleno,Híbrido,SQL
+12021914,Análise de Dados / BI,Pleno,Híbrido,Excel
+12021914,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12021914,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+11950542,Engenharia de Dados,Não informado,Híbrido,Python
+11950542,Engenharia de Dados,Não informado,Híbrido,SQL
+11950542,Engenharia de Dados,Não informado,Híbrido,Power BI
+11950542,Engenharia de Dados,Não informado,Híbrido,Spark
+11950542,Engenharia de Dados,Não informado,Híbrido,Databricks
+11950542,Engenharia de Dados,Não informado,Híbrido,Azure
+11950542,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+11864849,Ciência de Dados / ML,Especialista,Presencial,Python
+11864849,Ciência de Dados / ML,Especialista,Presencial,SQL
+11864849,Ciência de Dados / ML,Especialista,Presencial,GCP
+11864849,Ciência de Dados / ML,Especialista,Presencial,Estatística
+11864849,Ciência de Dados / ML,Especialista,Presencial,IA Generativa / LLM
+11864849,Ciência de Dados / ML,Especialista,Presencial,Inglês
+11882108,Análise de Dados / BI,Sênior,Híbrido,Power BI
+11882108,Análise de Dados / BI,Sênior,Híbrido,Looker
+11882108,Análise de Dados / BI,Sênior,Híbrido,Estatística
+11882108,Análise de Dados / BI,Sênior,Híbrido,Inglês
+11372972,Engenharia de Dados,Sênior,Híbrido,Python
+11372972,Engenharia de Dados,Sênior,Híbrido,SQL
+11372972,Engenharia de Dados,Sênior,Híbrido,R
+11372972,Engenharia de Dados,Sênior,Híbrido,Airflow
+11372972,Engenharia de Dados,Sênior,Híbrido,dbt
+11372972,Engenharia de Dados,Sênior,Híbrido,GCP
+11372972,Engenharia de Dados,Sênior,Híbrido,Git
+11372972,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+11372972,Engenharia de Dados,Sênior,Híbrido,Machine Learning
+11675375,Outros,Sênior,Remoto,Python
+11675375,Outros,Sênior,Remoto,SQL
+11675375,Outros,Sênior,Remoto,Databricks
+11675375,Outros,Sênior,Remoto,AWS
+11675375,Outros,Sênior,Remoto,Azure
+11675375,Outros,Sênior,Remoto,GCP
+11675375,Outros,Sênior,Remoto,ETL/ELT
+11616760,Análise de Dados / BI,Não informado,Presencial,SQL
+11616760,Análise de Dados / BI,Não informado,Presencial,Power BI
+11576712,Outros,Não informado,Presencial,R
+11576712,Outros,Não informado,Presencial,Excel
+11576712,Outros,Não informado,Presencial,Power BI
+11576712,Outros,Não informado,Presencial,Estatística
+11560934,Análise de Dados / BI,Sênior,Remoto,Python
+11560934,Análise de Dados / BI,Sênior,Remoto,SQL
+11560934,Análise de Dados / BI,Sênior,Remoto,R
+11560934,Análise de Dados / BI,Sênior,Remoto,Excel
+11554145,Análise de Dados / BI,Sênior,Presencial,SQL
+11554145,Análise de Dados / BI,Sênior,Presencial,Power BI
+11554145,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+11497067,Ciência de Dados / ML,Sênior,Remoto,Python
+11497067,Ciência de Dados / ML,Sênior,Remoto,SQL
+11497067,Ciência de Dados / ML,Sênior,Remoto,Pandas
+11497067,Ciência de Dados / ML,Sênior,Remoto,Databricks
+11497067,Ciência de Dados / ML,Sênior,Remoto,Estatística
+11497067,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+11497067,Ciência de Dados / ML,Sênior,Remoto,Scikit-learn
+11497067,Ciência de Dados / ML,Sênior,Remoto,Inglês
+11479747,Outros,Liderança,Híbrido,AWS
+11479747,Outros,Liderança,Híbrido,Azure
+11479747,Outros,Liderança,Híbrido,GCP
+11479747,Outros,Liderança,Híbrido,ETL/ELT
+11479747,Outros,Liderança,Híbrido,Machine Learning
+11448478,Outros,Sênior,Remoto,SQL
+11448478,Outros,Sênior,Remoto,Airflow
+11454106,Engenharia de Dados,Sênior,Híbrido,Spark
+11454106,Engenharia de Dados,Sênior,Híbrido,Airflow
+11454106,Engenharia de Dados,Sênior,Híbrido,Databricks
+11454106,Engenharia de Dados,Sênior,Híbrido,AWS
+11454106,Engenharia de Dados,Sênior,Híbrido,Azure
+11454106,Engenharia de Dados,Sênior,Híbrido,GCP
+11454106,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+11454103,Engenharia de Dados,Sênior,Híbrido,Spark
+11454103,Engenharia de Dados,Sênior,Híbrido,Airflow
+11454103,Engenharia de Dados,Sênior,Híbrido,Databricks
+11454103,Engenharia de Dados,Sênior,Híbrido,AWS
+11454103,Engenharia de Dados,Sênior,Híbrido,Azure
+11454103,Engenharia de Dados,Sênior,Híbrido,GCP
+11454103,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+11444336,Engenharia de Dados,Sênior,Híbrido,Spark
+11444336,Engenharia de Dados,Sênior,Híbrido,Airflow
+11444336,Engenharia de Dados,Sênior,Híbrido,Databricks
+11444336,Engenharia de Dados,Sênior,Híbrido,AWS
+11444336,Engenharia de Dados,Sênior,Híbrido,Azure
+11444336,Engenharia de Dados,Sênior,Híbrido,GCP
+11444336,Engenharia de Dados,Sênior,Híbrido,ETL/ELT
+11444327,Engenharia de Dados,Não informado,Híbrido,Python
+11444327,Engenharia de Dados,Não informado,Híbrido,SQL
+11444327,Engenharia de Dados,Não informado,Híbrido,Pandas
+11444327,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+11444327,Engenharia de Dados,Não informado,Híbrido,Machine Learning
+11444327,Engenharia de Dados,Não informado,Híbrido,IA Generativa / LLM
+11444322,Engenharia de Dados,Não informado,Híbrido,Python
+11444322,Engenharia de Dados,Não informado,Híbrido,SQL
+11444322,Engenharia de Dados,Não informado,Híbrido,Pandas
+11444322,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+11444322,Engenharia de Dados,Não informado,Híbrido,Machine Learning
+11444322,Engenharia de Dados,Não informado,Híbrido,IA Generativa / LLM
+11444316,Engenharia de Dados,Não informado,Híbrido,Python
+11444316,Engenharia de Dados,Não informado,Híbrido,SQL
+11444316,Engenharia de Dados,Não informado,Híbrido,Pandas
+11444316,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+11444316,Engenharia de Dados,Não informado,Híbrido,Machine Learning
+11444316,Engenharia de Dados,Não informado,Híbrido,IA Generativa / LLM
+11431686,Outros,Não informado,Presencial,SQL
+11431686,Outros,Não informado,Presencial,Excel
+11431686,Outros,Não informado,Presencial,Power BI
+11431686,Outros,Não informado,Presencial,Estatística
+11425705,Análise de Dados / BI,Sênior,Presencial,Python
+11425705,Análise de Dados / BI,Sênior,Presencial,SQL
+11425705,Análise de Dados / BI,Sênior,Presencial,Spark
+11425705,Análise de Dados / BI,Sênior,Presencial,Databricks
+11425705,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+11425705,Análise de Dados / BI,Sênior,Presencial,Machine Learning
+11425705,Análise de Dados / BI,Sênior,Presencial,IA Generativa / LLM
+11358068,Engenharia de Dados,Estágio,Presencial,Python
+11358068,Engenharia de Dados,Estágio,Presencial,SQL
+11358068,Engenharia de Dados,Estágio,Presencial,Pandas
+11358068,Engenharia de Dados,Estágio,Presencial,ETL/ELT
+11358068,Engenharia de Dados,Estágio,Presencial,Machine Learning
+11358068,Engenharia de Dados,Estágio,Presencial,IA Generativa / LLM
+11357663,Engenharia de Dados,Estágio,Presencial,Python
+11357663,Engenharia de Dados,Estágio,Presencial,SQL
+11357663,Engenharia de Dados,Estágio,Presencial,Pandas
+11357663,Engenharia de Dados,Estágio,Presencial,ETL/ELT
+11357663,Engenharia de Dados,Estágio,Presencial,Machine Learning
+11357663,Engenharia de Dados,Estágio,Presencial,IA Generativa / LLM
+11357558,Engenharia de Dados,Estágio,Presencial,Python
+11357558,Engenharia de Dados,Estágio,Presencial,SQL
+11357558,Engenharia de Dados,Estágio,Presencial,Pandas
+11357558,Engenharia de Dados,Estágio,Presencial,ETL/ELT
+11357558,Engenharia de Dados,Estágio,Presencial,Machine Learning
+11357558,Engenharia de Dados,Estágio,Presencial,IA Generativa / LLM
+11258040,Outros,Sênior,Híbrido,Python
+11258040,Outros,Sênior,Híbrido,Spark
+11258040,Outros,Sênior,Híbrido,AWS
+11258040,Outros,Sênior,Híbrido,Docker
+11258040,Outros,Sênior,Híbrido,Git
+11258040,Outros,Sênior,Híbrido,Kafka
+11259225,Outros,Pleno,Presencial,Inglês
+11224114,Ciência de Dados / ML,Pleno,Remoto,Python
+11224114,Ciência de Dados / ML,Pleno,Remoto,SQL
+11224114,Ciência de Dados / ML,Pleno,Remoto,AWS
+11224114,Ciência de Dados / ML,Pleno,Remoto,Azure
+11224114,Ciência de Dados / ML,Pleno,Remoto,Docker
+11224114,Ciência de Dados / ML,Pleno,Remoto,Git
+11224114,Ciência de Dados / ML,Pleno,Remoto,Estatística
+11223969,Ciência de Dados / ML,Especialista,Híbrido,Python
+11223969,Ciência de Dados / ML,Especialista,Híbrido,Azure
+11223969,Ciência de Dados / ML,Especialista,Híbrido,Docker
+11223969,Ciência de Dados / ML,Especialista,Híbrido,Estatística
+11223969,Ciência de Dados / ML,Especialista,Híbrido,Machine Learning
+11223969,Ciência de Dados / ML,Especialista,Híbrido,IA Generativa / LLM
+11223969,Ciência de Dados / ML,Especialista,Híbrido,Inglês
+11122550,Análise de Dados / BI,Sênior,Presencial,Python
+11122550,Análise de Dados / BI,Sênior,Presencial,SQL
+11122550,Análise de Dados / BI,Sênior,Presencial,R
+11122550,Análise de Dados / BI,Sênior,Presencial,Excel
+11122550,Análise de Dados / BI,Sênior,Presencial,Power BI
+11122550,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+11122550,Análise de Dados / BI,Sênior,Presencial,Estatística
+11220570,Análise de Dados / BI,Sênior,Presencial,SQL
+11220570,Análise de Dados / BI,Sênior,Presencial,Excel
+11220570,Análise de Dados / BI,Sênior,Presencial,Power BI
+11220570,Análise de Dados / BI,Sênior,Presencial,Estatística
+11174639,Análise de Dados / BI,Sênior,Híbrido,SQL
+11174639,Análise de Dados / BI,Sênior,Híbrido,Excel
+11174639,Análise de Dados / BI,Sênior,Híbrido,Power BI
+10989114,Outros,Não informado,Híbrido,SQL
+10983139,Análise de Dados / BI,Não informado,Remoto,SQL
+10983139,Análise de Dados / BI,Não informado,Remoto,Excel
+10983139,Análise de Dados / BI,Não informado,Remoto,Power BI
+10983139,Análise de Dados / BI,Não informado,Remoto,Tableau
+10983139,Análise de Dados / BI,Não informado,Remoto,Pandas
+10983139,Análise de Dados / BI,Não informado,Remoto,Spark
+10983139,Análise de Dados / BI,Não informado,Remoto,GCP
+10983139,Análise de Dados / BI,Não informado,Remoto,ETL/ELT
+10975442,Análise de Dados / BI,Não informado,Remoto,SQL
+10975442,Análise de Dados / BI,Não informado,Remoto,Excel
+10975442,Análise de Dados / BI,Não informado,Remoto,Power BI
+10975442,Análise de Dados / BI,Não informado,Remoto,Tableau
+10975442,Análise de Dados / BI,Não informado,Remoto,Pandas
+10975442,Análise de Dados / BI,Não informado,Remoto,Spark
+10975442,Análise de Dados / BI,Não informado,Remoto,GCP
+10975442,Análise de Dados / BI,Não informado,Remoto,ETL/ELT
+10968993,Ciência de Dados / ML,Não informado,Presencial,Python
+10968993,Ciência de Dados / ML,Não informado,Presencial,SQL
+10968993,Ciência de Dados / ML,Não informado,Presencial,R
+10968993,Ciência de Dados / ML,Não informado,Presencial,Power BI
+10968993,Ciência de Dados / ML,Não informado,Presencial,Tableau
+10968993,Ciência de Dados / ML,Não informado,Presencial,Looker
+10968993,Ciência de Dados / ML,Não informado,Presencial,AWS
+10968993,Ciência de Dados / ML,Não informado,Presencial,Azure
+10968993,Ciência de Dados / ML,Não informado,Presencial,GCP
+10968993,Ciência de Dados / ML,Não informado,Presencial,Git
+10968993,Ciência de Dados / ML,Não informado,Presencial,ETL/ELT
+10968993,Ciência de Dados / ML,Não informado,Presencial,Estatística
+10968993,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+10574854,Análise de Dados / BI,Sênior,Presencial,IA Generativa / LLM
+10460474,Ciência de Dados / ML,Sênior,Híbrido,Python
+10460474,Ciência de Dados / ML,Sênior,Híbrido,SQL
+10460474,Ciência de Dados / ML,Sênior,Híbrido,R
+10460474,Ciência de Dados / ML,Sênior,Híbrido,Git
+10460474,Ciência de Dados / ML,Sênior,Híbrido,Estatística
+10460474,Ciência de Dados / ML,Sênior,Híbrido,Machine Learning
+10460474,Ciência de Dados / ML,Sênior,Híbrido,Scikit-learn
+10460474,Ciência de Dados / ML,Sênior,Híbrido,Deep Learning
+9945472,Outros,Não informado,Híbrido,Python
+9945472,Outros,Não informado,Híbrido,Spark
+9945472,Outros,Não informado,Híbrido,Databricks
+9945472,Outros,Não informado,Híbrido,AWS
+9945472,Outros,Não informado,Híbrido,Azure
+9945472,Outros,Não informado,Híbrido,Git
+8076025,Outros,Não informado,Remoto,Python
+8076025,Outros,Não informado,Remoto,SQL
+8076025,Outros,Não informado,Remoto,AWS
+8076025,Outros,Não informado,Remoto,GCP
+8076025,Outros,Não informado,Remoto,Estatística
+8076025,Outros,Não informado,Remoto,Machine Learning
+6803586,Ciência de Dados / ML,Pleno,Remoto,Python
+6803586,Ciência de Dados / ML,Pleno,Remoto,SQL
+6803586,Ciência de Dados / ML,Pleno,Remoto,Estatística
+6803586,Ciência de Dados / ML,Pleno,Remoto,Machine Learning
+4751939,Outros,Estágio,Presencial,Python
+4751939,Outros,Estágio,Presencial,Estatística
+4751939,Outros,Estágio,Presencial,Machine Learning
+4479719,Análise de Dados / BI,Não informado,Não informado,SQL
+4024682,Análise de Dados / BI,Não informado,Presencial,Python
+4024682,Análise de Dados / BI,Não informado,Presencial,SQL
+4024682,Análise de Dados / BI,Não informado,Presencial,R
+4024682,Análise de Dados / BI,Não informado,Presencial,Power BI
+4024682,Análise de Dados / BI,Não informado,Presencial,Estatística
+4024682,Análise de Dados / BI,Não informado,Presencial,Inglês
+3945941,Ciência de Dados / ML,Não informado,Remoto,SQL
+3945941,Ciência de Dados / ML,Não informado,Remoto,Power BI
+3945941,Ciência de Dados / ML,Não informado,Remoto,Tableau
+3945941,Ciência de Dados / ML,Não informado,Remoto,Spark
+3945941,Ciência de Dados / ML,Não informado,Remoto,Inglês
+3769348,Engenharia de Dados,Pleno,Remoto,SQL
+3769348,Engenharia de Dados,Pleno,Remoto,Azure
+3769348,Engenharia de Dados,Pleno,Remoto,ETL/ELT
+3682514,Engenharia de Dados,Não informado,Remoto,Python
+3682514,Engenharia de Dados,Não informado,Remoto,SQL
+3682514,Engenharia de Dados,Não informado,Remoto,Spark
+3682514,Engenharia de Dados,Não informado,Remoto,Databricks
+3682514,Engenharia de Dados,Não informado,Remoto,Azure
+3337267,Análise de Dados / BI,Não informado,Presencial,Excel
+939391,Ciência de Dados / ML,Não informado,Não informado,SQL
+939391,Ciência de Dados / ML,Não informado,Não informado,Excel
+939391,Ciência de Dados / ML,Não informado,Não informado,ETL/ELT
+939391,Ciência de Dados / ML,Não informado,Não informado,Estatística
+12991532,Engenharia de Dados,Sênior,Remoto,Python
+12991532,Engenharia de Dados,Sênior,Remoto,SQL
+12991532,Engenharia de Dados,Sênior,Remoto,R
+12991532,Engenharia de Dados,Sênior,Remoto,Spark
+12991532,Engenharia de Dados,Sênior,Remoto,Databricks
+12991532,Engenharia de Dados,Sênior,Remoto,AWS
+12991532,Engenharia de Dados,Sênior,Remoto,Azure
+12991532,Engenharia de Dados,Sênior,Remoto,GCP
+12991532,Engenharia de Dados,Sênior,Remoto,Git
+12974568,Ciência de Dados / ML,Especialista,Híbrido,Python
+12974568,Ciência de Dados / ML,Especialista,Híbrido,SQL
+12974568,Ciência de Dados / ML,Especialista,Híbrido,Pandas
+12974568,Ciência de Dados / ML,Especialista,Híbrido,Estatística
+12974568,Ciência de Dados / ML,Especialista,Híbrido,Scikit-learn
+12974568,Ciência de Dados / ML,Especialista,Híbrido,Deep Learning
+12974568,Ciência de Dados / ML,Especialista,Híbrido,IA Generativa / LLM
+12986191,Outros,Não informado,Presencial,Docker
+12986191,Outros,Não informado,Presencial,Inglês
+12982705,Outros,Não informado,Presencial,Inglês
+12982345,Engenharia de Dados,Não informado,Híbrido,Python
+12982345,Engenharia de Dados,Não informado,Híbrido,SQL
+12982345,Engenharia de Dados,Não informado,Híbrido,Spark
+12982345,Engenharia de Dados,Não informado,Híbrido,Databricks
+12982345,Engenharia de Dados,Não informado,Híbrido,Snowflake
+12982345,Engenharia de Dados,Não informado,Híbrido,AWS
+12982345,Engenharia de Dados,Não informado,Híbrido,Azure
+12982345,Engenharia de Dados,Não informado,Híbrido,GCP
+12982345,Engenharia de Dados,Não informado,Híbrido,Docker
+12982345,Engenharia de Dados,Não informado,Híbrido,Git
+12982345,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12982345,Engenharia de Dados,Não informado,Híbrido,Inglês
+12980110,Outros,Estágio,Presencial,Python
+12980110,Outros,Estágio,Presencial,Docker
+12980110,Outros,Estágio,Presencial,Git
+12980110,Outros,Estágio,Presencial,IA Generativa / LLM
+12881423,Outros,Liderança,Híbrido,Excel
+12881423,Outros,Liderança,Híbrido,Inglês
+12881101,Outros,Liderança,Híbrido,Inglês
+12934113,Outros,Sênior,Híbrido,Inglês
+12942374,Engenharia de Dados,Não informado,Híbrido,Python
+12942374,Engenharia de Dados,Não informado,Híbrido,SQL
+12942374,Engenharia de Dados,Não informado,Híbrido,Spark
+12942374,Engenharia de Dados,Não informado,Híbrido,Airflow
+12942374,Engenharia de Dados,Não informado,Híbrido,dbt
+12942374,Engenharia de Dados,Não informado,Híbrido,GCP
+12942374,Engenharia de Dados,Não informado,Híbrido,Git
+12942374,Engenharia de Dados,Não informado,Híbrido,Kafka
+12942374,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12942374,Engenharia de Dados,Não informado,Híbrido,Machine Learning
+12880486,Ciência de Dados / ML,Especialista,Presencial,Power BI
+12880486,Ciência de Dados / ML,Especialista,Presencial,Estatística
+12880486,Ciência de Dados / ML,Especialista,Presencial,Machine Learning
+12880486,Ciência de Dados / ML,Especialista,Presencial,Inglês
+12917388,Engenharia de Dados,Pleno,Remoto,Python
+12917388,Engenharia de Dados,Pleno,Remoto,SQL
+12917388,Engenharia de Dados,Pleno,Remoto,Pandas
+12917388,Engenharia de Dados,Pleno,Remoto,Spark
+12917388,Engenharia de Dados,Pleno,Remoto,Airflow
+12917388,Engenharia de Dados,Pleno,Remoto,AWS
+12917388,Engenharia de Dados,Pleno,Remoto,Azure
+12917388,Engenharia de Dados,Pleno,Remoto,GCP
+12917388,Engenharia de Dados,Pleno,Remoto,Git
+12916219,Ciência de Dados / ML,Especialista,Presencial,Python
+12916219,Ciência de Dados / ML,Especialista,Presencial,SQL
+12916219,Ciência de Dados / ML,Especialista,Presencial,R
+12916219,Ciência de Dados / ML,Especialista,Presencial,Azure
+12916219,Ciência de Dados / ML,Especialista,Presencial,GCP
+12916219,Ciência de Dados / ML,Especialista,Presencial,Estatística
+12916219,Ciência de Dados / ML,Especialista,Presencial,Machine Learning
+12916219,Ciência de Dados / ML,Especialista,Presencial,Deep Learning
+12916219,Ciência de Dados / ML,Especialista,Presencial,IA Generativa / LLM
+12916219,Ciência de Dados / ML,Especialista,Presencial,Inglês
+12908225,Engenharia de Dados,Não informado,Remoto,Python
+12908225,Engenharia de Dados,Não informado,Remoto,SQL
+12908225,Engenharia de Dados,Não informado,Remoto,Power BI
+12908225,Engenharia de Dados,Não informado,Remoto,Databricks
+12908225,Engenharia de Dados,Não informado,Remoto,AWS
+12908225,Engenharia de Dados,Não informado,Remoto,Azure
+12908225,Engenharia de Dados,Não informado,Remoto,GCP
+12908225,Engenharia de Dados,Não informado,Remoto,ETL/ELT
+12861066,Outros,Pleno,Presencial,SQL
+12861066,Outros,Pleno,Presencial,Excel
+12861066,Outros,Pleno,Presencial,Databricks
+12861066,Outros,Pleno,Presencial,Azure
+12861066,Outros,Pleno,Presencial,Estatística
+12861066,Outros,Pleno,Presencial,IA Generativa / LLM
+12861066,Outros,Pleno,Presencial,Inglês
+12897621,Outros,Júnior,Presencial,Inglês
+12895602,Outros,Não informado,Presencial,Azure
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Python
+12872948,Ciência de Dados / ML,Não informado,Híbrido,SQL
+12872948,Ciência de Dados / ML,Não informado,Híbrido,R
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Power BI
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Tableau
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Pandas
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Spark
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Databricks
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Snowflake
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Azure
+12872948,Ciência de Dados / ML,Não informado,Híbrido,GCP
+12872948,Ciência de Dados / ML,Não informado,Híbrido,ETL/ELT
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Machine Learning
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Scikit-learn
+12872948,Ciência de Dados / ML,Não informado,Híbrido,IA Generativa / LLM
+12872948,Ciência de Dados / ML,Não informado,Híbrido,Inglês
+12887602,Engenharia de Dados,Sênior,Remoto,SQL
+12887602,Engenharia de Dados,Sênior,Remoto,AWS
+12887602,Engenharia de Dados,Sênior,Remoto,Azure
+12887602,Engenharia de Dados,Sênior,Remoto,GCP
+12887602,Engenharia de Dados,Sênior,Remoto,Git
+12887602,Engenharia de Dados,Sênior,Remoto,ETL/ELT
+12887602,Engenharia de Dados,Sênior,Remoto,Inglês
+12881815,Ciência de Dados / ML,Pleno,Remoto,Python
+12881815,Ciência de Dados / ML,Pleno,Remoto,AWS
+12881815,Ciência de Dados / ML,Pleno,Remoto,Git
+12881815,Ciência de Dados / ML,Pleno,Remoto,Estatística
+12881815,Ciência de Dados / ML,Pleno,Remoto,Machine Learning
+12872358,Engenharia de Dados,Sênior,Remoto,Python
+12872358,Engenharia de Dados,Sênior,Remoto,SQL
+12872358,Engenharia de Dados,Sênior,Remoto,Spark
+12872358,Engenharia de Dados,Sênior,Remoto,Airflow
+12872358,Engenharia de Dados,Sênior,Remoto,dbt
+12872358,Engenharia de Dados,Sênior,Remoto,Databricks
+12872358,Engenharia de Dados,Sênior,Remoto,AWS
+12872358,Engenharia de Dados,Sênior,Remoto,Azure
+12872358,Engenharia de Dados,Sênior,Remoto,GCP
+12872358,Engenharia de Dados,Sênior,Remoto,Git
+12872358,Engenharia de Dados,Sênior,Remoto,Kafka
+12874085,Outros,Sênior,Remoto,SQL
+12874085,Outros,Sênior,Remoto,Databricks
+12874085,Outros,Sênior,Remoto,AWS
+12874085,Outros,Sênior,Remoto,ETL/ELT
+12862584,Outros,Especialista,Presencial,Python
+12862584,Outros,Especialista,Presencial,SQL
+12862584,Outros,Especialista,Presencial,Airflow
+12862584,Outros,Especialista,Presencial,AWS
+12856649,Análise de Dados / BI,Sênior,Híbrido,Python
+12856649,Análise de Dados / BI,Sênior,Híbrido,SQL
+12856649,Análise de Dados / BI,Sênior,Híbrido,R
+12856649,Análise de Dados / BI,Sênior,Híbrido,Azure
+12856649,Análise de Dados / BI,Sênior,Híbrido,GCP
+12856649,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12856649,Análise de Dados / BI,Sênior,Híbrido,Machine Learning
+12856649,Análise de Dados / BI,Sênior,Híbrido,IA Generativa / LLM
+12856649,Análise de Dados / BI,Sênior,Híbrido,Inglês
+12794757,Engenharia de Dados,Não informado,Remoto,Python
+12794757,Engenharia de Dados,Não informado,Remoto,SQL
+12794757,Engenharia de Dados,Não informado,Remoto,Spark
+12794757,Engenharia de Dados,Não informado,Remoto,Airflow
+12794757,Engenharia de Dados,Não informado,Remoto,AWS
+12794757,Engenharia de Dados,Não informado,Remoto,Git
+12811663,Análise de Dados / BI,Pleno,Híbrido,Python
+12811663,Análise de Dados / BI,Pleno,Híbrido,SQL
+12811663,Análise de Dados / BI,Pleno,Híbrido,R
+12811663,Análise de Dados / BI,Pleno,Híbrido,Excel
+12811663,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12811663,Análise de Dados / BI,Pleno,Híbrido,Looker
+12811663,Análise de Dados / BI,Pleno,Híbrido,Inglês
+12827596,Outros,Não informado,Presencial,Excel
+12811839,Análise de Dados / BI,Sênior,Híbrido,SQL
+12811839,Análise de Dados / BI,Sênior,Híbrido,Excel
+12811839,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12811839,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12809375,Engenharia de Dados,Não informado,Híbrido,Python
+12809375,Engenharia de Dados,Não informado,Híbrido,SQL
+12809375,Engenharia de Dados,Não informado,Híbrido,ETL/ELT
+12809375,Engenharia de Dados,Não informado,Híbrido,IA Generativa / LLM
+12716909,Análise de Dados / BI,Pleno,Híbrido,SQL
+12716909,Análise de Dados / BI,Pleno,Híbrido,Excel
+12716909,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12716909,Análise de Dados / BI,Pleno,Híbrido,Looker
+12716909,Análise de Dados / BI,Pleno,Híbrido,Inglês
+12778141,Ciência de Dados / ML,Liderança,Híbrido,SQL
+12778141,Ciência de Dados / ML,Liderança,Híbrido,dbt
+12778141,Ciência de Dados / ML,Liderança,Híbrido,Estatística
+12778141,Ciência de Dados / ML,Liderança,Híbrido,IA Generativa / LLM
+12778141,Ciência de Dados / ML,Liderança,Híbrido,Inglês
+12772542,Engenharia de Dados,Sênior,Presencial,Power BI
+12772542,Engenharia de Dados,Sênior,Presencial,GCP
+12757172,Análise de Dados / BI,Especialista,Presencial,Python
+12757172,Análise de Dados / BI,Especialista,Presencial,SQL
+12757172,Análise de Dados / BI,Especialista,Presencial,Inglês
+12725596,Outros,Sênior,Presencial,Spark
+12725596,Outros,Sênior,Presencial,Airflow
+12725596,Outros,Sênior,Presencial,AWS
+12725596,Outros,Sênior,Presencial,Azure
+12725596,Outros,Sênior,Presencial,GCP
+12725596,Outros,Sênior,Presencial,Kafka
+12725596,Outros,Sênior,Presencial,Machine Learning
+12724179,Engenharia de Dados,Não informado,Remoto,Python
+12724179,Engenharia de Dados,Não informado,Remoto,SQL
+12724179,Engenharia de Dados,Não informado,Remoto,Airflow
+12724179,Engenharia de Dados,Não informado,Remoto,Docker
+12724179,Engenharia de Dados,Não informado,Remoto,Git
+12724179,Engenharia de Dados,Não informado,Remoto,ETL/ELT
+12724179,Engenharia de Dados,Não informado,Remoto,Inglês
+12718543,Ciência de Dados / ML,Não informado,Híbrido,Snowflake
+12718543,Ciência de Dados / ML,Não informado,Híbrido,AWS
+12718282,Outros,Não informado,Híbrido,Snowflake
+12718282,Outros,Não informado,Híbrido,AWS
+12718282,Outros,Não informado,Híbrido,Inglês
+12652225,Ciência de Dados / ML,Estágio,Híbrido,Python
+12652225,Ciência de Dados / ML,Estágio,Híbrido,SQL
+12652225,Ciência de Dados / ML,Estágio,Híbrido,R
+12652225,Ciência de Dados / ML,Estágio,Híbrido,Estatística
+12652225,Ciência de Dados / ML,Estágio,Híbrido,Machine Learning
+12652225,Ciência de Dados / ML,Estágio,Híbrido,IA Generativa / LLM
+12652087,Ciência de Dados / ML,Estágio,Híbrido,Python
+12652087,Ciência de Dados / ML,Estágio,Híbrido,SQL
+12652087,Ciência de Dados / ML,Estágio,Híbrido,R
+12652087,Ciência de Dados / ML,Estágio,Híbrido,Estatística
+12652087,Ciência de Dados / ML,Estágio,Híbrido,Machine Learning
+12652087,Ciência de Dados / ML,Estágio,Híbrido,IA Generativa / LLM
+12512307,Análise de Dados / BI,Estágio,Híbrido,Python
+12512307,Análise de Dados / BI,Estágio,Híbrido,Excel
+12512307,Análise de Dados / BI,Estágio,Híbrido,Looker
+12512307,Análise de Dados / BI,Estágio,Híbrido,Estatística
+12512307,Análise de Dados / BI,Estágio,Híbrido,Inglês
+12391451,Análise de Dados / BI,Estágio,Híbrido,Python
+12391451,Análise de Dados / BI,Estágio,Híbrido,Excel
+12391451,Análise de Dados / BI,Estágio,Híbrido,Looker
+12391451,Análise de Dados / BI,Estágio,Híbrido,Estatística
+12391451,Análise de Dados / BI,Estágio,Híbrido,Inglês
+12184733,Outros,Especialista,Presencial,Python
+12184733,Outros,Especialista,Presencial,SQL
+12184733,Outros,Especialista,Presencial,Power BI
+12184733,Outros,Especialista,Presencial,Tableau
+11381216,Outros,Especialista,Híbrido,Python
+11381216,Outros,Especialista,Híbrido,SQL
+11381216,Outros,Especialista,Híbrido,R
+11381216,Outros,Especialista,Híbrido,Power BI
+11381216,Outros,Especialista,Híbrido,Tableau
+11381216,Outros,Especialista,Híbrido,Looker
+11422783,Ciência de Dados / ML,Não informado,Presencial,Python
+11422783,Ciência de Dados / ML,Não informado,Presencial,SQL
+11422783,Ciência de Dados / ML,Não informado,Presencial,R
+11422783,Ciência de Dados / ML,Não informado,Presencial,Estatística
+11422783,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+11422783,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+11422770,Ciência de Dados / ML,Não informado,Presencial,Python
+11422770,Ciência de Dados / ML,Não informado,Presencial,SQL
+11422770,Ciência de Dados / ML,Não informado,Presencial,R
+11422770,Ciência de Dados / ML,Não informado,Presencial,Estatística
+11422770,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+11422770,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+11218398,Ciência de Dados / ML,Não informado,Presencial,Python
+11218398,Ciência de Dados / ML,Não informado,Presencial,SQL
+11218398,Ciência de Dados / ML,Não informado,Presencial,R
+11218398,Ciência de Dados / ML,Não informado,Presencial,Estatística
+11218398,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+11218398,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+11218242,Ciência de Dados / ML,Não informado,Presencial,Python
+11218242,Ciência de Dados / ML,Não informado,Presencial,SQL
+11218242,Ciência de Dados / ML,Não informado,Presencial,R
+11218242,Ciência de Dados / ML,Não informado,Presencial,Estatística
+11218242,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+11218242,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+5226299,Outros,Não informado,Presencial,Python
+5226299,Outros,Não informado,Presencial,R
+5226299,Outros,Não informado,Presencial,Spark
+5032281,Outros,Sênior,Remoto,Inglês
+720284,Análise de Dados / BI,Liderança,Remoto,Estatística
+12931673,Análise de Dados / BI,Júnior,Presencial,Python
+12931673,Análise de Dados / BI,Júnior,Presencial,SQL
+12931673,Análise de Dados / BI,Júnior,Presencial,Power BI
+12965702,Análise de Dados / BI,Não informado,Presencial,Excel
+12965702,Análise de Dados / BI,Não informado,Presencial,Power BI
+12965702,Análise de Dados / BI,Não informado,Presencial,Inglês
+12960100,Análise de Dados / BI,Liderança,Presencial,Python
+12960100,Análise de Dados / BI,Liderança,Presencial,SQL
+12960100,Análise de Dados / BI,Liderança,Presencial,Excel
+12960100,Análise de Dados / BI,Liderança,Presencial,Power BI
+12960100,Análise de Dados / BI,Liderança,Presencial,Tableau
+12960100,Análise de Dados / BI,Liderança,Presencial,Pandas
+12960100,Análise de Dados / BI,Liderança,Presencial,ETL/ELT
+12960100,Análise de Dados / BI,Liderança,Presencial,Estatística
+12960100,Análise de Dados / BI,Liderança,Presencial,Machine Learning
+12897047,Análise de Dados / BI,Sênior,Híbrido,SQL
+12897047,Análise de Dados / BI,Sênior,Híbrido,Excel
+12897047,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12897047,Análise de Dados / BI,Sênior,Híbrido,Estatística
+12796979,Análise de Dados / BI,Sênior,Híbrido,Python
+12796979,Análise de Dados / BI,Sênior,Híbrido,SQL
+12796979,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12796979,Análise de Dados / BI,Sênior,Híbrido,GCP
+12768481,Análise de Dados / BI,Sênior,Presencial,SQL
+12768481,Análise de Dados / BI,Sênior,Presencial,Excel
+12768481,Análise de Dados / BI,Sênior,Presencial,Power BI
+12768481,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12767639,Análise de Dados / BI,Não informado,Presencial,SQL
+12767639,Análise de Dados / BI,Não informado,Presencial,Power BI
+12767639,Análise de Dados / BI,Não informado,Presencial,ETL/ELT
+12751168,Ciência de Dados / ML,Estágio,Híbrido,Estatística
+12733965,Análise de Dados / BI,Não informado,Híbrido,SQL
+12733965,Análise de Dados / BI,Não informado,Híbrido,ETL/ELT
+12733965,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12688474,Análise de Dados / BI,Júnior,Híbrido,Python
+12688474,Análise de Dados / BI,Júnior,Híbrido,SQL
+12688474,Análise de Dados / BI,Júnior,Híbrido,Excel
+12688474,Análise de Dados / BI,Júnior,Híbrido,Power BI
+12688474,Análise de Dados / BI,Júnior,Híbrido,Azure
+12688474,Análise de Dados / BI,Júnior,Híbrido,Git
+12688474,Análise de Dados / BI,Júnior,Híbrido,ETL/ELT
+12688474,Análise de Dados / BI,Júnior,Híbrido,Estatística
+12688474,Análise de Dados / BI,Júnior,Híbrido,Inglês
+12601991,Análise de Dados / BI,Estágio,Híbrido,SQL
+12601991,Análise de Dados / BI,Estágio,Híbrido,Excel
+12601991,Análise de Dados / BI,Estágio,Híbrido,Power BI
+12601991,Análise de Dados / BI,Estágio,Híbrido,Inglês
+4637675,Análise de Dados / BI,Não informado,Remoto,Python
+4637675,Análise de Dados / BI,Não informado,Remoto,SQL
+4637675,Análise de Dados / BI,Não informado,Remoto,Power BI
+4637675,Análise de Dados / BI,Não informado,Remoto,Tableau
+4637675,Análise de Dados / BI,Não informado,Remoto,ETL/ELT
+12921860,Ciência de Dados / ML,Não informado,Remoto,Python
+12921860,Ciência de Dados / ML,Não informado,Remoto,SQL
+12921860,Ciência de Dados / ML,Não informado,Remoto,Spark
+12921860,Ciência de Dados / ML,Não informado,Remoto,Databricks
+12921860,Ciência de Dados / ML,Não informado,Remoto,AWS
+12921860,Ciência de Dados / ML,Não informado,Remoto,Docker
+12921860,Ciência de Dados / ML,Não informado,Remoto,Git
+12921860,Ciência de Dados / ML,Não informado,Remoto,Machine Learning
+12857795,Ciência de Dados / ML,Não informado,Presencial,Python
+12857795,Ciência de Dados / ML,Não informado,Presencial,SQL
+12857795,Ciência de Dados / ML,Não informado,Presencial,Pandas
+12857795,Ciência de Dados / ML,Não informado,Presencial,Spark
+12857795,Ciência de Dados / ML,Não informado,Presencial,Airflow
+12857795,Ciência de Dados / ML,Não informado,Presencial,dbt
+12857795,Ciência de Dados / ML,Não informado,Presencial,AWS
+12857795,Ciência de Dados / ML,Não informado,Presencial,Azure
+12857795,Ciência de Dados / ML,Não informado,Presencial,GCP
+12857795,Ciência de Dados / ML,Não informado,Presencial,Estatística
+12857795,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+12857795,Ciência de Dados / ML,Não informado,Presencial,Scikit-learn
+12857795,Ciência de Dados / ML,Não informado,Presencial,Deep Learning
+12857795,Ciência de Dados / ML,Não informado,Presencial,Inglês
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Python
+12834606,Ciência de Dados / ML,Liderança,Híbrido,SQL
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Spark
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Airflow
+12834606,Ciência de Dados / ML,Liderança,Híbrido,AWS
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Azure
+12834606,Ciência de Dados / ML,Liderança,Híbrido,GCP
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Estatística
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Machine Learning
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Scikit-learn
+12834606,Ciência de Dados / ML,Liderança,Híbrido,Deep Learning
+12810157,Ciência de Dados / ML,Liderança,Presencial,Python
+12810157,Ciência de Dados / ML,Liderança,Presencial,AWS
+12810157,Ciência de Dados / ML,Liderança,Presencial,Azure
+12810157,Ciência de Dados / ML,Liderança,Presencial,GCP
+12810157,Ciência de Dados / ML,Liderança,Presencial,Docker
+12810157,Ciência de Dados / ML,Liderança,Presencial,Estatística
+12810157,Ciência de Dados / ML,Liderança,Presencial,Machine Learning
+12810157,Ciência de Dados / ML,Liderança,Presencial,IA Generativa / LLM
+12582538,Ciência de Dados / ML,Pleno,Híbrido,Python
+12582538,Ciência de Dados / ML,Pleno,Híbrido,R
+12582538,Ciência de Dados / ML,Pleno,Híbrido,AWS
+12582538,Ciência de Dados / ML,Pleno,Híbrido,Docker
+12582538,Ciência de Dados / ML,Pleno,Híbrido,Estatística
+12582538,Ciência de Dados / ML,Pleno,Híbrido,Machine Learning
+12582538,Ciência de Dados / ML,Pleno,Híbrido,Scikit-learn
+12582538,Ciência de Dados / ML,Pleno,Híbrido,Deep Learning
+12582538,Ciência de Dados / ML,Pleno,Híbrido,IA Generativa / LLM
+12574389,Ciência de Dados / ML,Sênior,Remoto,Python
+12574389,Ciência de Dados / ML,Sênior,Remoto,AWS
+12574389,Ciência de Dados / ML,Sênior,Remoto,Docker
+12574389,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+12574389,Ciência de Dados / ML,Sênior,Remoto,IA Generativa / LLM
+12434278,Ciência de Dados / ML,Não informado,Híbrido,Python
+12434278,Ciência de Dados / ML,Não informado,Híbrido,Docker
+12434278,Ciência de Dados / ML,Não informado,Híbrido,Git
+12434278,Ciência de Dados / ML,Não informado,Híbrido,Machine Learning
+12434278,Ciência de Dados / ML,Não informado,Híbrido,Deep Learning
+12434278,Ciência de Dados / ML,Não informado,Híbrido,IA Generativa / LLM
+11876932,Ciência de Dados / ML,Não informado,Híbrido,Python
+11876932,Ciência de Dados / ML,Não informado,Híbrido,SQL
+11876932,Ciência de Dados / ML,Não informado,Híbrido,R
+11876932,Ciência de Dados / ML,Não informado,Híbrido,Pandas
+11876932,Ciência de Dados / ML,Não informado,Híbrido,Spark
+11876932,Ciência de Dados / ML,Não informado,Híbrido,AWS
+11876932,Ciência de Dados / ML,Não informado,Híbrido,Azure
+11876932,Ciência de Dados / ML,Não informado,Híbrido,GCP
+11876932,Ciência de Dados / ML,Não informado,Híbrido,Machine Learning
+11876932,Ciência de Dados / ML,Não informado,Híbrido,Deep Learning
+11484876,Ciência de Dados / ML,Pleno,Híbrido,Python
+11484876,Ciência de Dados / ML,Pleno,Híbrido,Kafka
+11484876,Ciência de Dados / ML,Pleno,Híbrido,Machine Learning
+7407340,Ciência de Dados / ML,Não informado,Remoto,Python
+7407340,Ciência de Dados / ML,Não informado,Remoto,SQL
+7407340,Ciência de Dados / ML,Não informado,Remoto,Estatística
+7407340,Ciência de Dados / ML,Não informado,Remoto,Machine Learning

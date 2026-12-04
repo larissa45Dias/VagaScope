@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-URL_API = "https://portal.api.gupy.io/api/v1/jobs"
+URL_API = "https://portal.gupy.io/api/job-search/jobs"
 HEADERS = {"User-Agent": "VagaScope (projeto de portfólio, uso educacional)"}
 
 TERMOS_BUSCA = [
