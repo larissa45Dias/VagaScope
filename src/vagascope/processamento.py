@@ -18,7 +18,7 @@ import pandas as pd
 from vagascope.extracao import (
     classificar_area,
     classificar_senioridade,
-    eh_vaga_de_dados,
+    eh_vaga_de_ti,
     extrair_habilidades,
     limpar_html,
 )
@@ -63,7 +63,7 @@ def processar(bruto: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
         "descricao": col("description").map(limpar_html),
     })
 
-    vagas = vagas[vagas["titulo"].map(eh_vaga_de_dados)].copy()
+    vagas = vagas[vagas["titulo"].map(eh_vaga_de_ti)].copy()
     vagas["area"] = vagas["titulo"].map(classificar_area)
     vagas["senioridade"] = vagas["titulo"].map(classificar_senioridade)
     vagas["habilidades"] = (vagas["titulo"] + " " + vagas["descricao"]).map(extrair_habilidades)
@@ -83,7 +83,8 @@ def main() -> None:
     PASTA_PROCESSADO.mkdir(parents=True, exist_ok=True)
     vagas.to_csv(PASTA_PROCESSADO / "vagas.csv", index=False)
     habilidades.to_csv(PASTA_PROCESSADO / "habilidades.csv", index=False)
-    print(f"{len(vagas)} vagas de dados processadas.")
+    print(f"{len(vagas)} vagas de tecnologia processadas.")
+    print(vagas["area"].value_counts().to_string())
 
 
 if __name__ == "__main__":

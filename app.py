@@ -6,6 +6,7 @@ Uso:
 
 from pathlib import Path
 
+import altair as alt
 import pandas as pd
 import streamlit as st
 
@@ -28,14 +29,14 @@ if not (PASTA / "vagas.csv").exists():
 vagas, habilidades = carregar()
 
 st.title("🔭 VagaScope")
-st.caption("Raio-X do mercado de dados no Brasil, com base em vagas públicas da Gupy.")
+st.caption("Raio-X do mercado de tecnologia no Brasil (dados, desenvolvimento e infraestrutura), com base em vagas públicas da Gupy.")
 
 # Filtros
 with st.sidebar:
     st.header("Filtros")
-    areas = st.multiselect("Área", sorted(vagas["area"].unique()), default=None)
-    niveis = st.multiselect("Senioridade", sorted(vagas["senioridade"].unique()), default=None)
-    modalidades = st.multiselect("Modalidade", sorted(vagas["modalidade"].unique()), default=None)
+    areas = st.multiselect("Área", sorted(vagas["area"].unique()), placeholder="Todas")
+    niveis = st.multiselect("Senioridade", sorted(vagas["senioridade"].unique()), placeholder="Todas")
+    modalidades = st.multiselect("Modalidade", sorted(vagas["modalidade"].unique()), placeholder="Todas")
 
 filtro = pd.Series(True, index=vagas.index)
 if areas:
@@ -53,10 +54,26 @@ c1.metric("Vagas analisadas", f"{len(v):,}".replace(",", "."))
 c2.metric("Remotas", f"{(v['modalidade'] == 'Remoto').mean():.0%}" if len(v) else "–")
 c3.metric("Empresas diferentes", v["empresa"].nunique())
 
-# Habilidades mais pedidas
+# Habilidades mais pedidas (ordenadas da mais pedida para a menos pedida)
 st.subheader("Habilidades mais pedidas")
-top = (h["habilidade"].value_counts() / max(len(v), 1) * 100).head(15).rename("% das vagas")
-st.bar_chart(top, horizontal=True)
+top = (
+    (h["habilidade"].value_counts() / max(len(v), 1) * 100)
+    .round(1).head(20).rename_axis("habilidade").reset_index(name="pct")
+)
+grafico = (
+    alt.Chart(top)
+    .mark_bar()
+    .encode(
+        x=alt.X("pct:Q", title="% das vagas"),
+        y=alt.Y("habilidade:N", sort="-x", title=None),
+        tooltip=[alt.Tooltip("habilidade:N", title="Habilidade"),
+                 alt.Tooltip("pct:Q", title="% das vagas")],
+    )
+)
+st.altair_chart(grafico)
+
+st.subheader("Vagas por área")
+st.bar_chart(v["area"].value_counts(), horizontal=True)
 
 col_a, col_b = st.columns(2)
 with col_a:

@@ -1,14 +1,14 @@
 # 🔭 VagaScope
 
-> Raio-X do mercado de dados no Brasil: coleta vagas públicas todo dia, extrai as habilidades mais pedidas e mostra tudo num dashboard interativo.
+> Raio-X do mercado de tecnologia no Brasil (dados, desenvolvimento e infraestrutura): coleta vagas públicas todo dia, extrai as habilidades mais pedidas e mostra tudo num dashboard interativo.
 
 <!-- Coloque aqui um print ou GIF do dashboard quando ele estiver pronto -->
 
 ## 💡 Por que este projeto existe
 
-Quem está procurando vaga em dados ouve muita coisa ("tem que saber Spark", "SQL é o mais importante", "sem inglês não rola"). Em vez de achismo, este projeto responde com dados:
+Quem está procurando vaga em tecnologia ouve muita coisa ("tem que saber Spark", "SQL é o mais importante", "sem inglês não rola"). Em vez de achismo, este projeto responde com dados:
 
-- Quais habilidades aparecem em mais vagas?
+- Quais habilidades aparecem em mais vagas, em cada área?
 - O que muda entre júnior, pleno e sênior?
 - Quanto das vagas é remoto?
 - Onde estão as vagas?
@@ -35,8 +35,8 @@ API pública da Gupy ──► coleta.py ──► dados/bruto/*.jsonl
                               app.py (dashboard Streamlit)
 ```
 
-- **Coleta** (`src/vagascope/coleta.py`): busca vagas por termos como "dados", "cientista de dados" e "engenheiro de dados", com pausa entre requisições.
-- **Extração** (`src/vagascope/extracao.py`): identifica habilidades, senioridade e área de cada vaga usando regras e expressões regulares, com testes automatizados.
+- **Coleta** (`src/vagascope/coleta.py`): busca vagas por mais de 20 termos ("analista de dados", "desenvolvedor", "devops", "analista de suporte"…), com pausa entre requisições.
+- **Extração** (`src/vagascope/extracao.py`): classifica cada vaga em uma área (Análise de Dados/BI, Engenharia de Dados, Ciência de Dados/ML, Desenvolvimento, Infraestrutura & DevOps), identifica a senioridade e mais de 50 habilidades usando regras e expressões regulares, com testes automatizados.
 - **Automação** (`.github/workflows/coleta.yml`): o GitHub Actions roda a coleta todo dia e salva os dados no repositório, formando uma série histórica.
 - **Dashboard** (`app.py`): filtros por área, senioridade e modalidade.
 

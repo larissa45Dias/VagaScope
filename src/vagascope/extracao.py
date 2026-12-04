@@ -38,6 +38,35 @@ HABILIDADES: dict[str, list[str]] = {
     "Deep Learning": [r"\bdeep learning\b", r"\btensorflow\b", r"\bpytorch\b"],
     "IA Generativa / LLM": [r"\bllms?\b", r"\bia generativa\b", r"\bgenai\b",
                             r"\bgenerative ai\b", r"\brag\b"],
+    # Desenvolvimento
+    "Java": [r"\bjava\b"],
+    "JavaScript": [r"\bjavascript\b", r"\bjs\b"],
+    "TypeScript": [r"\btypescript\b"],
+    "React": [r"\breact\b", r"\breact native\b"],
+    "Angular": [r"\bangular\b"],
+    "Vue": [r"\bvue(\.?js)?\b"],
+    "Node.js": [r"\bnode\.?js\b", r"\bnode\b"],
+    "C#": [r"\bc#"],
+    ".NET": [r"\.net\b", r"\bdotnet\b"],
+    "PHP": [r"\bphp\b"],
+    "Go": [r"\bgolang\b", r"\blinguagem go\b"],
+    "Kotlin": [r"\bkotlin\b"],
+    "Swift": [r"\bswift\b"],
+    "Flutter": [r"\bflutter\b"],
+    "APIs REST": [r"\bapis? rest", r"\brestful\b", r"\brest api"],
+    "Microsserviços": [r"\bmicro-?servi", r"\bmicrosservi"],
+    "Testes automatizados": [r"\btestes? automatizad", r"\bjest\b", r"\bselenium\b",
+                             r"\bcypress\b", r"\bjunit\b", r"\bpytest\b"],
+    # Infraestrutura & DevOps
+    "Linux": [r"\blinux\b"],
+    "Windows Server": [r"\bwindows server\b", r"\bactive directory\b"],
+    "Kubernetes": [r"\bkubernetes\b", r"\bk8s\b"],
+    "Terraform": [r"\bterraform\b"],
+    "Ansible": [r"\bansible\b"],
+    "CI/CD": [r"\bci/cd\b", r"\bjenkins\b", r"\bgithub actions\b", r"\bgitlab ci\b"],
+    "Redes (TCP/IP)": [r"\btcp/ip\b", r"\bccna\b", r"\bvlans?\b", r"\broteamento\b", r"\bfirewall\b"],
+    "Monitoramento": [r"\bzabbix\b", r"\bgrafana\b", r"\bprometheus\b", r"\bdatadog\b"],
+    "ITIL": [r"\bitil\b"],
     "Inglês": [r"\bingles\b", r"\benglish\b"],
 }
 
@@ -51,11 +80,30 @@ SENIORIDADE = [  # ordem importa: o primeiro que bater vence
     ("Liderança", r"\blider\b|\blead\b|\bcoordenador|\bgerente\b|\bhead\b|\bmanager\b"),
 ]
 
-AREAS = [  # classificação pelo título
-    ("Engenharia de Dados", r"\bengenheir\w* de dados\b|\bdata engineer|\barquitet\w* de dados\b"),
-    ("Ciência de Dados / ML", r"\bcientista de dados\b|\bdata scien|\bmachine learning\b|\bml\b|\bia\b"),
-    ("Análise de Dados / BI", r"\banalista\b.*\b(dados|bi)\b|\bdata analy|\bbusiness intelligence\b|\bbi\b"),
+AREAS = [  # classificação pelo título; a ordem importa (o primeiro que bater vence)
+    ("Engenharia de Dados", r"\bengenh\w* (de )?dados\b|\bdata engineer|\barquitet\w* de dados\b"),
+    ("Ciência de Dados / ML", r"\bcientista de dados\b|\bciencia de dados\b|\binteligencia artificial\b|\bdata scien|\bmachine learning\b|\bml\b|\bia\b"),
+    ("Análise de Dados / BI", r"\banalista\b.*\b(dados|bi)\b|\banalise de dados\b|\banalytics\b|\bdata analy|\bbusiness intelligence\b|\bbi\b"),
+    ("Infraestrutura & DevOps",
+     r"\bdevops\b|\bdevsecops\b|\bsre\b|\bsite reliability|\bcloud\b|\bnuvem\b"
+     r"|\binfra(estrutura)?\b|\bsysadmin\b|\badministrador\w* de sistemas"
+     r"|\b(analista|tecnico|engenheir\w*|administrador\w*|coordenador\w*) de redes\b|\bnetwork"
+     r"|\bsuporte (tecnico|de ti|ti|n[123]|de infra\w*|de sistemas)\b|\banalista de suporte\b"
+     r"|\bhelp ?desk\b|\bservice ?desk\b|\bdata ?center\b"),
+    ("Desenvolvimento",
+     r"\bdesenvolvedor|\bdeveloper\b|\bdesenvolvimento (de software|web|mobile|de sistemas)\b|\bprogramador|\bengenheir\w* de software\b|\bsoftware engineer"
+     r"|\bfront-?end\b|\bback-?end\b|\bfull-? ?stack\b|\bmobile\b|\bandroid\b|\bios\b|\bdev\b"),
+    ("Dados (outros)", r"\bdados\b|\bdata\b"),  # governança, DBA, gestão de dados etc.
 ]
+
+# Títulos que aparecem nas buscas, mas não são vagas de tecnologia
+FORA_DE_TI = (
+    r"data entry|digitador|entrada de dados"
+    r"|desenvolv\w* de negocio|business develop|desenvolvimento (humano|organizacional)"
+    r"|redes sociais|obras|engenheir\w* civil|saneamento|rodovi"
+    r"|suporte (administrativo|comercial|ao cliente|de vendas)"
+    r"|advogad|juridic|contabil|atendimento ao cliente"
+)
 
 
 def sem_acento(texto: str) -> str:
@@ -109,9 +157,10 @@ def classificar_area(titulo: str) -> str:
     return "Outros"
 
 
-def eh_vaga_de_dados(titulo: str) -> bool:
-    """Filtra vagas que vieram na busca mas não são da área (ex.: 'Analista de Banco de Dados' fica; 'Data Entry' sai)."""
+def eh_vaga_de_ti(titulo: str) -> bool:
+    """Filtra vagas que vieram na busca mas não são de tecnologia
+    (ex.: 'Desenvolvedor de Negócios' e 'Analista de Redes Sociais' saem)."""
     normal = normalizar_titulo(titulo)
-    if re.search(r"data entry|digitador|entrada de dados", normal):
+    if re.search(FORA_DE_TI, normal):
         return False
-    return classificar_area(titulo) != "Outros" or bool(re.search(r"\bdados\b|\bdata\b", normal))
+    return classificar_area(titulo) != "Outros"

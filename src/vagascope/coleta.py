@@ -21,6 +21,7 @@ URL_API = "https://portal.gupy.io/api/job-search/jobs"
 HEADERS = {"User-Agent": "VagaScope (projeto de portfólio, uso educacional)"}
 
 TERMOS_BUSCA = [
+    # Dados
     "dados",
     "data",
     "analista de dados",
@@ -28,6 +29,23 @@ TERMOS_BUSCA = [
     "engenheiro de dados",
     "business intelligence",
     "machine learning",
+    # Desenvolvimento
+    "desenvolvedor",
+    "developer",
+    "programador",
+    "engenheiro de software",
+    "front-end",
+    "back-end",
+    "full stack",
+    "mobile",
+    # Infraestrutura & DevOps
+    "infraestrutura",
+    "devops",
+    "cloud",
+    "sre",
+    "analista de suporte",
+    "suporte técnico",
+    "redes",
 ]
 
 PASTA_BRUTO = Path(__file__).resolve().parents[2] / "dados" / "bruto"
