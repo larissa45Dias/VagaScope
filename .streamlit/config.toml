@@ -1,0 +1,8 @@
+# Tema roxo do VagaScope
+[theme]
+base = "dark"
+primaryColor = "#C084FC"              # botões, filtros selecionados, destaques
+backgroundColor = "#1A1030"           # fundo da página
+secondaryBackgroundColor = "#2A1B4D"  # barra lateral e caixas
+textColor = "#F5F3FF"
+font = "sans serif"

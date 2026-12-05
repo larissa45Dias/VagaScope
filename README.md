@@ -1,4 +1,6 @@
-# 🔭 VagaScope
+<p align="center"><img src="assets/logo.png" width="130" alt="Logo do VagaScope: uma estrelinha roxa sorridente"></p>
+
+<h1 align="center">VagaScope</h1>
 
 > Raio-X do mercado de tecnologia no Brasil (dados, desenvolvimento e infraestrutura): coleta vagas públicas todo dia, extrai as habilidades mais pedidas e mostra tudo num dashboard interativo.
 
