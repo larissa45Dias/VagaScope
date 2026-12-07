@@ -7493,3 +7493,653 @@ id,area,senioridade,modalidade,habilidade
 4895251,Infraestrutura & DevOps,Não informado,Presencial,Inglês
 4025036,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
 4025036,Infraestrutura & DevOps,Não informado,Presencial,Inglês
+12967114,Análise de Dados / BI,Não informado,Híbrido,SQL
+12967114,Análise de Dados / BI,Não informado,Híbrido,GCP
+12995415,Dados (outros),Liderança,Híbrido,GCP
+12999379,Engenharia de Dados,Estágio,Presencial,Python
+12999379,Engenharia de Dados,Estágio,Presencial,SQL
+12999379,Engenharia de Dados,Estágio,Presencial,Excel
+12998236,Engenharia de Dados,Sênior,Remoto,Git
+12998236,Engenharia de Dados,Sênior,Remoto,Linux
+12998236,Engenharia de Dados,Sênior,Remoto,CI/CD
+12998077,Análise de Dados / BI,Estágio,Presencial,Excel
+12973335,Engenharia de Dados,Não informado,Presencial,SQL
+12958828,Análise de Dados / BI,Sênior,Híbrido,Python
+12958828,Análise de Dados / BI,Sênior,Híbrido,SQL
+12958828,Análise de Dados / BI,Sênior,Híbrido,AWS
+12958828,Análise de Dados / BI,Sênior,Híbrido,Azure
+12958828,Análise de Dados / BI,Sênior,Híbrido,GCP
+12995264,Análise de Dados / BI,Pleno,Híbrido,Python
+12995264,Análise de Dados / BI,Pleno,Híbrido,SQL
+12995264,Análise de Dados / BI,Pleno,Híbrido,R
+12995264,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12995264,Análise de Dados / BI,Pleno,Híbrido,Tableau
+12995264,Análise de Dados / BI,Pleno,Híbrido,Spark
+12995264,Análise de Dados / BI,Pleno,Híbrido,Databricks
+12995264,Análise de Dados / BI,Pleno,Híbrido,AWS
+12995264,Análise de Dados / BI,Pleno,Híbrido,Azure
+12995264,Análise de Dados / BI,Pleno,Híbrido,GCP
+12995264,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12995264,Análise de Dados / BI,Pleno,Híbrido,Machine Learning
+12936680,Engenharia de Dados,Não informado,Remoto,Azure
+12936680,Engenharia de Dados,Não informado,Remoto,APIs REST
+12936744,Engenharia de Dados,Não informado,Remoto,Azure
+12936744,Engenharia de Dados,Não informado,Remoto,APIs REST
+12896168,Ciência de Dados / ML,Não informado,Híbrido,Python
+12896168,Ciência de Dados / ML,Não informado,Híbrido,SQL
+12896168,Ciência de Dados / ML,Não informado,Híbrido,GCP
+12896168,Ciência de Dados / ML,Não informado,Híbrido,Estatística
+12896168,Ciência de Dados / ML,Não informado,Híbrido,IA Generativa / LLM
+12956356,Dados (outros),Sênior,Híbrido,Python
+12956356,Dados (outros),Sênior,Híbrido,SQL
+12956356,Dados (outros),Sênior,Híbrido,AWS
+12956356,Dados (outros),Sênior,Híbrido,Azure
+12956356,Dados (outros),Sênior,Híbrido,GCP
+12956356,Dados (outros),Sênior,Híbrido,Git
+12956356,Dados (outros),Sênior,Híbrido,Kafka
+12956356,Dados (outros),Sênior,Híbrido,ETL/ELT
+12956356,Dados (outros),Sênior,Híbrido,CI/CD
+12956356,Dados (outros),Sênior,Híbrido,Monitoramento
+12956356,Dados (outros),Sênior,Híbrido,Inglês
+12941056,Análise de Dados / BI,Não informado,Híbrido,Excel
+12941056,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12895003,Análise de Dados / BI,Sênior,Presencial,Excel
+12895003,Análise de Dados / BI,Sênior,Presencial,Power BI
+12895003,Análise de Dados / BI,Sênior,Presencial,Tableau
+12895003,Análise de Dados / BI,Sênior,Presencial,ETL/ELT
+12895003,Análise de Dados / BI,Sênior,Presencial,Estatística
+12993882,Análise de Dados / BI,Pleno,Presencial,SQL
+12993882,Análise de Dados / BI,Pleno,Presencial,Excel
+12993882,Análise de Dados / BI,Pleno,Presencial,Power BI
+12993882,Análise de Dados / BI,Pleno,Presencial,Estatística
+12952964,Análise de Dados / BI,Sênior,Híbrido,Excel
+12952964,Análise de Dados / BI,Sênior,Híbrido,Power BI
+12945349,Análise de Dados / BI,Não informado,Presencial,Python
+12945349,Análise de Dados / BI,Não informado,Presencial,SQL
+12945349,Análise de Dados / BI,Não informado,Presencial,Excel
+12945349,Análise de Dados / BI,Não informado,Presencial,Power BI
+12945349,Análise de Dados / BI,Não informado,Presencial,IA Generativa / LLM
+12945349,Análise de Dados / BI,Não informado,Presencial,Inglês
+12899440,Análise de Dados / BI,Não informado,Híbrido,Python
+12899440,Análise de Dados / BI,Não informado,Híbrido,SQL
+12899440,Análise de Dados / BI,Não informado,Híbrido,Power BI
+12899440,Análise de Dados / BI,Não informado,Híbrido,Tableau
+12899440,Análise de Dados / BI,Não informado,Híbrido,Looker
+12899440,Análise de Dados / BI,Não informado,Híbrido,Databricks
+12899440,Análise de Dados / BI,Não informado,Híbrido,AWS
+12899440,Análise de Dados / BI,Não informado,Híbrido,Azure
+12899440,Análise de Dados / BI,Não informado,Híbrido,GCP
+12899440,Análise de Dados / BI,Não informado,Híbrido,Estatística
+12899440,Análise de Dados / BI,Não informado,Híbrido,Inglês
+12661580,Ciência de Dados / ML,Especialista,Híbrido,Python
+12661580,Ciência de Dados / ML,Especialista,Híbrido,SQL
+12661580,Ciência de Dados / ML,Especialista,Híbrido,Pandas
+12661580,Ciência de Dados / ML,Especialista,Híbrido,Estatística
+12661580,Ciência de Dados / ML,Especialista,Híbrido,Machine Learning
+12661580,Ciência de Dados / ML,Especialista,Híbrido,Scikit-learn
+12661580,Ciência de Dados / ML,Especialista,Híbrido,Inglês
+12168654,Engenharia de Dados,Sênior,Híbrido,SQL
+12168654,Engenharia de Dados,Sênior,Híbrido,Git
+12168654,Engenharia de Dados,Sênior,Híbrido,IA Generativa / LLM
+12168654,Engenharia de Dados,Sênior,Híbrido,Kubernetes
+12168654,Engenharia de Dados,Sênior,Híbrido,Terraform
+12168654,Engenharia de Dados,Sênior,Híbrido,CI/CD
+12917095,Infraestrutura & DevOps,Especialista,Remoto,Microsserviços
+12917095,Infraestrutura & DevOps,Especialista,Remoto,Linux
+12917095,Infraestrutura & DevOps,Especialista,Remoto,Windows Server
+12917095,Infraestrutura & DevOps,Especialista,Remoto,Kubernetes
+12917095,Infraestrutura & DevOps,Especialista,Remoto,Terraform
+12917095,Infraestrutura & DevOps,Especialista,Remoto,Ansible
+12987194,Ciência de Dados / ML,Sênior,Remoto,Python
+12987194,Ciência de Dados / ML,Sênior,Remoto,SQL
+12987194,Ciência de Dados / ML,Sênior,Remoto,Excel
+12987194,Ciência de Dados / ML,Sênior,Remoto,Pandas
+12987194,Ciência de Dados / ML,Sênior,Remoto,Databricks
+12987194,Ciência de Dados / ML,Sênior,Remoto,AWS
+12987194,Ciência de Dados / ML,Sênior,Remoto,Azure
+12987194,Ciência de Dados / ML,Sênior,Remoto,Estatística
+12987194,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+12987194,Ciência de Dados / ML,Sênior,Remoto,Scikit-learn
+12987194,Ciência de Dados / ML,Sênior,Remoto,Deep Learning
+12987194,Ciência de Dados / ML,Sênior,Remoto,IA Generativa / LLM
+12996457,Análise de Dados / BI,Estágio,Presencial,Python
+12996457,Análise de Dados / BI,Estágio,Presencial,Excel
+12952052,Análise de Dados / BI,Júnior,Presencial,Python
+12952052,Análise de Dados / BI,Júnior,Presencial,SQL
+12952052,Análise de Dados / BI,Júnior,Presencial,Power BI
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Python
+12991692,Ciência de Dados / ML,Especialista,Híbrido,AWS
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Azure
+12991692,Ciência de Dados / ML,Especialista,Híbrido,GCP
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Kafka
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Estatística
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Machine Learning
+12991692,Ciência de Dados / ML,Especialista,Híbrido,IA Generativa / LLM
+12991692,Ciência de Dados / ML,Especialista,Híbrido,APIs REST
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Linux
+12991692,Ciência de Dados / ML,Especialista,Híbrido,Inglês
+12685350,Ciência de Dados / ML,Não informado,Presencial,Machine Learning
+12685350,Ciência de Dados / ML,Não informado,Presencial,Deep Learning
+12685350,Ciência de Dados / ML,Não informado,Presencial,IA Generativa / LLM
+12685350,Ciência de Dados / ML,Não informado,Presencial,Inglês
+12999809,Desenvolvimento,Sênior,Remoto,Python
+12999809,Desenvolvimento,Sênior,Remoto,AWS
+12999809,Desenvolvimento,Sênior,Remoto,Docker
+12999809,Desenvolvimento,Sênior,Remoto,Kafka
+12999809,Desenvolvimento,Sênior,Remoto,Java
+12999809,Desenvolvimento,Sênior,Remoto,Node.js
+12999809,Desenvolvimento,Sênior,Remoto,Microsserviços
+12999809,Desenvolvimento,Sênior,Remoto,Kubernetes
+12999809,Desenvolvimento,Sênior,Remoto,Terraform
+12989290,Desenvolvimento,Especialista,Remoto,AWS
+12989290,Desenvolvimento,Especialista,Remoto,GCP
+12989290,Desenvolvimento,Especialista,Remoto,Machine Learning
+12989290,Desenvolvimento,Especialista,Remoto,JavaScript
+12989290,Desenvolvimento,Especialista,Remoto,TypeScript
+12989290,Desenvolvimento,Especialista,Remoto,Node.js
+12989290,Desenvolvimento,Especialista,Remoto,C#
+12989290,Desenvolvimento,Especialista,Remoto,.NET
+12989290,Desenvolvimento,Especialista,Remoto,Microsserviços
+12989290,Desenvolvimento,Especialista,Remoto,Testes automatizados
+12998470,Desenvolvimento,Pleno,Híbrido,SQL
+12998470,Desenvolvimento,Pleno,Híbrido,Git
+12998470,Desenvolvimento,Pleno,Híbrido,APIs REST
+12998470,Desenvolvimento,Pleno,Híbrido,Linux
+12998470,Desenvolvimento,Pleno,Híbrido,CI/CD
+12998470,Desenvolvimento,Pleno,Híbrido,Inglês
+12998695,Desenvolvimento,Pleno,Híbrido,SQL
+12998695,Desenvolvimento,Pleno,Híbrido,Git
+12998695,Desenvolvimento,Pleno,Híbrido,JavaScript
+12998695,Desenvolvimento,Pleno,Híbrido,C#
+12998695,Desenvolvimento,Pleno,Híbrido,.NET
+12998695,Desenvolvimento,Pleno,Híbrido,APIs REST
+12968577,Desenvolvimento,Não informado,Remoto,AWS
+12968577,Desenvolvimento,Não informado,Remoto,Azure
+12968577,Desenvolvimento,Não informado,Remoto,JavaScript
+12968577,Desenvolvimento,Não informado,Remoto,Node.js
+12998723,Desenvolvimento,Pleno,Híbrido,SQL
+12998723,Desenvolvimento,Pleno,Híbrido,AWS
+12998723,Desenvolvimento,Pleno,Híbrido,Azure
+12998723,Desenvolvimento,Pleno,Híbrido,GCP
+12998723,Desenvolvimento,Pleno,Híbrido,Git
+12998723,Desenvolvimento,Pleno,Híbrido,IA Generativa / LLM
+12998723,Desenvolvimento,Pleno,Híbrido,JavaScript
+12998723,Desenvolvimento,Pleno,Híbrido,TypeScript
+12998723,Desenvolvimento,Pleno,Híbrido,React
+12998723,Desenvolvimento,Pleno,Híbrido,Node.js
+12998723,Desenvolvimento,Pleno,Híbrido,APIs REST
+12969997,Desenvolvimento,Especialista,Remoto,AWS
+12969997,Desenvolvimento,Especialista,Remoto,Git
+12969997,Desenvolvimento,Especialista,Remoto,Kafka
+12969997,Desenvolvimento,Especialista,Remoto,IA Generativa / LLM
+12969997,Desenvolvimento,Especialista,Remoto,Java
+12969997,Desenvolvimento,Especialista,Remoto,TypeScript
+12969997,Desenvolvimento,Especialista,Remoto,React
+12969997,Desenvolvimento,Especialista,Remoto,Kotlin
+12969997,Desenvolvimento,Especialista,Remoto,APIs REST
+12969997,Desenvolvimento,Especialista,Remoto,Microsserviços
+12969997,Desenvolvimento,Especialista,Remoto,Testes automatizados
+12969997,Desenvolvimento,Especialista,Remoto,CI/CD
+12969997,Desenvolvimento,Especialista,Remoto,Monitoramento
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,Python
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,AWS
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,Git
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,Kafka
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,JavaScript
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,Node.js
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,Kubernetes
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,Terraform
+12994317,Infraestrutura & DevOps,Sênior,Híbrido,CI/CD
+10882712,Desenvolvimento,Sênior,Híbrido,SQL
+10882712,Desenvolvimento,Sênior,Híbrido,Git
+10882712,Desenvolvimento,Sênior,Híbrido,ETL/ELT
+10882712,Desenvolvimento,Sênior,Híbrido,JavaScript
+10882712,Desenvolvimento,Sênior,Híbrido,React
+10882712,Desenvolvimento,Sênior,Híbrido,Angular
+10882712,Desenvolvimento,Sênior,Híbrido,.NET
+10882712,Desenvolvimento,Sênior,Híbrido,Testes automatizados
+12994698,Desenvolvimento,Especialista,Presencial,AWS
+12994698,Desenvolvimento,Especialista,Presencial,Azure
+12994698,Desenvolvimento,Especialista,Presencial,GCP
+12994698,Desenvolvimento,Especialista,Presencial,Docker
+12994698,Desenvolvimento,Especialista,Presencial,Git
+12994698,Desenvolvimento,Especialista,Presencial,Kafka
+12994698,Desenvolvimento,Especialista,Presencial,Java
+12994698,Desenvolvimento,Especialista,Presencial,JavaScript
+12994698,Desenvolvimento,Especialista,Presencial,Node.js
+12994698,Desenvolvimento,Especialista,Presencial,Kotlin
+12994698,Desenvolvimento,Especialista,Presencial,APIs REST
+12994698,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994698,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994698,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994698,Desenvolvimento,Especialista,Presencial,CI/CD
+12994698,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994698,Desenvolvimento,Especialista,Presencial,Inglês
+12994799,Desenvolvimento,Especialista,Presencial,AWS
+12994799,Desenvolvimento,Especialista,Presencial,Azure
+12994799,Desenvolvimento,Especialista,Presencial,GCP
+12994799,Desenvolvimento,Especialista,Presencial,Docker
+12994799,Desenvolvimento,Especialista,Presencial,Git
+12994799,Desenvolvimento,Especialista,Presencial,Kafka
+12994799,Desenvolvimento,Especialista,Presencial,Java
+12994799,Desenvolvimento,Especialista,Presencial,JavaScript
+12994799,Desenvolvimento,Especialista,Presencial,Node.js
+12994799,Desenvolvimento,Especialista,Presencial,Kotlin
+12994799,Desenvolvimento,Especialista,Presencial,APIs REST
+12994799,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994799,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994799,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994799,Desenvolvimento,Especialista,Presencial,CI/CD
+12994799,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994799,Desenvolvimento,Especialista,Presencial,Inglês
+12994706,Desenvolvimento,Especialista,Presencial,AWS
+12994706,Desenvolvimento,Especialista,Presencial,Azure
+12994706,Desenvolvimento,Especialista,Presencial,GCP
+12994706,Desenvolvimento,Especialista,Presencial,Docker
+12994706,Desenvolvimento,Especialista,Presencial,Git
+12994706,Desenvolvimento,Especialista,Presencial,Kafka
+12994706,Desenvolvimento,Especialista,Presencial,Java
+12994706,Desenvolvimento,Especialista,Presencial,JavaScript
+12994706,Desenvolvimento,Especialista,Presencial,Node.js
+12994706,Desenvolvimento,Especialista,Presencial,Kotlin
+12994706,Desenvolvimento,Especialista,Presencial,APIs REST
+12994706,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994706,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994706,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994706,Desenvolvimento,Especialista,Presencial,CI/CD
+12994706,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994706,Desenvolvimento,Especialista,Presencial,Inglês
+12994742,Desenvolvimento,Especialista,Presencial,AWS
+12994742,Desenvolvimento,Especialista,Presencial,Azure
+12994742,Desenvolvimento,Especialista,Presencial,GCP
+12994742,Desenvolvimento,Especialista,Presencial,Docker
+12994742,Desenvolvimento,Especialista,Presencial,Git
+12994742,Desenvolvimento,Especialista,Presencial,Kafka
+12994742,Desenvolvimento,Especialista,Presencial,Java
+12994742,Desenvolvimento,Especialista,Presencial,JavaScript
+12994742,Desenvolvimento,Especialista,Presencial,Node.js
+12994742,Desenvolvimento,Especialista,Presencial,Kotlin
+12994742,Desenvolvimento,Especialista,Presencial,APIs REST
+12994742,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994742,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994742,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994742,Desenvolvimento,Especialista,Presencial,CI/CD
+12994742,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994742,Desenvolvimento,Especialista,Presencial,Inglês
+12994834,Desenvolvimento,Especialista,Presencial,AWS
+12994834,Desenvolvimento,Especialista,Presencial,Azure
+12994834,Desenvolvimento,Especialista,Presencial,GCP
+12994834,Desenvolvimento,Especialista,Presencial,Docker
+12994834,Desenvolvimento,Especialista,Presencial,Git
+12994834,Desenvolvimento,Especialista,Presencial,Kafka
+12994834,Desenvolvimento,Especialista,Presencial,Java
+12994834,Desenvolvimento,Especialista,Presencial,JavaScript
+12994834,Desenvolvimento,Especialista,Presencial,Node.js
+12994834,Desenvolvimento,Especialista,Presencial,Kotlin
+12994834,Desenvolvimento,Especialista,Presencial,APIs REST
+12994834,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994834,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994834,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994834,Desenvolvimento,Especialista,Presencial,CI/CD
+12994834,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994834,Desenvolvimento,Especialista,Presencial,Inglês
+12994766,Desenvolvimento,Especialista,Presencial,AWS
+12994766,Desenvolvimento,Especialista,Presencial,Azure
+12994766,Desenvolvimento,Especialista,Presencial,GCP
+12994766,Desenvolvimento,Especialista,Presencial,Docker
+12994766,Desenvolvimento,Especialista,Presencial,Git
+12994766,Desenvolvimento,Especialista,Presencial,Kafka
+12994766,Desenvolvimento,Especialista,Presencial,Java
+12994766,Desenvolvimento,Especialista,Presencial,JavaScript
+12994766,Desenvolvimento,Especialista,Presencial,Node.js
+12994766,Desenvolvimento,Especialista,Presencial,Kotlin
+12994766,Desenvolvimento,Especialista,Presencial,APIs REST
+12994766,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994766,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994766,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994766,Desenvolvimento,Especialista,Presencial,CI/CD
+12994766,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994766,Desenvolvimento,Especialista,Presencial,Inglês
+12994813,Desenvolvimento,Especialista,Presencial,AWS
+12994813,Desenvolvimento,Especialista,Presencial,Azure
+12994813,Desenvolvimento,Especialista,Presencial,GCP
+12994813,Desenvolvimento,Especialista,Presencial,Docker
+12994813,Desenvolvimento,Especialista,Presencial,Git
+12994813,Desenvolvimento,Especialista,Presencial,Kafka
+12994813,Desenvolvimento,Especialista,Presencial,Java
+12994813,Desenvolvimento,Especialista,Presencial,JavaScript
+12994813,Desenvolvimento,Especialista,Presencial,Node.js
+12994813,Desenvolvimento,Especialista,Presencial,Kotlin
+12994813,Desenvolvimento,Especialista,Presencial,APIs REST
+12994813,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994813,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994813,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994813,Desenvolvimento,Especialista,Presencial,CI/CD
+12994813,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994813,Desenvolvimento,Especialista,Presencial,Inglês
+12994736,Desenvolvimento,Especialista,Presencial,AWS
+12994736,Desenvolvimento,Especialista,Presencial,Azure
+12994736,Desenvolvimento,Especialista,Presencial,GCP
+12994736,Desenvolvimento,Especialista,Presencial,Docker
+12994736,Desenvolvimento,Especialista,Presencial,Git
+12994736,Desenvolvimento,Especialista,Presencial,Kafka
+12994736,Desenvolvimento,Especialista,Presencial,Java
+12994736,Desenvolvimento,Especialista,Presencial,JavaScript
+12994736,Desenvolvimento,Especialista,Presencial,Node.js
+12994736,Desenvolvimento,Especialista,Presencial,Kotlin
+12994736,Desenvolvimento,Especialista,Presencial,APIs REST
+12994736,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994736,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994736,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994736,Desenvolvimento,Especialista,Presencial,CI/CD
+12994736,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994736,Desenvolvimento,Especialista,Presencial,Inglês
+12994792,Desenvolvimento,Especialista,Presencial,AWS
+12994792,Desenvolvimento,Especialista,Presencial,Azure
+12994792,Desenvolvimento,Especialista,Presencial,GCP
+12994792,Desenvolvimento,Especialista,Presencial,Docker
+12994792,Desenvolvimento,Especialista,Presencial,Git
+12994792,Desenvolvimento,Especialista,Presencial,Kafka
+12994792,Desenvolvimento,Especialista,Presencial,Java
+12994792,Desenvolvimento,Especialista,Presencial,JavaScript
+12994792,Desenvolvimento,Especialista,Presencial,Node.js
+12994792,Desenvolvimento,Especialista,Presencial,Kotlin
+12994792,Desenvolvimento,Especialista,Presencial,APIs REST
+12994792,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994792,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994792,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994792,Desenvolvimento,Especialista,Presencial,CI/CD
+12994792,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994792,Desenvolvimento,Especialista,Presencial,Inglês
+12994855,Desenvolvimento,Especialista,Presencial,AWS
+12994855,Desenvolvimento,Especialista,Presencial,Azure
+12994855,Desenvolvimento,Especialista,Presencial,GCP
+12994855,Desenvolvimento,Especialista,Presencial,Docker
+12994855,Desenvolvimento,Especialista,Presencial,Git
+12994855,Desenvolvimento,Especialista,Presencial,Kafka
+12994855,Desenvolvimento,Especialista,Presencial,Java
+12994855,Desenvolvimento,Especialista,Presencial,JavaScript
+12994855,Desenvolvimento,Especialista,Presencial,Node.js
+12994855,Desenvolvimento,Especialista,Presencial,Kotlin
+12994855,Desenvolvimento,Especialista,Presencial,APIs REST
+12994855,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994855,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994855,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994855,Desenvolvimento,Especialista,Presencial,CI/CD
+12994855,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994855,Desenvolvimento,Especialista,Presencial,Inglês
+12994683,Desenvolvimento,Especialista,Presencial,AWS
+12994683,Desenvolvimento,Especialista,Presencial,Azure
+12994683,Desenvolvimento,Especialista,Presencial,GCP
+12994683,Desenvolvimento,Especialista,Presencial,Docker
+12994683,Desenvolvimento,Especialista,Presencial,Git
+12994683,Desenvolvimento,Especialista,Presencial,Kafka
+12994683,Desenvolvimento,Especialista,Presencial,Java
+12994683,Desenvolvimento,Especialista,Presencial,JavaScript
+12994683,Desenvolvimento,Especialista,Presencial,Node.js
+12994683,Desenvolvimento,Especialista,Presencial,Kotlin
+12994683,Desenvolvimento,Especialista,Presencial,APIs REST
+12994683,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994683,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994683,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994683,Desenvolvimento,Especialista,Presencial,CI/CD
+12994683,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994683,Desenvolvimento,Especialista,Presencial,Inglês
+12994661,Desenvolvimento,Especialista,Presencial,AWS
+12994661,Desenvolvimento,Especialista,Presencial,Azure
+12994661,Desenvolvimento,Especialista,Presencial,GCP
+12994661,Desenvolvimento,Especialista,Presencial,Docker
+12994661,Desenvolvimento,Especialista,Presencial,Git
+12994661,Desenvolvimento,Especialista,Presencial,Kafka
+12994661,Desenvolvimento,Especialista,Presencial,Java
+12994661,Desenvolvimento,Especialista,Presencial,JavaScript
+12994661,Desenvolvimento,Especialista,Presencial,Node.js
+12994661,Desenvolvimento,Especialista,Presencial,Kotlin
+12994661,Desenvolvimento,Especialista,Presencial,APIs REST
+12994661,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994661,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994661,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994661,Desenvolvimento,Especialista,Presencial,CI/CD
+12994661,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994661,Desenvolvimento,Especialista,Presencial,Inglês
+12994719,Desenvolvimento,Especialista,Presencial,AWS
+12994719,Desenvolvimento,Especialista,Presencial,Azure
+12994719,Desenvolvimento,Especialista,Presencial,GCP
+12994719,Desenvolvimento,Especialista,Presencial,Docker
+12994719,Desenvolvimento,Especialista,Presencial,Git
+12994719,Desenvolvimento,Especialista,Presencial,Kafka
+12994719,Desenvolvimento,Especialista,Presencial,Java
+12994719,Desenvolvimento,Especialista,Presencial,JavaScript
+12994719,Desenvolvimento,Especialista,Presencial,Node.js
+12994719,Desenvolvimento,Especialista,Presencial,Kotlin
+12994719,Desenvolvimento,Especialista,Presencial,APIs REST
+12994719,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994719,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994719,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994719,Desenvolvimento,Especialista,Presencial,CI/CD
+12994719,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994719,Desenvolvimento,Especialista,Presencial,Inglês
+12994844,Desenvolvimento,Especialista,Presencial,AWS
+12994844,Desenvolvimento,Especialista,Presencial,Azure
+12994844,Desenvolvimento,Especialista,Presencial,GCP
+12994844,Desenvolvimento,Especialista,Presencial,Docker
+12994844,Desenvolvimento,Especialista,Presencial,Git
+12994844,Desenvolvimento,Especialista,Presencial,Kafka
+12994844,Desenvolvimento,Especialista,Presencial,Java
+12994844,Desenvolvimento,Especialista,Presencial,JavaScript
+12994844,Desenvolvimento,Especialista,Presencial,Node.js
+12994844,Desenvolvimento,Especialista,Presencial,Kotlin
+12994844,Desenvolvimento,Especialista,Presencial,APIs REST
+12994844,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994844,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994844,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994844,Desenvolvimento,Especialista,Presencial,CI/CD
+12994844,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994844,Desenvolvimento,Especialista,Presencial,Inglês
+12994788,Desenvolvimento,Especialista,Presencial,AWS
+12994788,Desenvolvimento,Especialista,Presencial,Azure
+12994788,Desenvolvimento,Especialista,Presencial,GCP
+12994788,Desenvolvimento,Especialista,Presencial,Docker
+12994788,Desenvolvimento,Especialista,Presencial,Git
+12994788,Desenvolvimento,Especialista,Presencial,Kafka
+12994788,Desenvolvimento,Especialista,Presencial,Java
+12994788,Desenvolvimento,Especialista,Presencial,JavaScript
+12994788,Desenvolvimento,Especialista,Presencial,Node.js
+12994788,Desenvolvimento,Especialista,Presencial,Kotlin
+12994788,Desenvolvimento,Especialista,Presencial,APIs REST
+12994788,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994788,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994788,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994788,Desenvolvimento,Especialista,Presencial,CI/CD
+12994788,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994788,Desenvolvimento,Especialista,Presencial,Inglês
+12994803,Desenvolvimento,Especialista,Presencial,AWS
+12994803,Desenvolvimento,Especialista,Presencial,Azure
+12994803,Desenvolvimento,Especialista,Presencial,GCP
+12994803,Desenvolvimento,Especialista,Presencial,Docker
+12994803,Desenvolvimento,Especialista,Presencial,Git
+12994803,Desenvolvimento,Especialista,Presencial,Kafka
+12994803,Desenvolvimento,Especialista,Presencial,Java
+12994803,Desenvolvimento,Especialista,Presencial,JavaScript
+12994803,Desenvolvimento,Especialista,Presencial,Node.js
+12994803,Desenvolvimento,Especialista,Presencial,Kotlin
+12994803,Desenvolvimento,Especialista,Presencial,APIs REST
+12994803,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994803,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994803,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994803,Desenvolvimento,Especialista,Presencial,CI/CD
+12994803,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994803,Desenvolvimento,Especialista,Presencial,Inglês
+12994817,Desenvolvimento,Especialista,Presencial,AWS
+12994817,Desenvolvimento,Especialista,Presencial,Azure
+12994817,Desenvolvimento,Especialista,Presencial,GCP
+12994817,Desenvolvimento,Especialista,Presencial,Docker
+12994817,Desenvolvimento,Especialista,Presencial,Git
+12994817,Desenvolvimento,Especialista,Presencial,Kafka
+12994817,Desenvolvimento,Especialista,Presencial,Java
+12994817,Desenvolvimento,Especialista,Presencial,JavaScript
+12994817,Desenvolvimento,Especialista,Presencial,Node.js
+12994817,Desenvolvimento,Especialista,Presencial,Kotlin
+12994817,Desenvolvimento,Especialista,Presencial,APIs REST
+12994817,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994817,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994817,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994817,Desenvolvimento,Especialista,Presencial,CI/CD
+12994817,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994817,Desenvolvimento,Especialista,Presencial,Inglês
+12994749,Desenvolvimento,Especialista,Presencial,AWS
+12994749,Desenvolvimento,Especialista,Presencial,Azure
+12994749,Desenvolvimento,Especialista,Presencial,GCP
+12994749,Desenvolvimento,Especialista,Presencial,Docker
+12994749,Desenvolvimento,Especialista,Presencial,Git
+12994749,Desenvolvimento,Especialista,Presencial,Kafka
+12994749,Desenvolvimento,Especialista,Presencial,Java
+12994749,Desenvolvimento,Especialista,Presencial,JavaScript
+12994749,Desenvolvimento,Especialista,Presencial,Node.js
+12994749,Desenvolvimento,Especialista,Presencial,Kotlin
+12994749,Desenvolvimento,Especialista,Presencial,APIs REST
+12994749,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994749,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994749,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994749,Desenvolvimento,Especialista,Presencial,CI/CD
+12994749,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994749,Desenvolvimento,Especialista,Presencial,Inglês
+12994849,Desenvolvimento,Especialista,Presencial,AWS
+12994849,Desenvolvimento,Especialista,Presencial,Azure
+12994849,Desenvolvimento,Especialista,Presencial,GCP
+12994849,Desenvolvimento,Especialista,Presencial,Docker
+12994849,Desenvolvimento,Especialista,Presencial,Git
+12994849,Desenvolvimento,Especialista,Presencial,Kafka
+12994849,Desenvolvimento,Especialista,Presencial,Java
+12994849,Desenvolvimento,Especialista,Presencial,JavaScript
+12994849,Desenvolvimento,Especialista,Presencial,Node.js
+12994849,Desenvolvimento,Especialista,Presencial,Kotlin
+12994849,Desenvolvimento,Especialista,Presencial,APIs REST
+12994849,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994849,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994849,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994849,Desenvolvimento,Especialista,Presencial,CI/CD
+12994849,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994849,Desenvolvimento,Especialista,Presencial,Inglês
+12994732,Desenvolvimento,Especialista,Presencial,AWS
+12994732,Desenvolvimento,Especialista,Presencial,Azure
+12994732,Desenvolvimento,Especialista,Presencial,GCP
+12994732,Desenvolvimento,Especialista,Presencial,Docker
+12994732,Desenvolvimento,Especialista,Presencial,Git
+12994732,Desenvolvimento,Especialista,Presencial,Kafka
+12994732,Desenvolvimento,Especialista,Presencial,Java
+12994732,Desenvolvimento,Especialista,Presencial,JavaScript
+12994732,Desenvolvimento,Especialista,Presencial,Node.js
+12994732,Desenvolvimento,Especialista,Presencial,Kotlin
+12994732,Desenvolvimento,Especialista,Presencial,APIs REST
+12994732,Desenvolvimento,Especialista,Presencial,Microsserviços
+12994732,Desenvolvimento,Especialista,Presencial,Testes automatizados
+12994732,Desenvolvimento,Especialista,Presencial,Kubernetes
+12994732,Desenvolvimento,Especialista,Presencial,CI/CD
+12994732,Desenvolvimento,Especialista,Presencial,Monitoramento
+12994732,Desenvolvimento,Especialista,Presencial,Inglês
+12980396,Desenvolvimento,Sênior,Remoto,Python
+12980396,Desenvolvimento,Sênior,Remoto,SQL
+12980396,Desenvolvimento,Sênior,Remoto,IA Generativa / LLM
+12980396,Desenvolvimento,Sênior,Remoto,APIs REST
+12980396,Desenvolvimento,Sênior,Remoto,CI/CD
+12980394,Desenvolvimento,Pleno,Remoto,Python
+12980394,Desenvolvimento,Pleno,Remoto,SQL
+12980394,Desenvolvimento,Pleno,Remoto,ETL/ELT
+12980394,Desenvolvimento,Pleno,Remoto,IA Generativa / LLM
+12980394,Desenvolvimento,Pleno,Remoto,Redes (TCP/IP)
+12993883,Desenvolvimento,Pleno,Presencial,SQL
+12993883,Desenvolvimento,Pleno,Presencial,Azure
+12993883,Desenvolvimento,Pleno,Presencial,Git
+12993883,Desenvolvimento,Pleno,Presencial,C#
+12993883,Desenvolvimento,Pleno,Presencial,.NET
+12993883,Desenvolvimento,Pleno,Presencial,APIs REST
+1000020808,Desenvolvimento,Pleno,Remoto,JavaScript
+1000020808,Desenvolvimento,Pleno,Remoto,PHP
+1000020807,Desenvolvimento,Sênior,Remoto,JavaScript
+1000020807,Desenvolvimento,Sênior,Remoto,PHP
+1000020811,Ciência de Dados / ML,Pleno,Remoto,Git
+1000020811,Ciência de Dados / ML,Pleno,Remoto,CI/CD
+12859071,Desenvolvimento,Pleno,Remoto,Git
+12859071,Desenvolvimento,Pleno,Remoto,Java
+12859071,Desenvolvimento,Pleno,Remoto,JavaScript
+12859071,Desenvolvimento,Pleno,Remoto,React
+12859071,Desenvolvimento,Pleno,Remoto,Angular
+12859071,Desenvolvimento,Pleno,Remoto,Kotlin
+12859071,Desenvolvimento,Pleno,Remoto,Microsserviços
+12859071,Desenvolvimento,Pleno,Remoto,Testes automatizados
+12859071,Desenvolvimento,Pleno,Remoto,Inglês
+12825391,Desenvolvimento,Pleno,Presencial,Git
+12825391,Desenvolvimento,Pleno,Presencial,Flutter
+12825391,Desenvolvimento,Pleno,Presencial,APIs REST
+12825391,Desenvolvimento,Pleno,Presencial,CI/CD
+12996096,Desenvolvimento,Pleno,Remoto,AWS
+12996096,Desenvolvimento,Pleno,Remoto,JavaScript
+12996096,Desenvolvimento,Pleno,Remoto,Angular
+12996096,Desenvolvimento,Pleno,Remoto,.NET
+12996096,Desenvolvimento,Pleno,Remoto,APIs REST
+12922135,Desenvolvimento,Pleno,Híbrido,Python
+12922135,Desenvolvimento,Pleno,Híbrido,AWS
+12922135,Desenvolvimento,Pleno,Híbrido,IA Generativa / LLM
+12922135,Desenvolvimento,Pleno,Híbrido,Java
+12922135,Desenvolvimento,Pleno,Híbrido,Go
+12922135,Desenvolvimento,Pleno,Híbrido,Microsserviços
+12922135,Desenvolvimento,Pleno,Híbrido,Terraform
+12797024,Desenvolvimento,Sênior,Presencial,AWS
+12797024,Desenvolvimento,Sênior,Presencial,Git
+12797024,Desenvolvimento,Sênior,Presencial,Java
+12797024,Desenvolvimento,Sênior,Presencial,Angular
+12797024,Desenvolvimento,Sênior,Presencial,Microsserviços
+12797024,Desenvolvimento,Sênior,Presencial,Inglês
+12999836,Desenvolvimento,Não informado,Híbrido,IA Generativa / LLM
+12999836,Desenvolvimento,Não informado,Híbrido,Inglês
+12999667,Infraestrutura & DevOps,Sênior,Híbrido,AWS
+12999667,Infraestrutura & DevOps,Sênior,Híbrido,Azure
+12999667,Infraestrutura & DevOps,Sênior,Híbrido,GCP
+12999667,Infraestrutura & DevOps,Sênior,Híbrido,Linux
+12999667,Infraestrutura & DevOps,Sênior,Híbrido,Windows Server
+12999667,Infraestrutura & DevOps,Sênior,Híbrido,Redes (TCP/IP)
+12994534,Infraestrutura & DevOps,Sênior,Híbrido,Azure
+12994534,Infraestrutura & DevOps,Sênior,Híbrido,Windows Server
+12994534,Infraestrutura & DevOps,Sênior,Híbrido,Redes (TCP/IP)
+12994534,Infraestrutura & DevOps,Sênior,Híbrido,ITIL
+12979613,Infraestrutura & DevOps,Estágio,Presencial,Inglês
+12994110,Infraestrutura & DevOps,Sênior,Remoto,SQL
+12994110,Infraestrutura & DevOps,Sênior,Remoto,AWS
+12994110,Infraestrutura & DevOps,Sênior,Remoto,Azure
+12994110,Infraestrutura & DevOps,Sênior,Remoto,Linux
+12994110,Infraestrutura & DevOps,Sênior,Remoto,Windows Server
+12902022,Infraestrutura & DevOps,Sênior,Híbrido,SQL
+12902022,Infraestrutura & DevOps,Sênior,Híbrido,AWS
+12902022,Infraestrutura & DevOps,Sênior,Híbrido,Azure
+12902022,Infraestrutura & DevOps,Sênior,Híbrido,Linux
+12902022,Infraestrutura & DevOps,Sênior,Híbrido,Windows Server
+12879852,Infraestrutura & DevOps,Pleno,Presencial,Excel
+12879852,Infraestrutura & DevOps,Pleno,Presencial,Inglês
+12855608,Infraestrutura & DevOps,Não informado,Remoto,Testes automatizados
+12855608,Infraestrutura & DevOps,Não informado,Remoto,CI/CD
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Python
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,dbt
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Azure
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Git
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,.NET
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Linux
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Kubernetes
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Terraform
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,CI/CD
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Monitoramento
+1000020809,Infraestrutura & DevOps,Sênior,Remoto,Inglês
+12995684,Infraestrutura & DevOps,Júnior,Remoto,Inglês
+12960939,Infraestrutura & DevOps,Pleno,Presencial,SQL
+12964999,Infraestrutura & DevOps,Júnior,Presencial,Windows Server
+12936158,Infraestrutura & DevOps,Júnior,Presencial,Windows Server
+12964965,Infraestrutura & DevOps,Júnior,Presencial,Windows Server
+12977128,Infraestrutura & DevOps,Pleno,Presencial,Windows Server
+12977128,Infraestrutura & DevOps,Pleno,Presencial,Redes (TCP/IP)
+12977128,Infraestrutura & DevOps,Pleno,Presencial,ITIL
+12969050,Infraestrutura & DevOps,Pleno,Presencial,Python
+12969050,Infraestrutura & DevOps,Pleno,Presencial,Ansible
+12969050,Infraestrutura & DevOps,Pleno,Presencial,Redes (TCP/IP)
+12969050,Infraestrutura & DevOps,Pleno,Presencial,Monitoramento
+12597651,Infraestrutura & DevOps,Pleno,Presencial,Linux
+12597651,Infraestrutura & DevOps,Pleno,Presencial,Windows Server
