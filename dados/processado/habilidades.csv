@@ -8656,3 +8656,371 @@ id,area,senioridade,modalidade,habilidade
 13010125,Infraestrutura & DevOps,Sênior,Presencial,Redes (TCP/IP)
 13010125,Infraestrutura & DevOps,Sênior,Presencial,Monitoramento
 13010125,Infraestrutura & DevOps,Sênior,Presencial,Inglês
+13018593,Ciência de Dados / ML,Pleno,Remoto,Python
+13018593,Ciência de Dados / ML,Pleno,Remoto,SQL
+13018593,Ciência de Dados / ML,Pleno,Remoto,R
+13018593,Ciência de Dados / ML,Pleno,Remoto,Power BI
+13018593,Ciência de Dados / ML,Pleno,Remoto,Tableau
+13018593,Ciência de Dados / ML,Pleno,Remoto,Pandas
+13018593,Ciência de Dados / ML,Pleno,Remoto,Spark
+13018593,Ciência de Dados / ML,Pleno,Remoto,Databricks
+13018593,Ciência de Dados / ML,Pleno,Remoto,Git
+13018593,Ciência de Dados / ML,Pleno,Remoto,Estatística
+13018593,Ciência de Dados / ML,Pleno,Remoto,Machine Learning
+13018593,Ciência de Dados / ML,Pleno,Remoto,Scikit-learn
+13018593,Ciência de Dados / ML,Pleno,Remoto,Deep Learning
+13018593,Ciência de Dados / ML,Pleno,Remoto,APIs REST
+13017026,Engenharia de Dados,Não informado,Presencial,Airflow
+13017026,Engenharia de Dados,Não informado,Presencial,dbt
+13017026,Engenharia de Dados,Não informado,Presencial,Snowflake
+13017026,Engenharia de Dados,Não informado,Presencial,Git
+13017026,Engenharia de Dados,Não informado,Presencial,CI/CD
+12980937,Engenharia de Dados,Especialista,Híbrido,Python
+12980937,Engenharia de Dados,Especialista,Híbrido,SQL
+12980937,Engenharia de Dados,Especialista,Híbrido,Spark
+12980937,Engenharia de Dados,Especialista,Híbrido,Databricks
+12980937,Engenharia de Dados,Especialista,Híbrido,AWS
+12980937,Engenharia de Dados,Especialista,Híbrido,Git
+12980937,Engenharia de Dados,Especialista,Híbrido,ETL/ELT
+12980937,Engenharia de Dados,Especialista,Híbrido,Machine Learning
+12980937,Engenharia de Dados,Especialista,Híbrido,Terraform
+12980937,Engenharia de Dados,Especialista,Híbrido,CI/CD
+12948242,Dados (outros),Não informado,Remoto,SQL
+12948242,Dados (outros),Não informado,Remoto,Node.js
+12948242,Dados (outros),Não informado,Remoto,Linux
+12948242,Dados (outros),Não informado,Remoto,ITIL
+12948242,Dados (outros),Não informado,Remoto,Inglês
+12980935,Análise de Dados / BI,Especialista,Híbrido,Python
+12980935,Análise de Dados / BI,Especialista,Híbrido,SQL
+12980935,Análise de Dados / BI,Especialista,Híbrido,Power BI
+12980935,Análise de Dados / BI,Especialista,Híbrido,Databricks
+12980935,Análise de Dados / BI,Especialista,Híbrido,AWS
+12980935,Análise de Dados / BI,Especialista,Híbrido,ETL/ELT
+13017537,Análise de Dados / BI,Não informado,Presencial,Power BI
+12955581,Análise de Dados / BI,Sênior,Remoto,Python
+12955581,Análise de Dados / BI,Sênior,Remoto,SQL
+12955581,Análise de Dados / BI,Sênior,Remoto,Spark
+12955581,Análise de Dados / BI,Sênior,Remoto,dbt
+12955581,Análise de Dados / BI,Sênior,Remoto,Databricks
+12955581,Análise de Dados / BI,Sênior,Remoto,Estatística
+13015202,Análise de Dados / BI,Sênior,Remoto,Python
+13015202,Análise de Dados / BI,Sênior,Remoto,SQL
+13015202,Análise de Dados / BI,Sênior,Remoto,Excel
+13015202,Análise de Dados / BI,Sênior,Remoto,Power BI
+13015202,Análise de Dados / BI,Sênior,Remoto,AWS
+13015202,Análise de Dados / BI,Sênior,Remoto,Azure
+13015202,Análise de Dados / BI,Sênior,Remoto,GCP
+13015202,Análise de Dados / BI,Sênior,Remoto,Git
+13015202,Análise de Dados / BI,Sênior,Remoto,ETL/ELT
+13015202,Análise de Dados / BI,Sênior,Remoto,Estatística
+13015202,Análise de Dados / BI,Sênior,Remoto,Machine Learning
+13015202,Análise de Dados / BI,Sênior,Remoto,JavaScript
+13015202,Análise de Dados / BI,Sênior,Remoto,React
+13015202,Análise de Dados / BI,Sênior,Remoto,C#
+13012781,Engenharia de Dados,Pleno,Remoto,Python
+13012781,Engenharia de Dados,Pleno,Remoto,SQL
+13012781,Engenharia de Dados,Pleno,Remoto,R
+13012781,Engenharia de Dados,Pleno,Remoto,Databricks
+13012781,Engenharia de Dados,Pleno,Remoto,AWS
+13012781,Engenharia de Dados,Pleno,Remoto,Azure
+13012781,Engenharia de Dados,Pleno,Remoto,GCP
+13012781,Engenharia de Dados,Pleno,Remoto,Git
+13012781,Engenharia de Dados,Pleno,Remoto,Kafka
+13012781,Engenharia de Dados,Pleno,Remoto,ETL/ELT
+13012781,Engenharia de Dados,Pleno,Remoto,Java
+13012781,Engenharia de Dados,Pleno,Remoto,APIs REST
+13012781,Engenharia de Dados,Pleno,Remoto,ITIL
+13016945,Engenharia de Dados,Não informado,Remoto,Python
+13016945,Engenharia de Dados,Não informado,Remoto,SQL
+13016945,Engenharia de Dados,Não informado,Remoto,Pandas
+13016945,Engenharia de Dados,Não informado,Remoto,Spark
+13016945,Engenharia de Dados,Não informado,Remoto,Airflow
+13016945,Engenharia de Dados,Não informado,Remoto,Databricks
+13016945,Engenharia de Dados,Não informado,Remoto,Snowflake
+13016945,Engenharia de Dados,Não informado,Remoto,AWS
+13016945,Engenharia de Dados,Não informado,Remoto,Azure
+13016945,Engenharia de Dados,Não informado,Remoto,GCP
+13016945,Engenharia de Dados,Não informado,Remoto,Git
+13016945,Engenharia de Dados,Não informado,Remoto,Kafka
+13016945,Engenharia de Dados,Não informado,Remoto,ETL/ELT
+13016945,Engenharia de Dados,Não informado,Remoto,Estatística
+13016945,Engenharia de Dados,Não informado,Remoto,Machine Learning
+13016945,Engenharia de Dados,Não informado,Remoto,Scikit-learn
+13016945,Engenharia de Dados,Não informado,Remoto,Deep Learning
+13016945,Engenharia de Dados,Não informado,Remoto,IA Generativa / LLM
+13016945,Engenharia de Dados,Não informado,Remoto,CI/CD
+13016631,Análise de Dados / BI,Não informado,Presencial,SQL
+13016631,Análise de Dados / BI,Não informado,Presencial,Power BI
+13016348,Engenharia de Dados,Sênior,Presencial,APIs REST
+13013434,Dados (outros),Especialista,Remoto,Python
+13013434,Dados (outros),Especialista,Remoto,SQL
+13013434,Dados (outros),Especialista,Remoto,R
+13013434,Dados (outros),Especialista,Remoto,Databricks
+13013434,Dados (outros),Especialista,Remoto,AWS
+13013434,Dados (outros),Especialista,Remoto,GCP
+13013434,Dados (outros),Especialista,Remoto,Git
+13013751,Ciência de Dados / ML,Liderança,Remoto,Databricks
+13013751,Ciência de Dados / ML,Liderança,Remoto,Snowflake
+13013751,Ciência de Dados / ML,Liderança,Remoto,AWS
+13013751,Ciência de Dados / ML,Liderança,Remoto,Azure
+13013751,Ciência de Dados / ML,Liderança,Remoto,GCP
+13013751,Ciência de Dados / ML,Liderança,Remoto,Machine Learning
+13013751,Ciência de Dados / ML,Liderança,Remoto,IA Generativa / LLM
+13013751,Ciência de Dados / ML,Liderança,Remoto,Terraform
+13013751,Ciência de Dados / ML,Liderança,Remoto,CI/CD
+13013751,Ciência de Dados / ML,Liderança,Remoto,Inglês
+13009428,Dados (outros),Não informado,Presencial,AWS
+13009428,Dados (outros),Não informado,Presencial,Azure
+13009428,Dados (outros),Não informado,Presencial,GCP
+13009428,Dados (outros),Não informado,Presencial,Estatística
+13009428,Dados (outros),Não informado,Presencial,ITIL
+12963861,Análise de Dados / BI,Júnior,Presencial,Python
+12963861,Análise de Dados / BI,Júnior,Presencial,SQL
+12963861,Análise de Dados / BI,Júnior,Presencial,Spark
+12963861,Análise de Dados / BI,Júnior,Presencial,Databricks
+12963861,Análise de Dados / BI,Júnior,Presencial,AWS
+12963861,Análise de Dados / BI,Júnior,Presencial,IA Generativa / LLM
+12963861,Análise de Dados / BI,Júnior,Presencial,Inglês
+13014288,Análise de Dados / BI,Sênior,Híbrido,Python
+13014288,Análise de Dados / BI,Sênior,Híbrido,SQL
+13014288,Análise de Dados / BI,Sênior,Híbrido,R
+13014288,Análise de Dados / BI,Sênior,Híbrido,Excel
+13014288,Análise de Dados / BI,Sênior,Híbrido,Power BI
+13014288,Análise de Dados / BI,Sênior,Híbrido,Azure
+13014288,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+13014288,Análise de Dados / BI,Sênior,Híbrido,Estatística
+13014288,Análise de Dados / BI,Sênior,Híbrido,IA Generativa / LLM
+13014288,Análise de Dados / BI,Sênior,Híbrido,APIs REST
+13014185,Análise de Dados / BI,Sênior,Híbrido,Python
+13014185,Análise de Dados / BI,Sênior,Híbrido,SQL
+13014185,Análise de Dados / BI,Sênior,Híbrido,R
+13014185,Análise de Dados / BI,Sênior,Híbrido,Excel
+13014185,Análise de Dados / BI,Sênior,Híbrido,Power BI
+13014185,Análise de Dados / BI,Sênior,Híbrido,Azure
+13014185,Análise de Dados / BI,Sênior,Híbrido,ETL/ELT
+13014185,Análise de Dados / BI,Sênior,Híbrido,Estatística
+13014185,Análise de Dados / BI,Sênior,Híbrido,IA Generativa / LLM
+13014185,Análise de Dados / BI,Sênior,Híbrido,APIs REST
+12944444,Dados (outros),Não informado,Presencial,SQL
+12944444,Dados (outros),Não informado,Presencial,Linux
+13017929,Engenharia de Dados,Pleno,Remoto,Python
+13017929,Engenharia de Dados,Pleno,Remoto,SQL
+13017929,Engenharia de Dados,Pleno,Remoto,R
+13017929,Engenharia de Dados,Pleno,Remoto,Power BI
+13017929,Engenharia de Dados,Pleno,Remoto,Spark
+13017929,Engenharia de Dados,Pleno,Remoto,Databricks
+13017929,Engenharia de Dados,Pleno,Remoto,AWS
+13017929,Engenharia de Dados,Pleno,Remoto,Azure
+13017929,Engenharia de Dados,Pleno,Remoto,GCP
+13017929,Engenharia de Dados,Pleno,Remoto,Git
+13017929,Engenharia de Dados,Pleno,Remoto,ETL/ELT
+13017929,Engenharia de Dados,Pleno,Remoto,CI/CD
+13013389,Dados (outros),Pleno,Remoto,SQL
+13013389,Dados (outros),Pleno,Remoto,R
+13013389,Dados (outros),Pleno,Remoto,Databricks
+13013389,Dados (outros),Pleno,Remoto,AWS
+13013389,Dados (outros),Pleno,Remoto,GCP
+13013389,Dados (outros),Pleno,Remoto,Git
+13013389,Dados (outros),Pleno,Remoto,ETL/ELT
+13013389,Dados (outros),Pleno,Remoto,ITIL
+13013279,Análise de Dados / BI,Sênior,Remoto,Python
+13013279,Análise de Dados / BI,Sênior,Remoto,SQL
+13013279,Análise de Dados / BI,Sênior,Remoto,R
+13013279,Análise de Dados / BI,Sênior,Remoto,Excel
+13013279,Análise de Dados / BI,Sênior,Remoto,Power BI
+13013279,Análise de Dados / BI,Sênior,Remoto,Tableau
+13013279,Análise de Dados / BI,Sênior,Remoto,Looker
+13013279,Análise de Dados / BI,Sênior,Remoto,Pandas
+13013279,Análise de Dados / BI,Sênior,Remoto,Databricks
+13013279,Análise de Dados / BI,Sênior,Remoto,AWS
+13013279,Análise de Dados / BI,Sênior,Remoto,GCP
+13013279,Análise de Dados / BI,Sênior,Remoto,Git
+13017645,Engenharia de Dados,Pleno,Remoto,Python
+13017645,Engenharia de Dados,Pleno,Remoto,SQL
+13017645,Engenharia de Dados,Pleno,Remoto,R
+13017645,Engenharia de Dados,Pleno,Remoto,Power BI
+13017645,Engenharia de Dados,Pleno,Remoto,Spark
+13017645,Engenharia de Dados,Pleno,Remoto,Databricks
+13017645,Engenharia de Dados,Pleno,Remoto,AWS
+13017645,Engenharia de Dados,Pleno,Remoto,Azure
+13017645,Engenharia de Dados,Pleno,Remoto,GCP
+13017645,Engenharia de Dados,Pleno,Remoto,Git
+13017645,Engenharia de Dados,Pleno,Remoto,ETL/ELT
+13017645,Engenharia de Dados,Pleno,Remoto,CI/CD
+13011265,Ciência de Dados / ML,Sênior,Remoto,Python
+13011265,Ciência de Dados / ML,Sênior,Remoto,SQL
+13011265,Ciência de Dados / ML,Sênior,Remoto,R
+13011265,Ciência de Dados / ML,Sênior,Remoto,Excel
+13011265,Ciência de Dados / ML,Sênior,Remoto,Pandas
+13011265,Ciência de Dados / ML,Sênior,Remoto,Databricks
+13011265,Ciência de Dados / ML,Sênior,Remoto,AWS
+13011265,Ciência de Dados / ML,Sênior,Remoto,Azure
+13011265,Ciência de Dados / ML,Sênior,Remoto,GCP
+13011265,Ciência de Dados / ML,Sênior,Remoto,Git
+13011265,Ciência de Dados / ML,Sênior,Remoto,Estatística
+13011265,Ciência de Dados / ML,Sênior,Remoto,Machine Learning
+13011265,Ciência de Dados / ML,Sênior,Remoto,Scikit-learn
+13011265,Ciência de Dados / ML,Sênior,Remoto,Deep Learning
+13011265,Ciência de Dados / ML,Sênior,Remoto,IA Generativa / LLM
+12998245,Análise de Dados / BI,Pleno,Híbrido,Python
+12998245,Análise de Dados / BI,Pleno,Híbrido,SQL
+12998245,Análise de Dados / BI,Pleno,Híbrido,Power BI
+12998245,Análise de Dados / BI,Pleno,Híbrido,Tableau
+12998245,Análise de Dados / BI,Pleno,Híbrido,Looker
+12998245,Análise de Dados / BI,Pleno,Híbrido,Pandas
+12998245,Análise de Dados / BI,Pleno,Híbrido,Snowflake
+12998245,Análise de Dados / BI,Pleno,Híbrido,GCP
+12998245,Análise de Dados / BI,Pleno,Híbrido,ETL/ELT
+12998245,Análise de Dados / BI,Pleno,Híbrido,Estatística
+12998245,Análise de Dados / BI,Pleno,Híbrido,Machine Learning
+12998245,Análise de Dados / BI,Pleno,Híbrido,Inglês
+13017053,Análise de Dados / BI,Estágio,Híbrido,Python
+13017053,Análise de Dados / BI,Estágio,Híbrido,SQL
+13017053,Análise de Dados / BI,Estágio,Híbrido,Excel
+13017053,Análise de Dados / BI,Estágio,Híbrido,Power BI
+13017053,Análise de Dados / BI,Estágio,Híbrido,Estatística
+13017053,Análise de Dados / BI,Estágio,Híbrido,Inglês
+12948543,Análise de Dados / BI,Sênior,Remoto,Python
+12948543,Análise de Dados / BI,Sênior,Remoto,SQL
+12948543,Análise de Dados / BI,Sênior,Remoto,Power BI
+12948543,Análise de Dados / BI,Sênior,Remoto,Pandas
+12948543,Análise de Dados / BI,Sênior,Remoto,Airflow
+12948543,Análise de Dados / BI,Sênior,Remoto,Git
+12948543,Análise de Dados / BI,Sênior,Remoto,Estatística
+12948543,Análise de Dados / BI,Sênior,Remoto,Machine Learning
+12948543,Análise de Dados / BI,Sênior,Remoto,Scikit-learn
+12948543,Análise de Dados / BI,Sênior,Remoto,IA Generativa / LLM
+12948543,Análise de Dados / BI,Sênior,Remoto,JavaScript
+13010652,Desenvolvimento,Sênior,Remoto,Docker
+13010652,Desenvolvimento,Sênior,Remoto,Git
+13010652,Desenvolvimento,Sênior,Remoto,Kafka
+13010652,Desenvolvimento,Sênior,Remoto,Java
+13010652,Desenvolvimento,Sênior,Remoto,JavaScript
+13010652,Desenvolvimento,Sênior,Remoto,TypeScript
+13010652,Desenvolvimento,Sênior,Remoto,React
+13010652,Desenvolvimento,Sênior,Remoto,Node.js
+13010652,Desenvolvimento,Sênior,Remoto,APIs REST
+13010652,Desenvolvimento,Sênior,Remoto,Microsserviços
+13010652,Desenvolvimento,Sênior,Remoto,Testes automatizados
+13010652,Desenvolvimento,Sênior,Remoto,Kubernetes
+13010652,Desenvolvimento,Sênior,Remoto,CI/CD
+13010652,Desenvolvimento,Sênior,Remoto,Monitoramento
+13010652,Desenvolvimento,Sênior,Remoto,Inglês
+13017526,Desenvolvimento,Sênior,Híbrido,SQL
+13017526,Desenvolvimento,Sênior,Híbrido,Azure
+13017526,Desenvolvimento,Sênior,Híbrido,GCP
+13017526,Desenvolvimento,Sênior,Híbrido,Docker
+13017526,Desenvolvimento,Sênior,Híbrido,Git
+13017526,Desenvolvimento,Sênior,Híbrido,TypeScript
+13017526,Desenvolvimento,Sênior,Híbrido,React
+13017526,Desenvolvimento,Sênior,Híbrido,C#
+13017526,Desenvolvimento,Sênior,Híbrido,.NET
+13017526,Desenvolvimento,Sênior,Híbrido,APIs REST
+13017526,Desenvolvimento,Sênior,Híbrido,Microsserviços
+13017526,Desenvolvimento,Sênior,Híbrido,CI/CD
+13008795,Desenvolvimento,Pleno,Remoto,SQL
+13008795,Desenvolvimento,Pleno,Remoto,AWS
+13008795,Desenvolvimento,Pleno,Remoto,JavaScript
+13008795,Desenvolvimento,Pleno,Remoto,React
+13008795,Desenvolvimento,Pleno,Remoto,C#
+13008795,Desenvolvimento,Pleno,Remoto,.NET
+13015098,Ciência de Dados / ML,Não informado,Híbrido,Python
+13015098,Ciência de Dados / ML,Não informado,Híbrido,Java
+13015098,Ciência de Dados / ML,Não informado,Híbrido,.NET
+13016977,Desenvolvimento,Não informado,Híbrido,Python
+13016977,Desenvolvimento,Não informado,Híbrido,SQL
+13016977,Desenvolvimento,Não informado,Híbrido,Docker
+13016977,Desenvolvimento,Não informado,Híbrido,Git
+13016977,Desenvolvimento,Não informado,Híbrido,Java
+13016977,Desenvolvimento,Não informado,Híbrido,JavaScript
+13016977,Desenvolvimento,Não informado,Híbrido,C#
+13016977,Desenvolvimento,Não informado,Híbrido,PHP
+13016977,Desenvolvimento,Não informado,Híbrido,APIs REST
+13016977,Desenvolvimento,Não informado,Híbrido,Linux
+13016151,Desenvolvimento,Sênior,Híbrido,SQL
+13016151,Desenvolvimento,Sênior,Híbrido,Azure
+13016151,Desenvolvimento,Sênior,Híbrido,TypeScript
+13016151,Desenvolvimento,Sênior,Híbrido,Angular
+13016151,Desenvolvimento,Sênior,Híbrido,.NET
+13016151,Desenvolvimento,Sênior,Híbrido,APIs REST
+13016130,Desenvolvimento,Pleno,Híbrido,SQL
+13016130,Desenvolvimento,Pleno,Híbrido,Azure
+13016130,Desenvolvimento,Pleno,Híbrido,TypeScript
+13016130,Desenvolvimento,Pleno,Híbrido,Angular
+13016130,Desenvolvimento,Pleno,Híbrido,.NET
+13016130,Desenvolvimento,Pleno,Híbrido,APIs REST
+13013288,Desenvolvimento,Sênior,Remoto,SQL
+13000555,Desenvolvimento,Não informado,Remoto,AWS
+13000555,Desenvolvimento,Não informado,Remoto,Java
+13000555,Desenvolvimento,Não informado,Remoto,Angular
+13000555,Desenvolvimento,Não informado,Remoto,Microsserviços
+13000555,Desenvolvimento,Não informado,Remoto,CI/CD
+12958898,Desenvolvimento,Sênior,Presencial,Python
+12958898,Desenvolvimento,Sênior,Presencial,Git
+12958898,Desenvolvimento,Sênior,Presencial,Kafka
+12958898,Desenvolvimento,Sênior,Presencial,IA Generativa / LLM
+12958898,Desenvolvimento,Sênior,Presencial,TypeScript
+12958898,Desenvolvimento,Sênior,Presencial,Testes automatizados
+12958898,Desenvolvimento,Sênior,Presencial,Kubernetes
+12958898,Desenvolvimento,Sênior,Presencial,CI/CD
+12958898,Desenvolvimento,Sênior,Presencial,Inglês
+13000754,Desenvolvimento,Sênior,Remoto,AWS
+13000754,Desenvolvimento,Sênior,Remoto,Java
+13000754,Desenvolvimento,Sênior,Remoto,Angular
+13000754,Desenvolvimento,Sênior,Remoto,APIs REST
+13000754,Desenvolvimento,Sênior,Remoto,Microsserviços
+13000754,Desenvolvimento,Sênior,Remoto,CI/CD
+13001176,Desenvolvimento,Não informado,Presencial,Power BI
+12738923,Desenvolvimento,Pleno,Presencial,Excel
+13003188,Desenvolvimento,Liderança,Presencial,AWS
+13003188,Desenvolvimento,Liderança,Presencial,IA Generativa / LLM
+13003188,Desenvolvimento,Liderança,Presencial,Java
+13003188,Desenvolvimento,Liderança,Presencial,React
+13003188,Desenvolvimento,Liderança,Presencial,Angular
+13003188,Desenvolvimento,Liderança,Presencial,Microsserviços
+12984856,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
+13018582,Infraestrutura & DevOps,Sênior,Híbrido,Inglês
+13018515,Infraestrutura & DevOps,Sênior,Híbrido,Excel
+12911756,Infraestrutura & DevOps,Sênior,Híbrido,Redes (TCP/IP)
+12911756,Infraestrutura & DevOps,Sênior,Híbrido,Monitoramento
+12737737,Infraestrutura & DevOps,Não informado,Presencial,Power BI
+13007453,Infraestrutura & DevOps,Júnior,Remoto,AWS
+13007453,Infraestrutura & DevOps,Júnior,Remoto,Azure
+13007453,Infraestrutura & DevOps,Júnior,Remoto,GCP
+13007453,Infraestrutura & DevOps,Júnior,Remoto,Linux
+13007453,Infraestrutura & DevOps,Júnior,Remoto,Monitoramento
+13007453,Infraestrutura & DevOps,Júnior,Remoto,ITIL
+13007453,Infraestrutura & DevOps,Júnior,Remoto,Inglês
+13018880,Infraestrutura & DevOps,Júnior,Híbrido,Inglês
+13016796,Infraestrutura & DevOps,Pleno,Híbrido,Redes (TCP/IP)
+13016796,Infraestrutura & DevOps,Pleno,Híbrido,Inglês
+12973332,Infraestrutura & DevOps,Não informado,Presencial,AWS
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Azure
+12973332,Infraestrutura & DevOps,Não informado,Presencial,GCP
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Docker
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Microsserviços
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Kubernetes
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Terraform
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Ansible
+12973332,Infraestrutura & DevOps,Não informado,Presencial,CI/CD
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
+12973332,Infraestrutura & DevOps,Não informado,Presencial,Monitoramento
+13014560,Infraestrutura & DevOps,Sênior,Híbrido,Inglês
+12974811,Infraestrutura & DevOps,Pleno,Presencial,Azure
+12974811,Infraestrutura & DevOps,Pleno,Presencial,Windows Server
+12974811,Infraestrutura & DevOps,Pleno,Presencial,Inglês
+12979980,Infraestrutura & DevOps,Pleno,Presencial,Windows Server
+12979980,Infraestrutura & DevOps,Pleno,Presencial,ITIL
+12977564,Infraestrutura & DevOps,Pleno,Presencial,Windows Server
+12977564,Infraestrutura & DevOps,Pleno,Presencial,Redes (TCP/IP)
+12977564,Infraestrutura & DevOps,Pleno,Presencial,Inglês
+13016566,Infraestrutura & DevOps,Pleno,Presencial,Docker
+13016566,Infraestrutura & DevOps,Pleno,Presencial,Linux
+13016566,Infraestrutura & DevOps,Pleno,Presencial,Windows Server
+13016566,Infraestrutura & DevOps,Pleno,Presencial,Redes (TCP/IP)
+13016566,Infraestrutura & DevOps,Pleno,Presencial,Inglês
+13016375,Infraestrutura & DevOps,Pleno,Presencial,Redes (TCP/IP)
+13010412,Infraestrutura & DevOps,Não informado,Remoto,Redes (TCP/IP)
+13010412,Infraestrutura & DevOps,Não informado,Remoto,Monitoramento
+13010412,Infraestrutura & DevOps,Não informado,Remoto,Inglês
+13016886,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
