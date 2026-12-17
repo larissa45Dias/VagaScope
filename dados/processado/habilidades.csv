@@ -10172,3 +10172,151 @@ id,area,senioridade,modalidade,habilidade
 12203240,Infraestrutura & DevOps,Não informado,Presencial,Inglês
 12533873,Infraestrutura & DevOps,Pleno,Presencial,Redes (TCP/IP)
 12533873,Infraestrutura & DevOps,Pleno,Presencial,Inglês
+13044672,Dados (outros),Não informado,Híbrido,Python
+13044672,Dados (outros),Não informado,Híbrido,SQL
+13044672,Dados (outros),Não informado,Híbrido,AWS
+13044672,Dados (outros),Não informado,Híbrido,Azure
+13044672,Dados (outros),Não informado,Híbrido,GCP
+13044672,Dados (outros),Não informado,Híbrido,ETL/ELT
+13044672,Dados (outros),Não informado,Híbrido,IA Generativa / LLM
+13044672,Dados (outros),Não informado,Híbrido,APIs REST
+13044672,Dados (outros),Não informado,Híbrido,Microsserviços
+13044672,Dados (outros),Não informado,Híbrido,CI/CD
+13044241,Engenharia de Dados,Liderança,Híbrido,Spark
+13044241,Engenharia de Dados,Liderança,Híbrido,dbt
+13044241,Engenharia de Dados,Liderança,Híbrido,Databricks
+13044241,Engenharia de Dados,Liderança,Híbrido,AWS
+13044241,Engenharia de Dados,Liderança,Híbrido,Azure
+13044241,Engenharia de Dados,Liderança,Híbrido,GCP
+13044241,Engenharia de Dados,Liderança,Híbrido,Kafka
+13044241,Engenharia de Dados,Liderança,Híbrido,ETL/ELT
+13043958,Engenharia de Dados,Liderança,Híbrido,Spark
+13043958,Engenharia de Dados,Liderança,Híbrido,dbt
+13043958,Engenharia de Dados,Liderança,Híbrido,Databricks
+13043958,Engenharia de Dados,Liderança,Híbrido,AWS
+13043958,Engenharia de Dados,Liderança,Híbrido,Azure
+13043958,Engenharia de Dados,Liderança,Híbrido,GCP
+13043958,Engenharia de Dados,Liderança,Híbrido,Kafka
+13043958,Engenharia de Dados,Liderança,Híbrido,ETL/ELT
+12827032,Engenharia de Dados,Sênior,Remoto,Python
+12827032,Engenharia de Dados,Sênior,Remoto,SQL
+12827032,Engenharia de Dados,Sênior,Remoto,Spark
+12827032,Engenharia de Dados,Sênior,Remoto,Databricks
+12827032,Engenharia de Dados,Sênior,Remoto,AWS
+12827032,Engenharia de Dados,Sênior,Remoto,Git
+12827032,Engenharia de Dados,Sênior,Remoto,IA Generativa / LLM
+12827032,Engenharia de Dados,Sênior,Remoto,Testes automatizados
+12827032,Engenharia de Dados,Sênior,Remoto,CI/CD
+12827032,Engenharia de Dados,Sênior,Remoto,Inglês
+13045617,Ciência de Dados / ML,Sênior,Híbrido,SQL
+13045617,Ciência de Dados / ML,Sênior,Híbrido,AWS
+13045617,Ciência de Dados / ML,Sênior,Híbrido,IA Generativa / LLM
+13024534,Ciência de Dados / ML,Sênior,Remoto,Python
+13024534,Ciência de Dados / ML,Sênior,Remoto,R
+13024534,Ciência de Dados / ML,Sênior,Remoto,Databricks
+13024534,Ciência de Dados / ML,Sênior,Remoto,AWS
+13024534,Ciência de Dados / ML,Sênior,Remoto,GCP
+13024534,Ciência de Dados / ML,Sênior,Remoto,Git
+13027503,Desenvolvimento,Especialista,Presencial,SQL
+13027503,Desenvolvimento,Especialista,Presencial,AWS
+13027503,Desenvolvimento,Especialista,Presencial,Docker
+13027503,Desenvolvimento,Especialista,Presencial,Git
+13027503,Desenvolvimento,Especialista,Presencial,Java
+13027503,Desenvolvimento,Especialista,Presencial,APIs REST
+13027503,Desenvolvimento,Especialista,Presencial,Testes automatizados
+13027503,Desenvolvimento,Especialista,Presencial,Kubernetes
+13027503,Desenvolvimento,Especialista,Presencial,CI/CD
+13044297,Desenvolvimento,Não informado,Remoto,AWS
+13044297,Desenvolvimento,Não informado,Remoto,Azure
+13044297,Desenvolvimento,Não informado,Remoto,Java
+13044297,Desenvolvimento,Não informado,Remoto,React
+13044297,Desenvolvimento,Não informado,Remoto,Microsserviços
+13044297,Desenvolvimento,Não informado,Remoto,Testes automatizados
+13044190,Desenvolvimento,Sênior,Híbrido,SQL
+13044190,Desenvolvimento,Sênior,Híbrido,AWS
+13044190,Desenvolvimento,Sênior,Híbrido,Git
+13044190,Desenvolvimento,Sênior,Híbrido,C#
+13044190,Desenvolvimento,Sênior,Híbrido,.NET
+13044190,Desenvolvimento,Sênior,Híbrido,Microsserviços
+13044190,Desenvolvimento,Sênior,Híbrido,CI/CD
+13044190,Desenvolvimento,Sênior,Híbrido,Inglês
+13042439,Desenvolvimento,Não informado,Remoto,Git
+13042439,Desenvolvimento,Não informado,Remoto,JavaScript
+13042439,Desenvolvimento,Não informado,Remoto,TypeScript
+13042439,Desenvolvimento,Não informado,Remoto,React
+13042439,Desenvolvimento,Não informado,Remoto,Vue
+13042439,Desenvolvimento,Não informado,Remoto,Node.js
+13042439,Desenvolvimento,Não informado,Remoto,Testes automatizados
+13042439,Desenvolvimento,Não informado,Remoto,CI/CD
+12924171,Desenvolvimento,Pleno,Híbrido,Docker
+12924171,Desenvolvimento,Pleno,Híbrido,Git
+12924171,Desenvolvimento,Pleno,Híbrido,C#
+12924171,Desenvolvimento,Pleno,Híbrido,.NET
+12924171,Desenvolvimento,Pleno,Híbrido,APIs REST
+12924171,Desenvolvimento,Pleno,Híbrido,Microsserviços
+12924171,Desenvolvimento,Pleno,Híbrido,Kubernetes
+13027890,Desenvolvimento,Pleno,Remoto,SQL
+13027890,Desenvolvimento,Pleno,Remoto,AWS
+13027890,Desenvolvimento,Pleno,Remoto,Git
+13027890,Desenvolvimento,Pleno,Remoto,Java
+13027890,Desenvolvimento,Pleno,Remoto,JavaScript
+13027890,Desenvolvimento,Pleno,Remoto,Microsserviços
+13027890,Desenvolvimento,Pleno,Remoto,Testes automatizados
+13027890,Desenvolvimento,Pleno,Remoto,CI/CD
+13044278,Desenvolvimento,Não informado,Remoto,Git
+13044278,Desenvolvimento,Não informado,Remoto,Java
+13044278,Desenvolvimento,Não informado,Remoto,JavaScript
+13044278,Desenvolvimento,Não informado,Remoto,TypeScript
+13044278,Desenvolvimento,Não informado,Remoto,React
+13044278,Desenvolvimento,Não informado,Remoto,Kotlin
+13044278,Desenvolvimento,Não informado,Remoto,Swift
+13044278,Desenvolvimento,Não informado,Remoto,APIs REST
+13044278,Desenvolvimento,Não informado,Remoto,Testes automatizados
+13044278,Desenvolvimento,Não informado,Remoto,CI/CD
+12965660,Desenvolvimento,Não informado,Remoto,Git
+12965660,Desenvolvimento,Não informado,Remoto,Swift
+12965660,Desenvolvimento,Não informado,Remoto,Testes automatizados
+13045934,Infraestrutura & DevOps,Especialista,Híbrido,AWS
+13045934,Infraestrutura & DevOps,Especialista,Híbrido,Azure
+13045934,Infraestrutura & DevOps,Especialista,Híbrido,GCP
+13045934,Infraestrutura & DevOps,Especialista,Híbrido,Linux
+13045934,Infraestrutura & DevOps,Especialista,Híbrido,Windows Server
+13045934,Infraestrutura & DevOps,Especialista,Híbrido,Redes (TCP/IP)
+12958734,Infraestrutura & DevOps,Liderança,Presencial,Python
+12958734,Infraestrutura & DevOps,Liderança,Presencial,Kubernetes
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,AWS
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,Git
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,Kubernetes
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,Terraform
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,Ansible
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,CI/CD
+13016138,Infraestrutura & DevOps,Liderança,Híbrido,ITIL
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,AWS
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Azure
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,GCP
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Docker
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Git
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Testes automatizados
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Linux
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Windows Server
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Kubernetes
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Terraform
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Ansible
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,CI/CD
+12761971,Infraestrutura & DevOps,Sênior,Híbrido,Monitoramento
+13042397,Infraestrutura & DevOps,Não informado,Presencial,Windows Server
+13042397,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
+13029461,Infraestrutura & DevOps,Não informado,Presencial,Linux
+13029461,Infraestrutura & DevOps,Não informado,Presencial,Windows Server
+12950433,Infraestrutura & DevOps,Júnior,Presencial,Azure
+12950433,Infraestrutura & DevOps,Júnior,Presencial,Windows Server
+12950433,Infraestrutura & DevOps,Júnior,Presencial,Redes (TCP/IP)
+12950433,Infraestrutura & DevOps,Júnior,Presencial,ITIL
+13044046,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
+13043577,Infraestrutura & DevOps,Especialista,Presencial,R
+13047001,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
+13047001,Infraestrutura & DevOps,Não informado,Presencial,Inglês
+13015274,Infraestrutura & DevOps,Júnior,Presencial,Linux
+13015274,Infraestrutura & DevOps,Júnior,Presencial,Redes (TCP/IP)
+12736156,Infraestrutura & DevOps,Não informado,Presencial,Redes (TCP/IP)
+12736156,Infraestrutura & DevOps,Não informado,Presencial,Inglês
